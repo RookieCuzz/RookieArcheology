@@ -1,0 +1,7 @@
+.gradle/
+build/
+out/
+*.iml
+.idea/
+.build-tools/
+.smoke-test/

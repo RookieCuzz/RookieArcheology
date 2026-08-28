@@ -1,0 +1,104 @@
+{
+	"credit": "Made with Blockbench",
+	"texture_size": [64, 64],
+	"textures": {
+		"0": "elitefantasy:custom/items/fish_destroyed",
+		"particle": "elitefantasy:custom/items/fish_destroyed"
+	},
+	"elements": [
+		{
+			"from": [7, 0.75, 4],
+			"to": [9, 3.75, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 4.20629, 9.25]},
+			"faces": {
+				"north": {"uv": [1, 10.5, 2, 12], "texture": "#0"},
+				"east": {"uv": [11, 3.5, 8.5, 5], "texture": "#0"},
+				"south": {"uv": [1, 10.5, 2, 12], "texture": "#0"},
+				"west": {"uv": [8.5, 3.5, 11, 5], "texture": "#0"},
+				"up": {"uv": [9.5, 7.5, 8.5, 5], "texture": "#0"},
+				"down": {"uv": [9.5, 5, 8.5, 7.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [10.24655, 1.39478, 4],
+			"to": [12.24655, 1.49478, 9],
+			"rotation": {"angle": -22.5, "axis": "z", "origin": [8, 4.20629, 9.25]},
+			"faces": {
+				"north": {"uv": [0, 0, 1, 0], "texture": "#0"},
+				"east": {"uv": [13.5, 0, 16, 0], "texture": "#0"},
+				"south": {"uv": [0, 0, 1, 0], "texture": "#0"},
+				"west": {"uv": [13.5, 0, 16, 0], "texture": "#0"},
+				"up": {"uv": [10.5, 7.5, 9.5, 5], "texture": "#0"},
+				"down": {"uv": [10.5, 5, 9.5, 7.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [3.75345, 1.39478, 4],
+			"to": [5.75345, 1.49478, 9],
+			"rotation": {"angle": 22.5, "axis": "z", "origin": [8, 4.20629, 9.25]},
+			"faces": {
+				"north": {"uv": [14.5, 0, 13.5, 0], "texture": "#0"},
+				"east": {"uv": [16, 0, 13.5, 0], "texture": "#0"},
+				"south": {"uv": [14.5, 0, 13.5, 0], "texture": "#0"},
+				"west": {"uv": [16, 0, 13.5, 0], "texture": "#0"},
+				"up": {"uv": [9.5, 7.5, 10.5, 5], "texture": "#0"},
+				"down": {"uv": [9.5, 5, 10.5, 7.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [8, -0.25, 9],
+			"to": [8.1, 5.75, 15],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 4.20629, 9.25]},
+			"faces": {
+				"north": {"uv": [16, 0, 16, 3], "texture": "#0"},
+				"east": {"uv": [7.5, 0, 4.5, 3], "texture": "#0"},
+				"south": {"uv": [16, 0, 16, 3], "texture": "#0"},
+				"west": {"uv": [4.5, 0, 7.5, 3], "texture": "#0"},
+				"up": {"uv": [16, 3, 16, 0], "texture": "#0"},
+				"down": {"uv": [16, 0, 16, 3], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [67.75, 0, 0],
+			"translation": [-0.5, 1.5, 5]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [67.75, 0, 0],
+			"translation": [-0.5, 1.5, 5]
+		},
+		"firstperson_righthand": {
+			"rotation": [49, 0, 0],
+			"translation": [4, 2.5, -2]
+		},
+		"firstperson_lefthand": {
+			"rotation": [49, 0, 0],
+			"translation": [4, 2.5, -2]
+		},
+		"ground": {
+			"translation": [0, 4.25, 0]
+		},
+		"gui": {
+			"rotation": [-118.63, 47.68, 158.5],
+			"translation": [-0.75, 4, 7]
+		},
+		"head": {
+			"translation": [0, 2, -0.75]
+		},
+		"fixed": {
+			"rotation": [-90, 0, 0],
+			"translation": [0, -2.5, -15.5],
+			"scale": [2, 2, 2]
+		}
+	},
+	"groups": [
+		{
+			"name": "retorso",
+			"origin": [8, 1.99426, 3.5],
+			"color": 0,
+			"boneType": "",
+			"children": [0, 1, 2, 3]
+		}
+	]
+}

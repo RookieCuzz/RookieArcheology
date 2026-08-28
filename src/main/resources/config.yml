@@ -1,0 +1,153 @@
+settings:
+  default-cooldown-ticks: 10
+  debug-ray-distance: 6.0
+  wrong-tool-message: "<!i><red>需要工具：<white>{tools}"
+  cooldown-message: "<!i><gray>请稍候 <white>{ticks}</white> tick"
+  progress-message: "<!i><gold>考古进度 <white>{current}/{total}"
+  complete-message: "<!i><green>考古完成！"
+  dismantle-message: "<!i><yellow>已拆除考古点"
+
+feedback:
+  sand:
+    sound: minecraft:block.sand.hit
+    volume: 1.0
+    pitch: 0.9
+    particle: BLOCK
+    particle-material: SAND
+    particle-count: 12
+    offset: 0.3
+    extra: 0.02
+  stone:
+    sound: minecraft:block.stone.hit
+    volume: 1.0
+    pitch: 1.0
+    particle: BLOCK
+    particle-material: STONE
+    particle-count: 10
+    offset: 0.25
+    extra: 0.02
+  brush:
+    sound: minecraft:item.brush.brushing.generic
+    volume: 0.8
+    pitch: 1.1
+    particle: BLOCK
+    particle-material: SAND
+    particle-count: 7
+    offset: 0.2
+    extra: 0.01
+
+sites:
+  fish-destroyed-sand-a:
+    furniture: elitefantasy:fish_destroyed_sand_1
+    tools: [elitefantasy:copper_shovel]
+    stages: [ground, stage_1, stage_2]
+    final-drops:
+      - item: elitefantasy:fish_destroyed_3
+        amount: 1
+        chance: 1.0
+    break-material: SAND
+    feedback: sand
+  fish-destroyed-sand-b:
+    furniture: elitefantasy:fish_destroyed_sand_6
+    tools: [elitefantasy:copper_shovel]
+    stages: [ground, stage_1, stage_2]
+    final-drops:
+      - item: elitefantasy:fish_destroyed_2
+        amount: 1
+        chance: 1.0
+    break-material: SAND
+    feedback: sand
+  dinosaur-fossil-sand:
+    furniture: elitefantasy:dinosaur_fosil_sand_0
+    tools: [elitefantasy:big_brush]
+    stages: [ground, stage_1, stage_2]
+    final-drops:
+      - item: elitefantasy:dinosaur_fosil_1
+        amount: 1
+        chance: 1.0
+    break-material: SAND
+    feedback: brush
+  mob-fossil-sand:
+    furniture: elitefantasy:mob_fosil_sand_1
+    tools: [elitefantasy:big_brush]
+    stages: [ground, stage_1, stage_2]
+    final-drops:
+      - item: elitefantasy:mob_fosil_1
+        amount: 1
+        chance: 1.0
+    break-material: SAND
+    feedback: brush
+  shell-fossil-sand:
+    furniture: elitefantasy:fossil_shell_sand_0
+    tools: [elitefantasy:copper_shovel]
+    stages: [ground, stage_1, stage_2]
+    final-drops:
+      - item: elitefantasy:fossil_shell_1
+        amount: 1
+        chance: 1.0
+    break-material: SAND
+    feedback: sand
+  clean-fish-part-one:
+    furniture: elitefantasy:fish_destroyed_2
+    tools: [elitefantasy:brush_bone]
+    stages: [ground]
+    final-drops:
+      - item: elitefantasy:fish_clean_2
+        amount: 1
+        chance: 1.0
+    break-material: BONE
+    feedback: brush
+  clean-fish-part-two:
+    furniture: elitefantasy:fish_destroyed_3
+    tools: [elitefantasy:brush_bone, elitefantasy:big_brush]
+    stages: [ground]
+    final-drops:
+      - item: elitefantasy:fish_clean_3
+        amount: 1
+        chance: 1.0
+    break-material: BONE
+    feedback: brush
+  shell-fossil-stone:
+    furniture: elitefantasy:fossil_shell_stone_0
+    tools: [elitefantasy:archeology_pickaxe]
+    stages:
+      - ground
+      - stage_1
+      - stage_2
+      - stage_3
+      - stage_4
+      - stage_5
+      - stage_6
+      - stage_7
+      - stage_8
+      - stage_9
+      - stage_10
+      - stage_11
+      - stage_12
+      - stage_13
+      - stage_14
+      - stage_15
+    final-drops:
+      - item: elitefantasy:fossil_shell_2
+        amount: 1
+        chance: 1.0
+    break-material: STONE
+    feedback: stone
+
+toggles:
+  big-lantern:
+    furniture: elitefantasy:big_lantern_off
+    transitions:
+      ground: lit
+      lit: ground
+    sound: minecraft:block.lantern.place
+    volume: 0.8
+    pitch: 1.2
+  small-flashlight:
+    furniture: elitefantasy:small_flashlight_off
+    transitions:
+      ground: lit
+      lit: ground
+    sound: minecraft:block.lever.click
+    volume: 0.7
+    pitch: 1.5
