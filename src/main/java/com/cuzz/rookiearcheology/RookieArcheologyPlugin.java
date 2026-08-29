@@ -8,6 +8,7 @@ import com.cuzz.rookiearcheology.service.CooldownService;
 import com.cuzz.rookiearcheology.service.DropService;
 import com.cuzz.rookiearcheology.service.DurabilityService;
 import com.cuzz.rookiearcheology.service.FeedbackService;
+import com.cuzz.rookiearcheology.service.FurnitureOperationService;
 import net.momirealms.craftengine.bukkit.api.event.CraftEngineReloadEvent;
 import org.bukkit.command.PluginCommand;
 import org.bukkit.event.EventHandler;
@@ -32,7 +33,8 @@ public final class RookieArcheologyPlugin extends JavaPlugin implements Listener
                 cooldowns,
                 feedback,
                 new DropService(this),
-                new DurabilityService()
+                new DurabilityService(),
+                new FurnitureOperationService(this)
         );
         getServer().getPluginManager().registerEvents(archaeologyListener, this);
         getServer().getPluginManager().registerEvents(this, this);

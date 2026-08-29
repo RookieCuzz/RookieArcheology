@@ -5,3 +5,5 @@ out/
 .idea/
 .build-tools/
 .smoke-test/
+.mineflayer-test/
+e2e/mineflayer/node_modules/

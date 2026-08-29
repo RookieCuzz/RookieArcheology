@@ -1,0 +1,14 @@
+{
+  "name": "rookie-archeology-mineflayer-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mineflayer end-to-end tests for RookieArcheology",
+  "license": "UNLICENSED",
+  "scripts": {
+    "test:phase1": "node e2e.js phase1",
+    "test:phase2": "node e2e.js phase2"
+  },
+  "dependencies": {
+    "mineflayer": "4.38.0"
+  }
+}

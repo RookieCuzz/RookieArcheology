@@ -1,0 +1,2998 @@
+{
+  "schema": 1,
+  "startedAt": "2026-08-29T03:49:39.357Z",
+  "status": "FAIL",
+  "environment": {
+    "minecraft": "1.21.4",
+    "paper": "1.21.4 build 232",
+    "craftEngine": "26.8.1",
+    "rookieArcheology": "0.1.1",
+    "mineflayer": "4.38.0",
+    "node": "v22.17.0",
+    "username": "RookieE2E",
+    "pluginSha256": "54248FD6EB2799C1C81F43FAA64F86753E2156C8758D52AEF5F04CD2386D19D4",
+    "versionCommand": [
+      "Checking version, please wait..."
+    ],
+    "pluginsCommand": [
+      "ℹ Server Plugins (2):",
+      "Paper Plugins (1):",
+      " - CraftEngine",
+      "Bukkit Plugins (1):",
+      " - RookieArcheology",
+      "This server is running Paper version 1.21.4-232-ver/1.21.4@12d8fe0 (2025-06-09T10:15:42Z) (Implementing API version 1.21.4-R0.1-SNAPSHOT)\nError obtaining version information"
+    ]
+  },
+  "phases": {
+    "phase1": {
+      "startedAt": "2026-08-29T03:49:39.359Z",
+      "status": "FAIL",
+      "assertions": [
+        {
+          "name": "equipped elitefantasy:archeology_pickaxe",
+          "status": "PASS",
+          "details": {
+            "held": "elitefantasy:archeology_pickaxe"
+          }
+        },
+        {
+          "name": "protocol geometry: model cube and collider occupy the same block",
+          "status": "PASS",
+          "details": {
+            "snapshot": {
+              "displayCount": 2,
+              "shulkerCount": 1,
+              "interactionCount": 1,
+              "displays": [
+                {
+                  "id": 48,
+                  "position": {
+                    "x": 0.5,
+                    "y": 101.5,
+                    "z": 3.5
+                  },
+                  "item": {
+                    "itemId": 957,
+                    "name": "paper",
+                    "count": 1,
+                    "customId": "elitefantasy:fossil_shell_stone_0",
+                    "components": [
+                      {
+                        "type": "item_model",
+                        "data": "elitefantasy:fossil_shell_stone_0"
+                      },
+                      {
+                        "type": "item_name",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "italic": {
+                              "type": "byte",
+                              "value": 0
+                            },
+                            "color": {
+                              "type": "string",
+                              "value": "white"
+                            },
+                            "text": {
+                              "type": "string",
+                              "value": "Fossil Shell Stone (0)"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "type": "custom_data",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "craftengine:id": {
+                              "type": "string",
+                              "value": "elitefantasy:fossil_shell_stone_0"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                },
+                {
+                  "id": 49,
+                  "position": {
+                    "x": 0.5,
+                    "y": 101,
+                    "z": 3.5
+                  },
+                  "item": null,
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                }
+              ],
+              "shulkers": [
+                {
+                  "id": 50,
+                  "position": {
+                    "x": 0.5,
+                    "y": 101,
+                    "z": 3.5
+                  }
+                }
+              ],
+              "interactions": [
+                {
+                  "id": 51,
+                  "position": {
+                    "x": 0.5,
+                    "y": 100.995,
+                    "z": 3.5
+                  },
+                  "width": 1.0049999952316284,
+                  "height": 1.0099999904632568
+                }
+              ]
+            },
+            "derivedModelBounds": {
+              "min": {
+                "x": 0,
+                "y": 101,
+                "z": 3
+              },
+              "max": {
+                "x": 1,
+                "y": 102,
+                "z": 4
+              }
+            },
+            "derivedShulkerBounds": {
+              "min": {
+                "x": 0,
+                "y": 101,
+                "z": 3
+              },
+              "max": {
+                "x": 1,
+                "y": 102,
+                "z": 4
+              }
+            }
+          }
+        },
+        {
+          "name": "stone starts at ground stage 1/16",
+          "status": "PASS",
+          "details": {
+            "debug": {
+              "furniture": "elitefantasy:fossil_shell_stone_0",
+              "variant": "ground",
+              "site": "shell-fossil-stone",
+              "stage": 1,
+              "stages": 16,
+              "cooldown": 0,
+              "messages": [
+                "Furniture: elitefantasy:fossil_shell_stone_0",
+                "Variant: ground",
+                "Site: shell-fossil-stone",
+                "Stage: 1/16",
+                "Tools: elitefantasy:archeology_pickaxe",
+                "Cooldown: 0 ticks"
+              ]
+            }
+          }
+        },
+        {
+          "name": "wrong tool does not advance or consume durability",
+          "status": "PASS",
+          "details": {
+            "debug": {
+              "furniture": "elitefantasy:fossil_shell_stone_0",
+              "variant": "ground",
+              "site": "shell-fossil-stone",
+              "stage": 1,
+              "stages": 16,
+              "cooldown": 0,
+              "messages": [
+                "Furniture: elitefantasy:fossil_shell_stone_0",
+                "Variant: ground",
+                "Site: shell-fossil-stone",
+                "Stage: 1/16",
+                "Tools: elitefantasy:archeology_pickaxe",
+                "Cooldown: 0 ticks"
+              ]
+            },
+            "damage": 0
+          }
+        },
+        {
+          "name": "two same-tick attacks advance exactly once",
+          "status": "PASS",
+          "details": {
+            "debug": {
+              "furniture": "elitefantasy:fossil_shell_stone_0",
+              "variant": "stage_1",
+              "site": "shell-fossil-stone",
+              "stage": 2,
+              "stages": 16,
+              "cooldown": 0,
+              "messages": [
+                "Furniture: elitefantasy:fossil_shell_stone_0",
+                "Variant: stage_1",
+                "Site: shell-fossil-stone",
+                "Stage: 2/16",
+                "Tools: elitefantasy:archeology_pickaxe",
+                "Cooldown: 0 ticks"
+              ]
+            },
+            "damage": 1
+          }
+        },
+        {
+          "name": "stone rapid-click result: exactly one visual/base/collider set",
+          "status": "PASS",
+          "details": {
+            "displayCount": 2,
+            "shulkerCount": 1,
+            "interactionCount": 1,
+            "displays": [
+              {
+                "id": 48,
+                "position": {
+                  "x": 0.5,
+                  "y": 101.5,
+                  "z": 3.5
+                },
+                "item": {
+                  "itemId": 957,
+                  "name": "paper",
+                  "count": 1,
+                  "customId": "elitefantasy:fossil_shell_stone_1",
+                  "components": [
+                    {
+                      "type": "item_model",
+                      "data": "elitefantasy:fossil_shell_stone_1"
+                    },
+                    {
+                      "type": "item_name",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "italic": {
+                            "type": "byte",
+                            "value": 0
+                          },
+                          "color": {
+                            "type": "string",
+                            "value": "white"
+                          },
+                          "text": {
+                            "type": "string",
+                            "value": "Fossil Shell Stone (1)"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "custom_data",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "craftengine:id": {
+                            "type": "string",
+                            "value": "elitefantasy:fossil_shell_stone_1"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              },
+              {
+                "id": 53,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                },
+                "item": null,
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              }
+            ],
+            "shulkers": [
+              {
+                "id": 54,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                }
+              }
+            ],
+            "interactions": [
+              {
+                "id": 55,
+                "position": {
+                  "x": 0.5,
+                  "y": 100.995,
+                  "z": 3.5
+                },
+                "width": 1.0049999952316284,
+                "height": 1.0099999904632568
+              }
+            ]
+          }
+        },
+        {
+          "name": "stone stage 3: exactly one visual/base/collider set",
+          "status": "PASS",
+          "details": {
+            "displayCount": 2,
+            "shulkerCount": 1,
+            "interactionCount": 1,
+            "displays": [
+              {
+                "id": 48,
+                "position": {
+                  "x": 0.5,
+                  "y": 101.5,
+                  "z": 3.5
+                },
+                "item": {
+                  "itemId": 957,
+                  "name": "paper",
+                  "count": 1,
+                  "customId": "elitefantasy:fossil_shell_stone_2",
+                  "components": [
+                    {
+                      "type": "item_model",
+                      "data": "elitefantasy:fossil_shell_stone_2"
+                    },
+                    {
+                      "type": "item_name",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "italic": {
+                            "type": "byte",
+                            "value": 0
+                          },
+                          "color": {
+                            "type": "string",
+                            "value": "white"
+                          },
+                          "text": {
+                            "type": "string",
+                            "value": "Fossil Shell Stone (2)"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "custom_data",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "craftengine:id": {
+                            "type": "string",
+                            "value": "elitefantasy:fossil_shell_stone_2"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              },
+              {
+                "id": 67,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                },
+                "item": null,
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              }
+            ],
+            "shulkers": [
+              {
+                "id": 68,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                }
+              }
+            ],
+            "interactions": [
+              {
+                "id": 69,
+                "position": {
+                  "x": 0.5,
+                  "y": 100.995,
+                  "z": 3.5
+                },
+                "width": 1.0049999952316284,
+                "height": 1.0099999904632568
+              }
+            ]
+          }
+        },
+        {
+          "name": "stone reaches stage 3/16",
+          "status": "PASS",
+          "details": {
+            "debug": {
+              "furniture": "elitefantasy:fossil_shell_stone_0",
+              "variant": "stage_2",
+              "site": "shell-fossil-stone",
+              "stage": 3,
+              "stages": 16,
+              "cooldown": 0,
+              "messages": [
+                "Furniture: elitefantasy:fossil_shell_stone_0",
+                "Variant: stage_2",
+                "Site: shell-fossil-stone",
+                "Stage: 3/16",
+                "Tools: elitefantasy:archeology_pickaxe",
+                "Cooldown: 0 ticks"
+              ]
+            }
+          }
+        },
+        {
+          "name": "stone stage 3 durability",
+          "status": "PASS",
+          "details": {
+            "damage": 2
+          }
+        },
+        {
+          "name": "stone stage 4: exactly one visual/base/collider set",
+          "status": "PASS",
+          "details": {
+            "displayCount": 2,
+            "shulkerCount": 1,
+            "interactionCount": 1,
+            "displays": [
+              {
+                "id": 48,
+                "position": {
+                  "x": 0.5,
+                  "y": 101.5,
+                  "z": 3.5
+                },
+                "item": {
+                  "itemId": 957,
+                  "name": "paper",
+                  "count": 1,
+                  "customId": "elitefantasy:fossil_shell_stone_3",
+                  "components": [
+                    {
+                      "type": "item_model",
+                      "data": "elitefantasy:fossil_shell_stone_3"
+                    },
+                    {
+                      "type": "item_name",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "italic": {
+                            "type": "byte",
+                            "value": 0
+                          },
+                          "color": {
+                            "type": "string",
+                            "value": "white"
+                          },
+                          "text": {
+                            "type": "string",
+                            "value": "Fossil Shell Stone (3)"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "custom_data",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "craftengine:id": {
+                            "type": "string",
+                            "value": "elitefantasy:fossil_shell_stone_3"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              },
+              {
+                "id": 71,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                },
+                "item": null,
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              }
+            ],
+            "shulkers": [
+              {
+                "id": 72,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                }
+              }
+            ],
+            "interactions": [
+              {
+                "id": 73,
+                "position": {
+                  "x": 0.5,
+                  "y": 100.995,
+                  "z": 3.5
+                },
+                "width": 1.0049999952316284,
+                "height": 1.0099999904632568
+              }
+            ]
+          }
+        },
+        {
+          "name": "stone reaches stage 4/16",
+          "status": "PASS",
+          "details": {
+            "debug": {
+              "furniture": "elitefantasy:fossil_shell_stone_0",
+              "variant": "stage_3",
+              "site": "shell-fossil-stone",
+              "stage": 4,
+              "stages": 16,
+              "cooldown": 0,
+              "messages": [
+                "Furniture: elitefantasy:fossil_shell_stone_0",
+                "Variant: stage_3",
+                "Site: shell-fossil-stone",
+                "Stage: 4/16",
+                "Tools: elitefantasy:archeology_pickaxe",
+                "Cooldown: 0 ticks"
+              ]
+            }
+          }
+        },
+        {
+          "name": "stone stage 4 durability",
+          "status": "PASS",
+          "details": {
+            "damage": 3
+          }
+        },
+        {
+          "name": "stone stage 5: exactly one visual/base/collider set",
+          "status": "PASS",
+          "details": {
+            "displayCount": 2,
+            "shulkerCount": 1,
+            "interactionCount": 1,
+            "displays": [
+              {
+                "id": 48,
+                "position": {
+                  "x": 0.5,
+                  "y": 101.5,
+                  "z": 3.5
+                },
+                "item": {
+                  "itemId": 957,
+                  "name": "paper",
+                  "count": 1,
+                  "customId": "elitefantasy:fossil_shell_stone_4",
+                  "components": [
+                    {
+                      "type": "item_model",
+                      "data": "elitefantasy:fossil_shell_stone_4"
+                    },
+                    {
+                      "type": "item_name",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "italic": {
+                            "type": "byte",
+                            "value": 0
+                          },
+                          "color": {
+                            "type": "string",
+                            "value": "white"
+                          },
+                          "text": {
+                            "type": "string",
+                            "value": "Fossil Shell Stone (4)"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "custom_data",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "craftengine:id": {
+                            "type": "string",
+                            "value": "elitefantasy:fossil_shell_stone_4"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              },
+              {
+                "id": 75,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                },
+                "item": null,
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              }
+            ],
+            "shulkers": [
+              {
+                "id": 76,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                }
+              }
+            ],
+            "interactions": [
+              {
+                "id": 77,
+                "position": {
+                  "x": 0.5,
+                  "y": 100.995,
+                  "z": 3.5
+                },
+                "width": 1.0049999952316284,
+                "height": 1.0099999904632568
+              }
+            ]
+          }
+        },
+        {
+          "name": "stone reaches stage 5/16",
+          "status": "PASS",
+          "details": {
+            "debug": {
+              "furniture": "elitefantasy:fossil_shell_stone_0",
+              "variant": "stage_4",
+              "site": "shell-fossil-stone",
+              "stage": 5,
+              "stages": 16,
+              "cooldown": 0,
+              "messages": [
+                "Furniture: elitefantasy:fossil_shell_stone_0",
+                "Variant: stage_4",
+                "Site: shell-fossil-stone",
+                "Stage: 5/16",
+                "Tools: elitefantasy:archeology_pickaxe",
+                "Cooldown: 0 ticks"
+              ]
+            }
+          }
+        },
+        {
+          "name": "stone stage 5 durability",
+          "status": "PASS",
+          "details": {
+            "damage": 4
+          }
+        },
+        {
+          "name": "stone stage 6: exactly one visual/base/collider set",
+          "status": "PASS",
+          "details": {
+            "displayCount": 2,
+            "shulkerCount": 1,
+            "interactionCount": 1,
+            "displays": [
+              {
+                "id": 48,
+                "position": {
+                  "x": 0.5,
+                  "y": 101.5,
+                  "z": 3.5
+                },
+                "item": {
+                  "itemId": 957,
+                  "name": "paper",
+                  "count": 1,
+                  "customId": "elitefantasy:fossil_shell_stone_5",
+                  "components": [
+                    {
+                      "type": "item_model",
+                      "data": "elitefantasy:fossil_shell_stone_5"
+                    },
+                    {
+                      "type": "item_name",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "italic": {
+                            "type": "byte",
+                            "value": 0
+                          },
+                          "color": {
+                            "type": "string",
+                            "value": "white"
+                          },
+                          "text": {
+                            "type": "string",
+                            "value": "Fossil Shell Stone (5)"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "custom_data",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "craftengine:id": {
+                            "type": "string",
+                            "value": "elitefantasy:fossil_shell_stone_5"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              },
+              {
+                "id": 79,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                },
+                "item": null,
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              }
+            ],
+            "shulkers": [
+              {
+                "id": 80,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                }
+              }
+            ],
+            "interactions": [
+              {
+                "id": 81,
+                "position": {
+                  "x": 0.5,
+                  "y": 100.995,
+                  "z": 3.5
+                },
+                "width": 1.0049999952316284,
+                "height": 1.0099999904632568
+              }
+            ]
+          }
+        },
+        {
+          "name": "stone reaches stage 6/16",
+          "status": "PASS",
+          "details": {
+            "debug": {
+              "furniture": "elitefantasy:fossil_shell_stone_0",
+              "variant": "stage_5",
+              "site": "shell-fossil-stone",
+              "stage": 6,
+              "stages": 16,
+              "cooldown": 0,
+              "messages": [
+                "Furniture: elitefantasy:fossil_shell_stone_0",
+                "Variant: stage_5",
+                "Site: shell-fossil-stone",
+                "Stage: 6/16",
+                "Tools: elitefantasy:archeology_pickaxe",
+                "Cooldown: 0 ticks"
+              ]
+            }
+          }
+        },
+        {
+          "name": "stone stage 6 durability",
+          "status": "PASS",
+          "details": {
+            "damage": 5
+          }
+        },
+        {
+          "name": "stone stage 7: exactly one visual/base/collider set",
+          "status": "PASS",
+          "details": {
+            "displayCount": 2,
+            "shulkerCount": 1,
+            "interactionCount": 1,
+            "displays": [
+              {
+                "id": 48,
+                "position": {
+                  "x": 0.5,
+                  "y": 101.5,
+                  "z": 3.5
+                },
+                "item": {
+                  "itemId": 957,
+                  "name": "paper",
+                  "count": 1,
+                  "customId": "elitefantasy:fossil_shell_stone_6",
+                  "components": [
+                    {
+                      "type": "item_model",
+                      "data": "elitefantasy:fossil_shell_stone_6"
+                    },
+                    {
+                      "type": "item_name",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "italic": {
+                            "type": "byte",
+                            "value": 0
+                          },
+                          "color": {
+                            "type": "string",
+                            "value": "white"
+                          },
+                          "text": {
+                            "type": "string",
+                            "value": "Fossil Shell Stone (6)"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "custom_data",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "craftengine:id": {
+                            "type": "string",
+                            "value": "elitefantasy:fossil_shell_stone_6"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              },
+              {
+                "id": 83,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                },
+                "item": null,
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              }
+            ],
+            "shulkers": [
+              {
+                "id": 84,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                }
+              }
+            ],
+            "interactions": [
+              {
+                "id": 85,
+                "position": {
+                  "x": 0.5,
+                  "y": 100.995,
+                  "z": 3.5
+                },
+                "width": 1.0049999952316284,
+                "height": 1.0099999904632568
+              }
+            ]
+          }
+        },
+        {
+          "name": "stone reaches stage 7/16",
+          "status": "PASS",
+          "details": {
+            "debug": {
+              "furniture": "elitefantasy:fossil_shell_stone_0",
+              "variant": "stage_6",
+              "site": "shell-fossil-stone",
+              "stage": 7,
+              "stages": 16,
+              "cooldown": 0,
+              "messages": [
+                "Furniture: elitefantasy:fossil_shell_stone_0",
+                "Variant: stage_6",
+                "Site: shell-fossil-stone",
+                "Stage: 7/16",
+                "Tools: elitefantasy:archeology_pickaxe",
+                "Cooldown: 0 ticks"
+              ]
+            }
+          }
+        },
+        {
+          "name": "stone stage 7 durability",
+          "status": "PASS",
+          "details": {
+            "damage": 6
+          }
+        },
+        {
+          "name": "stone stage 8: exactly one visual/base/collider set",
+          "status": "PASS",
+          "details": {
+            "displayCount": 2,
+            "shulkerCount": 1,
+            "interactionCount": 1,
+            "displays": [
+              {
+                "id": 48,
+                "position": {
+                  "x": 0.5,
+                  "y": 101.5,
+                  "z": 3.5
+                },
+                "item": {
+                  "itemId": 957,
+                  "name": "paper",
+                  "count": 1,
+                  "customId": "elitefantasy:fossil_shell_stone_7",
+                  "components": [
+                    {
+                      "type": "item_model",
+                      "data": "elitefantasy:fossil_shell_stone_7"
+                    },
+                    {
+                      "type": "item_name",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "italic": {
+                            "type": "byte",
+                            "value": 0
+                          },
+                          "color": {
+                            "type": "string",
+                            "value": "white"
+                          },
+                          "text": {
+                            "type": "string",
+                            "value": "Fossil Shell Stone (7)"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "custom_data",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "craftengine:id": {
+                            "type": "string",
+                            "value": "elitefantasy:fossil_shell_stone_7"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              },
+              {
+                "id": 87,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                },
+                "item": null,
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              }
+            ],
+            "shulkers": [
+              {
+                "id": 88,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                }
+              }
+            ],
+            "interactions": [
+              {
+                "id": 89,
+                "position": {
+                  "x": 0.5,
+                  "y": 100.995,
+                  "z": 3.5
+                },
+                "width": 1.0049999952316284,
+                "height": 1.0099999904632568
+              }
+            ]
+          }
+        },
+        {
+          "name": "stone reaches stage 8/16",
+          "status": "PASS",
+          "details": {
+            "debug": {
+              "furniture": "elitefantasy:fossil_shell_stone_0",
+              "variant": "stage_7",
+              "site": "shell-fossil-stone",
+              "stage": 8,
+              "stages": 16,
+              "cooldown": 0,
+              "messages": [
+                "Furniture: elitefantasy:fossil_shell_stone_0",
+                "Variant: stage_7",
+                "Site: shell-fossil-stone",
+                "Stage: 8/16",
+                "Tools: elitefantasy:archeology_pickaxe",
+                "Cooldown: 0 ticks"
+              ]
+            }
+          }
+        },
+        {
+          "name": "stone stage 8 durability",
+          "status": "PASS",
+          "details": {
+            "damage": 7
+          }
+        },
+        {
+          "name": "stone stage 9: exactly one visual/base/collider set",
+          "status": "PASS",
+          "details": {
+            "displayCount": 2,
+            "shulkerCount": 1,
+            "interactionCount": 1,
+            "displays": [
+              {
+                "id": 48,
+                "position": {
+                  "x": 0.5,
+                  "y": 101.5,
+                  "z": 3.5
+                },
+                "item": {
+                  "itemId": 957,
+                  "name": "paper",
+                  "count": 1,
+                  "customId": "elitefantasy:fossil_shell_stone_8",
+                  "components": [
+                    {
+                      "type": "item_model",
+                      "data": "elitefantasy:fossil_shell_stone_8"
+                    },
+                    {
+                      "type": "item_name",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "italic": {
+                            "type": "byte",
+                            "value": 0
+                          },
+                          "color": {
+                            "type": "string",
+                            "value": "white"
+                          },
+                          "text": {
+                            "type": "string",
+                            "value": "Fossil Shell Stone (8)"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "custom_data",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "craftengine:id": {
+                            "type": "string",
+                            "value": "elitefantasy:fossil_shell_stone_8"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              },
+              {
+                "id": 91,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                },
+                "item": null,
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              }
+            ],
+            "shulkers": [
+              {
+                "id": 92,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                }
+              }
+            ],
+            "interactions": [
+              {
+                "id": 93,
+                "position": {
+                  "x": 0.5,
+                  "y": 100.995,
+                  "z": 3.5
+                },
+                "width": 1.0049999952316284,
+                "height": 1.0099999904632568
+              }
+            ]
+          }
+        },
+        {
+          "name": "stone reaches stage 9/16",
+          "status": "PASS",
+          "details": {
+            "debug": {
+              "furniture": "elitefantasy:fossil_shell_stone_0",
+              "variant": "stage_8",
+              "site": "shell-fossil-stone",
+              "stage": 9,
+              "stages": 16,
+              "cooldown": 0,
+              "messages": [
+                "Furniture: elitefantasy:fossil_shell_stone_0",
+                "Variant: stage_8",
+                "Site: shell-fossil-stone",
+                "Stage: 9/16",
+                "Tools: elitefantasy:archeology_pickaxe",
+                "Cooldown: 0 ticks"
+              ]
+            }
+          }
+        },
+        {
+          "name": "stone stage 9 durability",
+          "status": "PASS",
+          "details": {
+            "damage": 8
+          }
+        },
+        {
+          "name": "stone stage 10: exactly one visual/base/collider set",
+          "status": "PASS",
+          "details": {
+            "displayCount": 2,
+            "shulkerCount": 1,
+            "interactionCount": 1,
+            "displays": [
+              {
+                "id": 48,
+                "position": {
+                  "x": 0.5,
+                  "y": 101.5,
+                  "z": 3.5
+                },
+                "item": {
+                  "itemId": 957,
+                  "name": "paper",
+                  "count": 1,
+                  "customId": "elitefantasy:fossil_shell_stone_9",
+                  "components": [
+                    {
+                      "type": "item_model",
+                      "data": "elitefantasy:fossil_shell_stone_9"
+                    },
+                    {
+                      "type": "item_name",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "italic": {
+                            "type": "byte",
+                            "value": 0
+                          },
+                          "color": {
+                            "type": "string",
+                            "value": "white"
+                          },
+                          "text": {
+                            "type": "string",
+                            "value": "Fossil Shell Stone (9)"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "custom_data",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "craftengine:id": {
+                            "type": "string",
+                            "value": "elitefantasy:fossil_shell_stone_9"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              },
+              {
+                "id": 95,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                },
+                "item": null,
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              }
+            ],
+            "shulkers": [
+              {
+                "id": 96,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                }
+              }
+            ],
+            "interactions": [
+              {
+                "id": 97,
+                "position": {
+                  "x": 0.5,
+                  "y": 100.995,
+                  "z": 3.5
+                },
+                "width": 1.0049999952316284,
+                "height": 1.0099999904632568
+              }
+            ]
+          }
+        },
+        {
+          "name": "stone reaches stage 10/16",
+          "status": "PASS",
+          "details": {
+            "debug": {
+              "furniture": "elitefantasy:fossil_shell_stone_0",
+              "variant": "stage_9",
+              "site": "shell-fossil-stone",
+              "stage": 10,
+              "stages": 16,
+              "cooldown": 0,
+              "messages": [
+                "Furniture: elitefantasy:fossil_shell_stone_0",
+                "Variant: stage_9",
+                "Site: shell-fossil-stone",
+                "Stage: 10/16",
+                "Tools: elitefantasy:archeology_pickaxe",
+                "Cooldown: 0 ticks"
+              ]
+            }
+          }
+        },
+        {
+          "name": "stone stage 10 durability",
+          "status": "PASS",
+          "details": {
+            "damage": 9
+          }
+        },
+        {
+          "name": "stone stage 11: exactly one visual/base/collider set",
+          "status": "PASS",
+          "details": {
+            "displayCount": 2,
+            "shulkerCount": 1,
+            "interactionCount": 1,
+            "displays": [
+              {
+                "id": 48,
+                "position": {
+                  "x": 0.5,
+                  "y": 101.5,
+                  "z": 3.5
+                },
+                "item": {
+                  "itemId": 957,
+                  "name": "paper",
+                  "count": 1,
+                  "customId": "elitefantasy:fossil_shell_stone_10",
+                  "components": [
+                    {
+                      "type": "item_model",
+                      "data": "elitefantasy:fossil_shell_stone_10"
+                    },
+                    {
+                      "type": "item_name",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "italic": {
+                            "type": "byte",
+                            "value": 0
+                          },
+                          "color": {
+                            "type": "string",
+                            "value": "white"
+                          },
+                          "text": {
+                            "type": "string",
+                            "value": "Fossil Shell Stone (10)"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "custom_data",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "craftengine:id": {
+                            "type": "string",
+                            "value": "elitefantasy:fossil_shell_stone_10"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              },
+              {
+                "id": 99,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                },
+                "item": null,
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              }
+            ],
+            "shulkers": [
+              {
+                "id": 100,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                }
+              }
+            ],
+            "interactions": [
+              {
+                "id": 101,
+                "position": {
+                  "x": 0.5,
+                  "y": 100.995,
+                  "z": 3.5
+                },
+                "width": 1.0049999952316284,
+                "height": 1.0099999904632568
+              }
+            ]
+          }
+        },
+        {
+          "name": "stone reaches stage 11/16",
+          "status": "PASS",
+          "details": {
+            "debug": {
+              "furniture": "elitefantasy:fossil_shell_stone_0",
+              "variant": "stage_10",
+              "site": "shell-fossil-stone",
+              "stage": 11,
+              "stages": 16,
+              "cooldown": 0,
+              "messages": [
+                "Furniture: elitefantasy:fossil_shell_stone_0",
+                "Variant: stage_10",
+                "Site: shell-fossil-stone",
+                "Stage: 11/16",
+                "Tools: elitefantasy:archeology_pickaxe",
+                "Cooldown: 0 ticks"
+              ]
+            }
+          }
+        },
+        {
+          "name": "stone stage 11 durability",
+          "status": "PASS",
+          "details": {
+            "damage": 10
+          }
+        },
+        {
+          "name": "stone stage 12: exactly one visual/base/collider set",
+          "status": "PASS",
+          "details": {
+            "displayCount": 2,
+            "shulkerCount": 1,
+            "interactionCount": 1,
+            "displays": [
+              {
+                "id": 48,
+                "position": {
+                  "x": 0.5,
+                  "y": 101.5,
+                  "z": 3.5
+                },
+                "item": {
+                  "itemId": 957,
+                  "name": "paper",
+                  "count": 1,
+                  "customId": "elitefantasy:fossil_shell_stone_11",
+                  "components": [
+                    {
+                      "type": "item_model",
+                      "data": "elitefantasy:fossil_shell_stone_11"
+                    },
+                    {
+                      "type": "item_name",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "italic": {
+                            "type": "byte",
+                            "value": 0
+                          },
+                          "color": {
+                            "type": "string",
+                            "value": "white"
+                          },
+                          "text": {
+                            "type": "string",
+                            "value": "Fossil Shell Stone (11)"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "custom_data",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "craftengine:id": {
+                            "type": "string",
+                            "value": "elitefantasy:fossil_shell_stone_11"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              },
+              {
+                "id": 103,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                },
+                "item": null,
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              }
+            ],
+            "shulkers": [
+              {
+                "id": 104,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                }
+              }
+            ],
+            "interactions": [
+              {
+                "id": 105,
+                "position": {
+                  "x": 0.5,
+                  "y": 100.995,
+                  "z": 3.5
+                },
+                "width": 1.0049999952316284,
+                "height": 1.0099999904632568
+              }
+            ]
+          }
+        },
+        {
+          "name": "stone reaches stage 12/16",
+          "status": "PASS",
+          "details": {
+            "debug": {
+              "furniture": "elitefantasy:fossil_shell_stone_0",
+              "variant": "stage_11",
+              "site": "shell-fossil-stone",
+              "stage": 12,
+              "stages": 16,
+              "cooldown": 0,
+              "messages": [
+                "Furniture: elitefantasy:fossil_shell_stone_0",
+                "Variant: stage_11",
+                "Site: shell-fossil-stone",
+                "Stage: 12/16",
+                "Tools: elitefantasy:archeology_pickaxe",
+                "Cooldown: 0 ticks"
+              ]
+            }
+          }
+        },
+        {
+          "name": "stone stage 12 durability",
+          "status": "PASS",
+          "details": {
+            "damage": 11
+          }
+        },
+        {
+          "name": "stone stage 13: exactly one visual/base/collider set",
+          "status": "PASS",
+          "details": {
+            "displayCount": 2,
+            "shulkerCount": 1,
+            "interactionCount": 1,
+            "displays": [
+              {
+                "id": 48,
+                "position": {
+                  "x": 0.5,
+                  "y": 101.5,
+                  "z": 3.5
+                },
+                "item": {
+                  "itemId": 957,
+                  "name": "paper",
+                  "count": 1,
+                  "customId": "elitefantasy:fossil_shell_stone_12",
+                  "components": [
+                    {
+                      "type": "item_model",
+                      "data": "elitefantasy:fossil_shell_stone_12"
+                    },
+                    {
+                      "type": "item_name",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "italic": {
+                            "type": "byte",
+                            "value": 0
+                          },
+                          "color": {
+                            "type": "string",
+                            "value": "white"
+                          },
+                          "text": {
+                            "type": "string",
+                            "value": "Fossil Shell Stone (12)"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "custom_data",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "craftengine:id": {
+                            "type": "string",
+                            "value": "elitefantasy:fossil_shell_stone_12"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              },
+              {
+                "id": 107,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                },
+                "item": null,
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              }
+            ],
+            "shulkers": [
+              {
+                "id": 108,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                }
+              }
+            ],
+            "interactions": [
+              {
+                "id": 109,
+                "position": {
+                  "x": 0.5,
+                  "y": 100.995,
+                  "z": 3.5
+                },
+                "width": 1.0049999952316284,
+                "height": 1.0099999904632568
+              }
+            ]
+          }
+        },
+        {
+          "name": "stone reaches stage 13/16",
+          "status": "PASS",
+          "details": {
+            "debug": {
+              "furniture": "elitefantasy:fossil_shell_stone_0",
+              "variant": "stage_12",
+              "site": "shell-fossil-stone",
+              "stage": 13,
+              "stages": 16,
+              "cooldown": 0,
+              "messages": [
+                "Furniture: elitefantasy:fossil_shell_stone_0",
+                "Variant: stage_12",
+                "Site: shell-fossil-stone",
+                "Stage: 13/16",
+                "Tools: elitefantasy:archeology_pickaxe",
+                "Cooldown: 0 ticks"
+              ]
+            }
+          }
+        },
+        {
+          "name": "stone stage 13 durability",
+          "status": "PASS",
+          "details": {
+            "damage": 12
+          }
+        },
+        {
+          "name": "stone stage 14: exactly one visual/base/collider set",
+          "status": "PASS",
+          "details": {
+            "displayCount": 2,
+            "shulkerCount": 1,
+            "interactionCount": 1,
+            "displays": [
+              {
+                "id": 48,
+                "position": {
+                  "x": 0.5,
+                  "y": 101.5,
+                  "z": 3.5
+                },
+                "item": {
+                  "itemId": 957,
+                  "name": "paper",
+                  "count": 1,
+                  "customId": "elitefantasy:fossil_shell_stone_13",
+                  "components": [
+                    {
+                      "type": "item_model",
+                      "data": "elitefantasy:fossil_shell_stone_13"
+                    },
+                    {
+                      "type": "item_name",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "italic": {
+                            "type": "byte",
+                            "value": 0
+                          },
+                          "color": {
+                            "type": "string",
+                            "value": "white"
+                          },
+                          "text": {
+                            "type": "string",
+                            "value": "Fossil Shell Stone (13)"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "custom_data",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "craftengine:id": {
+                            "type": "string",
+                            "value": "elitefantasy:fossil_shell_stone_13"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              },
+              {
+                "id": 111,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                },
+                "item": null,
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              }
+            ],
+            "shulkers": [
+              {
+                "id": 112,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                }
+              }
+            ],
+            "interactions": [
+              {
+                "id": 113,
+                "position": {
+                  "x": 0.5,
+                  "y": 100.995,
+                  "z": 3.5
+                },
+                "width": 1.0049999952316284,
+                "height": 1.0099999904632568
+              }
+            ]
+          }
+        },
+        {
+          "name": "stone reaches stage 14/16",
+          "status": "PASS",
+          "details": {
+            "debug": {
+              "furniture": "elitefantasy:fossil_shell_stone_0",
+              "variant": "stage_13",
+              "site": "shell-fossil-stone",
+              "stage": 14,
+              "stages": 16,
+              "cooldown": 0,
+              "messages": [
+                "Furniture: elitefantasy:fossil_shell_stone_0",
+                "Variant: stage_13",
+                "Site: shell-fossil-stone",
+                "Stage: 14/16",
+                "Tools: elitefantasy:archeology_pickaxe",
+                "Cooldown: 0 ticks"
+              ]
+            }
+          }
+        },
+        {
+          "name": "stone stage 14 durability",
+          "status": "PASS",
+          "details": {
+            "damage": 13
+          }
+        },
+        {
+          "name": "stone stage 15: exactly one visual/base/collider set",
+          "status": "PASS",
+          "details": {
+            "displayCount": 2,
+            "shulkerCount": 1,
+            "interactionCount": 1,
+            "displays": [
+              {
+                "id": 48,
+                "position": {
+                  "x": 0.5,
+                  "y": 101.5,
+                  "z": 3.5
+                },
+                "item": {
+                  "itemId": 957,
+                  "name": "paper",
+                  "count": 1,
+                  "customId": "elitefantasy:fossil_shell_stone_14",
+                  "components": [
+                    {
+                      "type": "item_model",
+                      "data": "elitefantasy:fossil_shell_stone_14"
+                    },
+                    {
+                      "type": "item_name",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "italic": {
+                            "type": "byte",
+                            "value": 0
+                          },
+                          "color": {
+                            "type": "string",
+                            "value": "white"
+                          },
+                          "text": {
+                            "type": "string",
+                            "value": "Fossil Shell Stone (14)"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "custom_data",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "craftengine:id": {
+                            "type": "string",
+                            "value": "elitefantasy:fossil_shell_stone_14"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              },
+              {
+                "id": 115,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                },
+                "item": null,
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              }
+            ],
+            "shulkers": [
+              {
+                "id": 116,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                }
+              }
+            ],
+            "interactions": [
+              {
+                "id": 117,
+                "position": {
+                  "x": 0.5,
+                  "y": 100.995,
+                  "z": 3.5
+                },
+                "width": 1.0049999952316284,
+                "height": 1.0099999904632568
+              }
+            ]
+          }
+        },
+        {
+          "name": "stone reaches stage 15/16",
+          "status": "PASS",
+          "details": {
+            "debug": {
+              "furniture": "elitefantasy:fossil_shell_stone_0",
+              "variant": "stage_14",
+              "site": "shell-fossil-stone",
+              "stage": 15,
+              "stages": 16,
+              "cooldown": 0,
+              "messages": [
+                "Furniture: elitefantasy:fossil_shell_stone_0",
+                "Variant: stage_14",
+                "Site: shell-fossil-stone",
+                "Stage: 15/16",
+                "Tools: elitefantasy:archeology_pickaxe",
+                "Cooldown: 0 ticks"
+              ]
+            }
+          }
+        },
+        {
+          "name": "stone stage 15 durability",
+          "status": "PASS",
+          "details": {
+            "damage": 14
+          }
+        },
+        {
+          "name": "stone stage 16: exactly one visual/base/collider set",
+          "status": "PASS",
+          "details": {
+            "displayCount": 2,
+            "shulkerCount": 1,
+            "interactionCount": 1,
+            "displays": [
+              {
+                "id": 48,
+                "position": {
+                  "x": 0.5,
+                  "y": 101.5,
+                  "z": 3.5
+                },
+                "item": {
+                  "itemId": 957,
+                  "name": "paper",
+                  "count": 1,
+                  "customId": "elitefantasy:fossil_shell_stone_15",
+                  "components": [
+                    {
+                      "type": "item_model",
+                      "data": "elitefantasy:fossil_shell_stone_15"
+                    },
+                    {
+                      "type": "item_name",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "italic": {
+                            "type": "byte",
+                            "value": 0
+                          },
+                          "color": {
+                            "type": "string",
+                            "value": "white"
+                          },
+                          "text": {
+                            "type": "string",
+                            "value": "Fossil Shell Stone (15)"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "custom_data",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "craftengine:id": {
+                            "type": "string",
+                            "value": "elitefantasy:fossil_shell_stone_15"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              },
+              {
+                "id": 119,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                },
+                "item": null,
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              }
+            ],
+            "shulkers": [
+              {
+                "id": 120,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                }
+              }
+            ],
+            "interactions": [
+              {
+                "id": 121,
+                "position": {
+                  "x": 0.5,
+                  "y": 100.995,
+                  "z": 3.5
+                },
+                "width": 1.0049999952316284,
+                "height": 1.0099999904632568
+              }
+            ]
+          }
+        },
+        {
+          "name": "stone reaches stage 16/16",
+          "status": "PASS",
+          "details": {
+            "debug": {
+              "furniture": "elitefantasy:fossil_shell_stone_0",
+              "variant": "stage_15",
+              "site": "shell-fossil-stone",
+              "stage": 16,
+              "stages": 16,
+              "cooldown": 0,
+              "messages": [
+                "Furniture: elitefantasy:fossil_shell_stone_0",
+                "Variant: stage_15",
+                "Site: shell-fossil-stone",
+                "Stage: 16/16",
+                "Tools: elitefantasy:archeology_pickaxe",
+                "Cooldown: 0 ticks"
+              ]
+            }
+          }
+        },
+        {
+          "name": "stone stage 16 durability",
+          "status": "PASS",
+          "details": {
+            "damage": 15
+          }
+        },
+        {
+          "name": "stone final collection: furniture and colliders removed",
+          "status": "FAIL",
+          "details": {
+            "displayCount": 1,
+            "shulkerCount": 1,
+            "interactionCount": 1,
+            "displays": [
+              {
+                "id": 119,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                },
+                "item": null,
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              }
+            ],
+            "shulkers": [
+              {
+                "id": 120,
+                "position": {
+                  "x": 0.5,
+                  "y": 101,
+                  "z": 3.5
+                }
+              }
+            ],
+            "interactions": [
+              {
+                "id": 121,
+                "position": {
+                  "x": 0.5,
+                  "y": 100.995,
+                  "z": 3.5
+                },
+                "width": 1.0049999952316284,
+                "height": 1.0099999904632568
+              }
+            ]
+          }
+        }
+      ],
+      "chat": [
+        {
+          "at": "2026-08-29T03:49:40.128Z",
+          "position": "system",
+          "message": "RookieE2E joined the game"
+        },
+        {
+          "at": "2026-08-29T03:49:41.524Z",
+          "position": "system",
+          "message": "Successfully filled  block(s)"
+        },
+        {
+          "at": "2026-08-29T03:49:42.026Z",
+          "position": "system",
+          "message": "Teleported RookieE2E to 0.500000, 101.000000, 0.500000"
+        },
+        {
+          "at": "2026-08-29T03:49:42.631Z",
+          "position": "system",
+          "message": "Checking version, please wait..."
+        },
+        {
+          "at": "2026-08-29T03:49:43.149Z",
+          "position": "system",
+          "message": "ℹ Server Plugins (2):"
+        },
+        {
+          "at": "2026-08-29T03:49:43.150Z",
+          "position": "system",
+          "message": "Paper Plugins (1):"
+        },
+        {
+          "at": "2026-08-29T03:49:43.150Z",
+          "position": "system",
+          "message": " - CraftEngine"
+        },
+        {
+          "at": "2026-08-29T03:49:43.151Z",
+          "position": "system",
+          "message": "Bukkit Plugins (1):"
+        },
+        {
+          "at": "2026-08-29T03:49:43.152Z",
+          "position": "system",
+          "message": " - RookieArcheology"
+        },
+        {
+          "at": "2026-08-29T03:49:43.567Z",
+          "position": "system",
+          "message": "This server is running Paper version 1.21.4-232-ver/1.21.4@12d8fe0 (2025-06-09T10:15:42Z) (Implementing API version 1.21.4-R0.1-SNAPSHOT)\nError obtaining version information"
+        },
+        {
+          "at": "2026-08-29T03:49:43.645Z",
+          "position": "system",
+          "message": "Killed  entities"
+        },
+        {
+          "at": "2026-08-29T03:49:44.148Z",
+          "position": "system",
+          "message": "Removed 1 item(s) from player RookieE2E"
+        },
+        {
+          "at": "2026-08-29T03:49:44.598Z",
+          "position": "system",
+          "message": "Gave 1 elitefantasy:archeology_pickaxe to RookieE2E"
+        },
+        {
+          "at": "2026-08-29T03:49:46.078Z",
+          "position": "system",
+          "message": "Furniture: elitefantasy:fossil_shell_stone_0"
+        },
+        {
+          "at": "2026-08-29T03:49:46.079Z",
+          "position": "system",
+          "message": "Variant: ground"
+        },
+        {
+          "at": "2026-08-29T03:49:46.079Z",
+          "position": "system",
+          "message": "Site: shell-fossil-stone"
+        },
+        {
+          "at": "2026-08-29T03:49:46.080Z",
+          "position": "system",
+          "message": "Stage: 1/16"
+        },
+        {
+          "at": "2026-08-29T03:49:46.080Z",
+          "position": "system",
+          "message": "Tools: elitefantasy:archeology_pickaxe"
+        },
+        {
+          "at": "2026-08-29T03:49:46.081Z",
+          "position": "system",
+          "message": "Cooldown: 0 ticks"
+        },
+        {
+          "at": "2026-08-29T03:49:47.307Z",
+          "position": "system",
+          "message": "Furniture: elitefantasy:fossil_shell_stone_0"
+        },
+        {
+          "at": "2026-08-29T03:49:47.307Z",
+          "position": "system",
+          "message": "Variant: ground"
+        },
+        {
+          "at": "2026-08-29T03:49:47.308Z",
+          "position": "system",
+          "message": "Site: shell-fossil-stone"
+        },
+        {
+          "at": "2026-08-29T03:49:47.308Z",
+          "position": "system",
+          "message": "Stage: 1/16"
+        },
+        {
+          "at": "2026-08-29T03:49:47.309Z",
+          "position": "system",
+          "message": "Tools: elitefantasy:archeology_pickaxe"
+        },
+        {
+          "at": "2026-08-29T03:49:47.309Z",
+          "position": "system",
+          "message": "Cooldown: 0 ticks"
+        },
+        {
+          "at": "2026-08-29T03:49:48.534Z",
+          "position": "system",
+          "message": "Furniture: elitefantasy:fossil_shell_stone_0"
+        },
+        {
+          "at": "2026-08-29T03:49:48.535Z",
+          "position": "system",
+          "message": "Variant: stage_1"
+        },
+        {
+          "at": "2026-08-29T03:49:48.536Z",
+          "position": "system",
+          "message": "Site: shell-fossil-stone"
+        },
+        {
+          "at": "2026-08-29T03:49:48.537Z",
+          "position": "system",
+          "message": "Stage: 2/16"
+        },
+        {
+          "at": "2026-08-29T03:49:48.538Z",
+          "position": "system",
+          "message": "Tools: elitefantasy:archeology_pickaxe"
+        },
+        {
+          "at": "2026-08-29T03:49:48.538Z",
+          "position": "system",
+          "message": "Cooldown: 0 ticks"
+        },
+        {
+          "at": "2026-08-29T03:49:49.765Z",
+          "position": "system",
+          "message": "Furniture: elitefantasy:fossil_shell_stone_0"
+        },
+        {
+          "at": "2026-08-29T03:49:49.765Z",
+          "position": "system",
+          "message": "Variant: stage_2"
+        },
+        {
+          "at": "2026-08-29T03:49:49.766Z",
+          "position": "system",
+          "message": "Site: shell-fossil-stone"
+        },
+        {
+          "at": "2026-08-29T03:49:49.767Z",
+          "position": "system",
+          "message": "Stage: 3/16"
+        },
+        {
+          "at": "2026-08-29T03:49:49.767Z",
+          "position": "system",
+          "message": "Tools: elitefantasy:archeology_pickaxe"
+        },
+        {
+          "at": "2026-08-29T03:49:49.768Z",
+          "position": "system",
+          "message": "Cooldown: 0 ticks"
+        },
+        {
+          "at": "2026-08-29T03:49:50.982Z",
+          "position": "system",
+          "message": "Furniture: elitefantasy:fossil_shell_stone_0"
+        },
+        {
+          "at": "2026-08-29T03:49:50.982Z",
+          "position": "system",
+          "message": "Variant: stage_3"
+        },
+        {
+          "at": "2026-08-29T03:49:50.983Z",
+          "position": "system",
+          "message": "Site: shell-fossil-stone"
+        },
+        {
+          "at": "2026-08-29T03:49:50.984Z",
+          "position": "system",
+          "message": "Stage: 4/16"
+        },
+        {
+          "at": "2026-08-29T03:49:50.985Z",
+          "position": "system",
+          "message": "Tools: elitefantasy:archeology_pickaxe"
+        },
+        {
+          "at": "2026-08-29T03:49:50.986Z",
+          "position": "system",
+          "message": "Cooldown: 0 ticks"
+        },
+        {
+          "at": "2026-08-29T03:49:52.211Z",
+          "position": "system",
+          "message": "Furniture: elitefantasy:fossil_shell_stone_0"
+        },
+        {
+          "at": "2026-08-29T03:49:52.212Z",
+          "position": "system",
+          "message": "Variant: stage_4"
+        },
+        {
+          "at": "2026-08-29T03:49:52.212Z",
+          "position": "system",
+          "message": "Site: shell-fossil-stone"
+        },
+        {
+          "at": "2026-08-29T03:49:52.213Z",
+          "position": "system",
+          "message": "Stage: 5/16"
+        },
+        {
+          "at": "2026-08-29T03:49:52.214Z",
+          "position": "system",
+          "message": "Tools: elitefantasy:archeology_pickaxe"
+        },
+        {
+          "at": "2026-08-29T03:49:52.215Z",
+          "position": "system",
+          "message": "Cooldown: 0 ticks"
+        },
+        {
+          "at": "2026-08-29T03:49:53.428Z",
+          "position": "system",
+          "message": "Furniture: elitefantasy:fossil_shell_stone_0"
+        },
+        {
+          "at": "2026-08-29T03:49:53.428Z",
+          "position": "system",
+          "message": "Variant: stage_5"
+        },
+        {
+          "at": "2026-08-29T03:49:53.429Z",
+          "position": "system",
+          "message": "Site: shell-fossil-stone"
+        },
+        {
+          "at": "2026-08-29T03:49:53.429Z",
+          "position": "system",
+          "message": "Stage: 6/16"
+        },
+        {
+          "at": "2026-08-29T03:49:53.430Z",
+          "position": "system",
+          "message": "Tools: elitefantasy:archeology_pickaxe"
+        },
+        {
+          "at": "2026-08-29T03:49:53.431Z",
+          "position": "system",
+          "message": "Cooldown: 0 ticks"
+        },
+        {
+          "at": "2026-08-29T03:49:54.657Z",
+          "position": "system",
+          "message": "Furniture: elitefantasy:fossil_shell_stone_0"
+        },
+        {
+          "at": "2026-08-29T03:49:54.658Z",
+          "position": "system",
+          "message": "Variant: stage_6"
+        },
+        {
+          "at": "2026-08-29T03:49:54.659Z",
+          "position": "system",
+          "message": "Site: shell-fossil-stone"
+        },
+        {
+          "at": "2026-08-29T03:49:54.659Z",
+          "position": "system",
+          "message": "Stage: 7/16"
+        },
+        {
+          "at": "2026-08-29T03:49:54.660Z",
+          "position": "system",
+          "message": "Tools: elitefantasy:archeology_pickaxe"
+        },
+        {
+          "at": "2026-08-29T03:49:54.661Z",
+          "position": "system",
+          "message": "Cooldown: 0 ticks"
+        },
+        {
+          "at": "2026-08-29T03:49:55.889Z",
+          "position": "system",
+          "message": "Furniture: elitefantasy:fossil_shell_stone_0"
+        },
+        {
+          "at": "2026-08-29T03:49:55.889Z",
+          "position": "system",
+          "message": "Variant: stage_7"
+        },
+        {
+          "at": "2026-08-29T03:49:55.890Z",
+          "position": "system",
+          "message": "Site: shell-fossil-stone"
+        },
+        {
+          "at": "2026-08-29T03:49:55.890Z",
+          "position": "system",
+          "message": "Stage: 8/16"
+        },
+        {
+          "at": "2026-08-29T03:49:55.891Z",
+          "position": "system",
+          "message": "Tools: elitefantasy:archeology_pickaxe"
+        },
+        {
+          "at": "2026-08-29T03:49:55.892Z",
+          "position": "system",
+          "message": "Cooldown: 0 ticks"
+        },
+        {
+          "at": "2026-08-29T03:49:57.141Z",
+          "position": "system",
+          "message": "Furniture: elitefantasy:fossil_shell_stone_0"
+        },
+        {
+          "at": "2026-08-29T03:49:57.141Z",
+          "position": "system",
+          "message": "Variant: stage_8"
+        },
+        {
+          "at": "2026-08-29T03:49:57.142Z",
+          "position": "system",
+          "message": "Site: shell-fossil-stone"
+        },
+        {
+          "at": "2026-08-29T03:49:57.143Z",
+          "position": "system",
+          "message": "Stage: 9/16"
+        },
+        {
+          "at": "2026-08-29T03:49:57.143Z",
+          "position": "system",
+          "message": "Tools: elitefantasy:archeology_pickaxe"
+        },
+        {
+          "at": "2026-08-29T03:49:57.144Z",
+          "position": "system",
+          "message": "Cooldown: 0 ticks"
+        },
+        {
+          "at": "2026-08-29T03:49:58.367Z",
+          "position": "system",
+          "message": "Furniture: elitefantasy:fossil_shell_stone_0"
+        },
+        {
+          "at": "2026-08-29T03:49:58.368Z",
+          "position": "system",
+          "message": "Variant: stage_9"
+        },
+        {
+          "at": "2026-08-29T03:49:58.368Z",
+          "position": "system",
+          "message": "Site: shell-fossil-stone"
+        },
+        {
+          "at": "2026-08-29T03:49:58.369Z",
+          "position": "system",
+          "message": "Stage: 10/16"
+        },
+        {
+          "at": "2026-08-29T03:49:58.370Z",
+          "position": "system",
+          "message": "Tools: elitefantasy:archeology_pickaxe"
+        },
+        {
+          "at": "2026-08-29T03:49:58.370Z",
+          "position": "system",
+          "message": "Cooldown: 0 ticks"
+        },
+        {
+          "at": "2026-08-29T03:49:59.602Z",
+          "position": "system",
+          "message": "Furniture: elitefantasy:fossil_shell_stone_0"
+        },
+        {
+          "at": "2026-08-29T03:49:59.603Z",
+          "position": "system",
+          "message": "Variant: stage_10"
+        },
+        {
+          "at": "2026-08-29T03:49:59.603Z",
+          "position": "system",
+          "message": "Site: shell-fossil-stone"
+        },
+        {
+          "at": "2026-08-29T03:49:59.604Z",
+          "position": "system",
+          "message": "Stage: 11/16"
+        },
+        {
+          "at": "2026-08-29T03:49:59.604Z",
+          "position": "system",
+          "message": "Tools: elitefantasy:archeology_pickaxe"
+        },
+        {
+          "at": "2026-08-29T03:49:59.605Z",
+          "position": "system",
+          "message": "Cooldown: 0 ticks"
+        },
+        {
+          "at": "2026-08-29T03:50:00.825Z",
+          "position": "system",
+          "message": "Furniture: elitefantasy:fossil_shell_stone_0"
+        },
+        {
+          "at": "2026-08-29T03:50:00.825Z",
+          "position": "system",
+          "message": "Variant: stage_11"
+        },
+        {
+          "at": "2026-08-29T03:50:00.825Z",
+          "position": "system",
+          "message": "Site: shell-fossil-stone"
+        },
+        {
+          "at": "2026-08-29T03:50:00.826Z",
+          "position": "system",
+          "message": "Stage: 12/16"
+        },
+        {
+          "at": "2026-08-29T03:50:00.827Z",
+          "position": "system",
+          "message": "Tools: elitefantasy:archeology_pickaxe"
+        },
+        {
+          "at": "2026-08-29T03:50:00.827Z",
+          "position": "system",
+          "message": "Cooldown: 0 ticks"
+        },
+        {
+          "at": "2026-08-29T03:50:02.041Z",
+          "position": "system",
+          "message": "Furniture: elitefantasy:fossil_shell_stone_0"
+        },
+        {
+          "at": "2026-08-29T03:50:02.041Z",
+          "position": "system",
+          "message": "Variant: stage_12"
+        },
+        {
+          "at": "2026-08-29T03:50:02.041Z",
+          "position": "system",
+          "message": "Site: shell-fossil-stone"
+        },
+        {
+          "at": "2026-08-29T03:50:02.042Z",
+          "position": "system",
+          "message": "Stage: 13/16"
+        },
+        {
+          "at": "2026-08-29T03:50:02.042Z",
+          "position": "system",
+          "message": "Tools: elitefantasy:archeology_pickaxe"
+        },
+        {
+          "at": "2026-08-29T03:50:02.042Z",
+          "position": "system",
+          "message": "Cooldown: 0 ticks"
+        },
+        {
+          "at": "2026-08-29T03:50:03.272Z",
+          "position": "system",
+          "message": "Furniture: elitefantasy:fossil_shell_stone_0"
+        },
+        {
+          "at": "2026-08-29T03:50:03.272Z",
+          "position": "system",
+          "message": "Variant: stage_13"
+        },
+        {
+          "at": "2026-08-29T03:50:03.272Z",
+          "position": "system",
+          "message": "Site: shell-fossil-stone"
+        },
+        {
+          "at": "2026-08-29T03:50:03.273Z",
+          "position": "system",
+          "message": "Stage: 14/16"
+        },
+        {
+          "at": "2026-08-29T03:50:03.273Z",
+          "position": "system",
+          "message": "Tools: elitefantasy:archeology_pickaxe"
+        },
+        {
+          "at": "2026-08-29T03:50:03.274Z",
+          "position": "system",
+          "message": "Cooldown: 0 ticks"
+        },
+        {
+          "at": "2026-08-29T03:50:04.502Z",
+          "position": "system",
+          "message": "Furniture: elitefantasy:fossil_shell_stone_0"
+        },
+        {
+          "at": "2026-08-29T03:50:04.502Z",
+          "position": "system",
+          "message": "Variant: stage_14"
+        },
+        {
+          "at": "2026-08-29T03:50:04.503Z",
+          "position": "system",
+          "message": "Site: shell-fossil-stone"
+        },
+        {
+          "at": "2026-08-29T03:50:04.503Z",
+          "position": "system",
+          "message": "Stage: 15/16"
+        },
+        {
+          "at": "2026-08-29T03:50:04.503Z",
+          "position": "system",
+          "message": "Tools: elitefantasy:archeology_pickaxe"
+        },
+        {
+          "at": "2026-08-29T03:50:04.504Z",
+          "position": "system",
+          "message": "Cooldown: 0 ticks"
+        },
+        {
+          "at": "2026-08-29T03:50:05.735Z",
+          "position": "system",
+          "message": "Furniture: elitefantasy:fossil_shell_stone_0"
+        },
+        {
+          "at": "2026-08-29T03:50:05.736Z",
+          "position": "system",
+          "message": "Variant: stage_15"
+        },
+        {
+          "at": "2026-08-29T03:50:05.736Z",
+          "position": "system",
+          "message": "Site: shell-fossil-stone"
+        },
+        {
+          "at": "2026-08-29T03:50:05.736Z",
+          "position": "system",
+          "message": "Stage: 16/16"
+        },
+        {
+          "at": "2026-08-29T03:50:05.736Z",
+          "position": "system",
+          "message": "Tools: elitefantasy:archeology_pickaxe"
+        },
+        {
+          "at": "2026-08-29T03:50:05.737Z",
+          "position": "system",
+          "message": "Cooldown: 0 ticks"
+        }
+      ],
+      "finishedAt": "2026-08-29T03:50:07.212Z",
+      "error": "Error: stone final collection: furniture and colliders removed failed: {\"displayCount\":1,\"shulkerCount\":1,\"interactionCount\":1,\"displays\":[{\"id\":119,\"position\":{\"x\":0.5,\"y\":101,\"z\":3.5},\"item\":null,\"translation\":{\"x\":0,\"y\":0,\"z\":0},\"scale\":{\"x\":1,\"y\":1,\"z\":1}}],\"shulkers\":[{\"id\":120,\"position\":{\"x\":0.5,\"y\":101,\"z\":3.5}}],\"interactions\":[{\"id\":121,\"position\":{\"x\":0.5,\"y\":100.995,\"z\":3.5},\"width\":1.0049999952316284,\"height\":1.0099999904632568}]}\n    at assertEvidence (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:77:11)\n    at assertRemovedWithoutCollider (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:285:3)\n    at testGeometryAndStoneRegression (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:361:3)\n    at async runPhase1 (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:561:3)\n    at async main (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:573:7)"
+    }
+  },
+  "tests": [],
+  "finishedAt": "2026-08-29T03:50:07.212Z"
+}

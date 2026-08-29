@@ -7,6 +7,7 @@ import com.cuzz.rookiearcheology.service.CooldownService;
 import com.cuzz.rookiearcheology.service.DropService;
 import com.cuzz.rookiearcheology.service.DurabilityService;
 import com.cuzz.rookiearcheology.service.FeedbackService;
+import com.cuzz.rookiearcheology.service.FurnitureOperationService;
 import net.momirealms.craftengine.bukkit.api.CraftEngineFurniture;
 import net.momirealms.craftengine.bukkit.api.CraftEngineItems;
 import net.momirealms.craftengine.bukkit.api.event.FurnitureBreakEvent;
@@ -29,19 +30,22 @@ public final class ArchaeologyListener implements Listener {
     private final FeedbackService feedback;
     private final DropService drops;
     private final DurabilityService durability;
+    private final FurnitureOperationService operations;
 
     public ArchaeologyListener(
             ArchaeologyRegistry registry,
             CooldownService cooldowns,
             FeedbackService feedback,
             DropService drops,
-            DurabilityService durability
+            DurabilityService durability,
+            FurnitureOperationService operations
     ) {
         this.registry = registry;
         this.cooldowns = cooldowns;
         this.feedback = feedback;
         this.drops = drops;
         this.durability = durability;
+        this.operations = operations;
     }
 
     @EventHandler(priority = EventPriority.HIGHEST, ignoreCancelled = true)
@@ -62,7 +66,7 @@ public final class ArchaeologyListener implements Listener {
 
         if (!site.accepts(heldId)) {
             if (player.isSneaking()) {
-                dismantle(player, furniture, site, event.location());
+                scheduleDismantle(player, furniture, site, event.location());
             } else {
                 feedback.wrongTool(player, site.tools());
             }
@@ -86,22 +90,15 @@ public final class ArchaeologyListener implements Listener {
         }
 
         Location effectLocation = event.hitPoint().clone();
+        int toolSlot = player.getInventory().getHeldItemSlot();
         if (site.isFinalStage(currentVariant)) {
-            Location dropLocation = event.location().clone().add(0.0D, 0.35D, 0.0D);
-            CraftEngineFurniture.remove(furniture, player, false, false);
-            cooldowns.forget(furniture.uuid());
-            drops.drop(dropLocation, player, site.finalDrops());
-            durability.damageSuccessfulTool(player, held);
-            feedback.complete(player, site, effectLocation);
+            scheduleCompletion(player, furniture, site, currentVariant, toolSlot, effectLocation);
             return;
         }
 
         String nextVariant = site.stages().get(currentIndex + 1);
-        if (furniture.setVariant(nextVariant, true)) {
-            furniture.saveIfDirty();
-            durability.damageSuccessfulTool(player, held);
-            feedback.progress(player, site, effectLocation, currentIndex + 2, site.stages().size());
-        }
+        scheduleProgression(player, furniture, site, currentVariant, nextVariant, toolSlot,
+                effectLocation, currentIndex + 2);
     }
 
     @EventHandler(priority = EventPriority.HIGHEST, ignoreCancelled = true)
@@ -120,10 +117,18 @@ public final class ArchaeologyListener implements Listener {
             return;
         }
         event.setCancelled(true);
-        if (furniture.setVariant(next, true)) {
-            furniture.saveIfDirty();
-            feedback.toggle(event.location(), toggle);
-        }
+        Location soundLocation = event.location().clone();
+        Location anchor = furniture.location().clone();
+        operations.runNextTick(() -> {
+            if (!isExpectedVariant(furniture, current)) {
+                return;
+            }
+            if (furniture.setVariant(next, true)) {
+                furniture.saveIfDirty();
+                feedback.toggle(soundLocation, toggle);
+                operations.cleanupOrphanColliders(anchor);
+            }
+        });
     }
 
     @EventHandler(priority = EventPriority.HIGHEST, ignoreCancelled = true)
@@ -132,27 +137,89 @@ public final class ArchaeologyListener implements Listener {
         if (site == null) {
             return;
         }
+        event.setCancelled(true);
         event.setDropItems(false);
         if (!event.player().isSneaking()) {
-            event.setCancelled(true);
             feedback.wrongTool(event.player(), site.tools());
             return;
         }
-        if (event.player().getGameMode() != GameMode.CREATIVE && event.location().getWorld() != null) {
-            event.location().getWorld().dropItemNaturally(event.location(), new ItemStack(site.breakMaterial()));
-        }
-        cooldowns.forget(event.furniture().uuid());
+        scheduleDismantle(event.player(), event.furniture(), site, event.location());
     }
 
-    private void dismantle(Player player, BukkitFurniture furniture, SiteDefinition site, Location location) {
-        if (!furniture.isValid()) {
+    private void scheduleProgression(
+            Player player,
+            BukkitFurniture furniture,
+            SiteDefinition site,
+            String expectedVariant,
+            String nextVariant,
+            int toolSlot,
+            Location effectLocation,
+            int progress
+    ) {
+        Location anchor = furniture.location().clone();
+        operations.runNextTick(() -> {
+            if (!isExpectedVariant(furniture, expectedVariant)) {
+                cooldowns.forget(furniture.uuid());
+                return;
+            }
+            if (!furniture.setVariant(nextVariant, true)) {
+                cooldowns.forget(furniture.uuid());
+                return;
+            }
+            furniture.saveIfDirty();
+            damageToolInSlot(player, site, toolSlot);
+            feedback.progress(player, site, effectLocation, progress, site.stages().size());
+            operations.cleanupOrphanColliders(anchor);
+        });
+    }
+
+    private void scheduleCompletion(
+            Player player,
+            BukkitFurniture furniture,
+            SiteDefinition site,
+            String expectedVariant,
+            int toolSlot,
+            Location effectLocation
+    ) {
+        Location dropLocation = furniture.getDropLocation().clone();
+        operations.runNextTick(() -> {
+            if (!isExpectedVariant(furniture, expectedVariant)) {
+                cooldowns.forget(furniture.uuid());
+                return;
+            }
+            operations.removeFurniture(furniture, player, false);
+            cooldowns.forget(furniture.uuid());
+            drops.drop(dropLocation, player, site.finalDrops());
+            damageToolInSlot(player, site, toolSlot);
+            feedback.complete(player, site, effectLocation);
+        });
+    }
+
+    private void scheduleDismantle(Player player, BukkitFurniture furniture, SiteDefinition site, Location location) {
+        Location dropLocation = location.clone();
+        operations.runNextTick(() -> {
+            if (!furniture.isValid()) {
+                cooldowns.forget(furniture.uuid());
+                return;
+            }
+            operations.removeFurniture(furniture, player, true);
+            cooldowns.forget(furniture.uuid());
+            if (player.getGameMode() != GameMode.CREATIVE && dropLocation.getWorld() != null) {
+                dropLocation.getWorld().dropItemNaturally(dropLocation, new ItemStack(site.breakMaterial()));
+            }
+            feedback.dismantled(player);
+        });
+    }
+
+    private void damageToolInSlot(Player player, SiteDefinition site, int slot) {
+        ItemStack tool = player.getInventory().getItem(slot);
+        if (tool == null || !site.accepts(CraftEngineItems.getCustomItemId(tool))) {
             return;
         }
-        CraftEngineFurniture.remove(furniture, player, false, true);
-        cooldowns.forget(furniture.uuid());
-        if (player.getGameMode() != GameMode.CREATIVE && location.getWorld() != null) {
-            location.getWorld().dropItemNaturally(location, new ItemStack(site.breakMaterial()));
-        }
-        feedback.dismantled(player);
+        durability.damageSuccessfulTool(player, tool);
+    }
+
+    private boolean isExpectedVariant(BukkitFurniture furniture, String expectedVariant) {
+        return furniture.isValid() && expectedVariant.equals(furniture.currentVariant().name());
     }
 }

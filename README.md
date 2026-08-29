@@ -5,7 +5,7 @@
 - Paper 1.21.4
 - Java 21
 - CraftEngine 26.8.1
-- 插件版本 0.1.0
+- 插件版本 0.1.2
 - Java 包名 `com.cuzz.rookiearcheology`
 - 不依赖 ItemsAdder 或 Oraxen
 
@@ -22,12 +22,14 @@
 - 家具级 10 tick 默认冷却，防止多人快速点击导致跳阶段或重复掉落。
 - 成功推进消耗 1 点耐久；错误工具和冷却点击不消耗耐久。
 - 阶段直接保存在 CraftEngine 家具 variant 中，重启后由 CraftEngine 持久化。
+- 家具显示与碰撞箱共用 CE 原生锚点，不再套用旧 Oraxen `fixed` 展示变换。
+- 家具阶段切换和移除延迟到事件后的下一 tick；最终采集和拆除会先向所有 CE 跟踪玩家隐藏虚拟展示/碰撞实体，再移除家具，并在第 1、5 tick 复查实体与孤儿碰撞箱。
 - `/ra reload` 与 `/ra debug`。
 
 ## 安装
 
 1. 使用 Java 21 运行 Paper 1.21.4，并安装 CraftEngine 26.8.1。
-2. 将 `build/libs/RookieArcheology-0.1.0.jar` 放入服务器 `plugins` 目录。
+2. 将 `build/libs/RookieArcheology-0.1.2.jar` 放入服务器 `plugins` 目录。
 3. 将 `craftengine-pack` 的内容复制到：
 
    ```text
@@ -36,10 +38,10 @@
 
    该目录下应直接包含 `pack.yml`、`configuration` 和 `resourcepack`。
 
-4. 重启服务器。若只更新 CE 内容包，可执行 `/ce reload all`；若只更新本插件 `config.yml`，可执行 `/ra reload`。
+4. 从 0.1.0/0.1.1 升级到 0.1.2 时必须同时替换插件 JAR 和 CE 内容包，然后完整重启服务器；若以后只更新 CE 内容包，可执行 `/ce reload all`，若只更新本插件 `config.yml`，可执行 `/ra reload`。
 5. 让玩家重新接受服务器资源包。
 
-完整分发包 `build/distributions/RookieArcheology-0.1.0-dist.zip` 已按上述服务器目录结构整理，可直接解压到服务端根目录后检查路径。
+完整分发包 `build/distributions/RookieArcheology-0.1.2-dist.zip` 已按上述服务器目录结构整理，可直接解压到服务端根目录后检查路径。
 
 ## 发放与放置
 
@@ -96,8 +98,8 @@
 产物：
 
 ```text
-build/libs/RookieArcheology-0.1.0.jar
-build/distributions/RookieArcheology-0.1.0-dist.zip
+build/libs/RookieArcheology-0.1.2.jar
+build/distributions/RookieArcheology-0.1.2-dist.zip
 ```
 
 重新读取原 Oraxen 清单并生成 CE 配置：
@@ -114,7 +116,7 @@ build/distributions/RookieArcheology-0.1.0-dist.zip
 
 校验报告位于 `craftengine-pack/ASSET_VALIDATION.md`。当前迁移结果为 65 个模型、33 张纹理、0 个缺失引用；原配置里复用其他模型的四个 ID 会在报告中明确保留，不会伪造缺失模型。
 
-项目已在隔离的 Paper 1.21.4 build 232 + CraftEngine 26.8.1 服务端完成加载、命令、注册表和家具 variant 跨重启冒烟测试。完整证据与尚需客户端目视验收的项目见 `SMOKE_TEST.md`。
+项目已在隔离的 Paper 1.21.4 build 232 + CraftEngine 26.8.1 服务端通过 Mineflayer 4.38.0 真实协议测试：15/15 个场景、168/168 条断言通过。测试覆盖客户端左/右键数据包、全部考古流程、耐久与掉落、同 tick 连击、灯具切换、潜行拆除、普通家具掉落、跨重启持久化以及最终实体清理。完整结论见 `SMOKE_TEST.md`，可复现步骤见 `e2e/mineflayer/README.md`。
 
 ## 目录
 
@@ -128,6 +130,7 @@ RookieArcheology/
 │  ├─ configuration/items/
 │  ├─ configuration/furniture/
 │  └─ resourcepack/assets/elitefantasy/
+├─ e2e/mineflayer/                真实 Minecraft 协议端到端测试与证据
 ├─ tools/                         CE 配置生成与资源校验脚本
 └─ build.gradle.kts
 ```

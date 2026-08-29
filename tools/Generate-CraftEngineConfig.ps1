@@ -146,7 +146,6 @@ function Add-Furniture {
         [void]$furnitureYaml.AppendLine('        elements:')
         [void]$furnitureYaml.AppendLine('          - type: item_display')
         [void]$furnitureYaml.AppendLine("            item: elitefantasy:$($variantEntry.Value)")
-        [void]$furnitureYaml.AppendLine('            display_transform: fixed')
         [void]$furnitureYaml.AppendLine('            billboard: fixed')
         [void]$furnitureYaml.AppendLine('            position: 0,0.5,0')
         [void]$furnitureYaml.AppendLine('        hitboxes:')

@@ -14,7 +14,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fish_destroyed_sand_1
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -31,7 +30,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fish_destroyed_sand_2
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -48,7 +46,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fish_destroyed_sand_3
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -80,7 +77,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fish_destroyed_sand_6
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -97,7 +93,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fish_destroyed_sand_5
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -114,7 +109,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fish_destroyed_sand_4
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -146,7 +140,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:dinosaur_fosil_sand_0
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -163,7 +156,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:dinosaur_fosil_sand_1
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -180,7 +172,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:dinosaur_fosil_sand_2
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -212,7 +203,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:mob_fosil_sand_1
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -229,7 +219,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:mob_fosil_sand_2
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -246,7 +235,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:mob_fosil_sand_3
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -278,7 +266,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fossil_shell_sand_0
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -295,7 +282,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fossil_shell_sand_1
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -312,7 +298,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fossil_shell_sand_2
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -344,7 +329,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fish_destroyed_2
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -375,7 +359,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fish_destroyed_3
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -406,7 +389,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fossil_shell_stone_0
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -423,7 +405,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fossil_shell_stone_1
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -440,7 +421,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fossil_shell_stone_2
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -457,7 +437,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fossil_shell_stone_3
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -474,7 +453,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fossil_shell_stone_4
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -491,7 +469,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fossil_shell_stone_5
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -508,7 +485,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fossil_shell_stone_6
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -525,7 +501,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fossil_shell_stone_7
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -542,7 +517,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fossil_shell_stone_8
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -559,7 +533,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fossil_shell_stone_9
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -576,7 +549,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fossil_shell_stone_10
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -593,7 +565,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fossil_shell_stone_11
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -610,7 +581,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fossil_shell_stone_12
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -627,7 +597,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fossil_shell_stone_13
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -644,7 +613,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fossil_shell_stone_14
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -661,7 +629,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fossil_shell_stone_15
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -693,7 +660,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:big_lantern_off
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -709,7 +675,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:big_lantern_on
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -740,7 +705,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:small_flashlight_off
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -756,7 +720,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:small_flashlight
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -787,7 +750,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:candle_support
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -818,7 +780,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:deepslate_fence
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -849,7 +810,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:dinosaur_fosil_1
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -880,7 +840,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fish_clean_1
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -911,7 +870,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fish_clean_2
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -942,7 +900,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fish_clean_3
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -973,7 +930,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fish_destroyed_1
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -1004,7 +960,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:flashlight
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -1035,7 +990,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fossil_shell_1
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -1066,7 +1020,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:fossil_shell_2
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -1097,7 +1050,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:gradine
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -1128,7 +1080,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:magnifying_glass
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -1159,7 +1110,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:mob_fosil_1
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -1190,7 +1140,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:sand_fence
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -1221,7 +1170,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:stone_fence
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -1252,7 +1200,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:wood_fence
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -1283,7 +1230,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:acacia_fence
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -1314,7 +1260,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:bambo_fence
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -1345,7 +1290,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:birch_fence
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -1376,7 +1320,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:cherry_fence
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -1407,7 +1350,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:crimson_fence
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -1438,7 +1380,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:darkoak_fence
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -1469,7 +1410,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:mangrove_fence
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -1500,7 +1440,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:spruce_fence
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:
@@ -1531,7 +1470,6 @@ furniture:
         elements:
           - type: item_display
             item: elitefantasy:warped_fence
-            display_transform: fixed
             billboard: fixed
             position: 0,0.5,0
         hitboxes:

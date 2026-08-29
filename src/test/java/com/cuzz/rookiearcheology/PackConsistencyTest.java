@@ -145,6 +145,33 @@ final class PackConsistencyTest {
     }
 
     @Test
+    void furnitureDisplaysAndHitboxesShareTheSameUntransformedAnchor() throws IOException {
+        Map<String, Object> furniture = section(loadYaml("craftengine-pack/configuration/furniture/content.yml"), "furniture");
+
+        for (Map.Entry<String, Object> furnitureEntry : furniture.entrySet()) {
+            for (Object rawVariant : section(map(furnitureEntry.getValue(), "furniture"), "variants").values()) {
+                Map<String, Object> variant = map(rawVariant, "variant");
+                Map<String, Object> element = map(list(variant.get("elements"), "elements").getFirst(), "element");
+                assertEquals("item_display", element.get("type"));
+                assertEquals("0,0.5,0", element.get("position"));
+                assertFalse(element.containsKey("display_transform"),
+                        furnitureEntry.getKey() + " must not apply legacy Oraxen fixed transforms");
+
+                Map<String, Object> hitbox = map(list(variant.get("hitboxes"), "hitboxes").getFirst(), "hitbox");
+                assertEquals("0,0,0", hitbox.get("position"));
+                if ("shulker".equals(hitbox.get("type"))) {
+                    assertEquals(1, number(hitbox.get("scale")).intValue());
+                    assertEquals(0, number(hitbox.get("peek")).intValue());
+                } else {
+                    assertEquals("interaction", hitbox.get("type"));
+                    assertEquals(1, number(hitbox.get("width")).intValue());
+                    assertEquals(1, number(hitbox.get("height")).intValue());
+                }
+            }
+        }
+    }
+
+    @Test
     void everyConfiguredModelAndEliteFantasyTextureExists() throws IOException {
         Map<String, Object> items = section(loadYaml("craftengine-pack/configuration/items/content.yml"), "items");
         Path assets = PACK.resolve("resourcepack/assets");
