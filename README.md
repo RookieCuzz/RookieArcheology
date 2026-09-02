@@ -4,13 +4,11 @@
 
 普通考古走原版可疑沙子/沙砾，大型化石保留自定义模型与分工序工具，之后在实体修复台清理、拼合，再解锁个人图鉴、领取一次性奖励、向公共馆捐赠。
 
-## 安装和升级
+## 安装
 
-**0.1.x 升级必须先停服备份世界。旧考古/鱼骨清理实例会被删除，不转换阶段。** 先阅读 [UPGRADING.md](UPGRADING.md)，不要直接覆盖生产服。
-
-1. 将 RookieArcheology-0.2.0.jar 放入 plugins，并移走旧版同名插件 JAR。
-2. 将独立内容包的 pack.yml、configuration、resourcepack 放到 plugins/CraftEngine/resources/rookie_archeology 下。替换旧包，不要同时加载两份相同命名空间的内容。
-3. 完整重启服务器。首次自动生成 plugins/RookieArcheology/config.yml；识别到 0.1.x 的旧 sites 格式时，先备份旧文件再启用新版默认配置。
+1. 将 RookieArcheology-0.2.0.jar 放入 plugins。
+2. 将独立内容包的 pack.yml、configuration、resourcepack 放到 plugins/CraftEngine/resources/rookie_archeology 下，并确保没有第二份使用 elitefantasy 命名空间的重复内容。
+3. 完整启动服务器。首次运行自动生成 plugins/RookieArcheology/config.yml 和 rookie-archeology.db。
 4. 执行 /ce reload all 生成、应用 CE 资源包，让真实客户端重新接受资源包。仅修改 RA 配置时执行 /ra reload。
 5. 检查日志的 “Validated CE content: 3 large sites, 5 artifacts.”，并按 [SMOKE_TEST.md](SMOKE_TEST.md) 验收。
 
@@ -104,7 +102,7 @@
 
 奖励必须手动点击菜单领取。默认每种首次解锁 4 颗绿宝石；全五种额外 8 颗绿宝石及一把考古镐。稳定奖励 ID 按玩家 UUID 记录，只能领取一次，重载或重启不会清零。
 
-管理命令还包括 /ra reload、/ra debug、/ra legacy purge <world|all>、/ra legacy status。/ra debug reviews 列出需要人工核查的中断事务。
+管理命令还包括 /ra reload、/ra debug。/ra debug reviews 列出需要人工核查的中断事务。
 
 权限 rookiearcheology.admin 默认 OP；rookiearcheology.use 默认所有玩家。普通玩家使用菜单不需要管理权限。
 
@@ -137,4 +135,4 @@ pwsh -File tools/Validate-Assets.ps1
 - build/distributions/RookieArcheology-0.2.0-dist.zip
 - build/distributions/RookieArcheology-0.2.0-config.yml（独立默认配置）
 
-自动化测试及真实客户端视觉验收是不同项目。当前默认配置补充的验证见 [DEFAULT_CONFIG_VERIFICATION.md](DEFAULT_CONFIG_VERIFICATION.md)；初始构建的完整玩法基线见 [TEST_EVIDENCE.md](TEST_EVIDENCE.md)。Mineflayer 不证明模型渲染、古物露出或像素级对齐正确。
+自动化测试及真实客户端视觉验收是不同项目。当前构建的验证范围见 [TEST_EVIDENCE.md](TEST_EVIDENCE.md)。Mineflayer 不证明模型渲染、古物露出或像素级对齐正确。

@@ -1,6 +1,6 @@
 # 0.2.0 配置说明
 
-默认文件随插件生成到 plugins/RookieArcheology/config.yml，格式版本必须是 2。旧 sites/tools/stages 字符串列表等 0.1.x 格式不再兼容解析；升级会备份旧文件。
+默认文件随插件首次启动生成到 plugins/RookieArcheology/config.yml，格式版本必须是 2。插件只读取当前格式，不包含旧格式探测、迁移或世界实例清理逻辑。
 
 /ra reload 先读取候选配置并校验全部 CE 引用，再整体替换。失败保留上一次有效配置；已埋入方块的古物、个人进度、历史奖励和捐赠不重置。成功重载会关闭修复菜单并退回/暂存材料。
 
@@ -136,7 +136,7 @@ first_fish 等奖励键是永久领奖标识。调整名称、奖励内容不会
 
 - 方块 TileState：native_site、native_generation、native_item 及原版内藏 ItemStack。
 - CE 家具：当前 variant。
-- RA 实体 PDC：instance_version=2、stage_variant、stage_hits、museum_exhibit / museum_label。
+- RA 实体 PDC：stage_variant、stage_hits、museum_exhibit / museum_label。
 - SQLite records：原版点、工作台、讲台/公共馆、展位。
 - SQLite events/progress/unlocks：实际玩法事件及个人记录。
 - SQLite reward_claims/donations：唯一领取和捐赠历史。

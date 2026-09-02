@@ -2,7 +2,7 @@
 
 v2.js 只连接 127.0.0.1:25570 的隔离测试服，版本固定 1.21.4。管理员账号 RookieE2E 必须是 OP；本机 .mineflayer-test/server 必须运行 Paper 1.21.4 + CE 26.8.1 + 当前构建的 RA JAR。
 
-脚本会创建两个新测试玩家和有界测试场地，改隔离服的 keepInventory、doImmediateRespawn、昼夜设置，使用管理员命令布置方块/发物品，并扫描旧家具。**禁止对生产服运行。** 先备份测试世界。
+脚本会创建两个新测试玩家和有界测试场地，改隔离服的 keepInventory、doImmediateRespawn、昼夜设置，并使用管理员命令布置方块和发放测试物品。**禁止对生产服运行。**
 
 ## 准备
 
@@ -25,13 +25,13 @@ node v2.js stop
 node v2.js restart
 ~~~
 
-all 创建独立玩家/场地，覆盖真实原版刷洗、大型家具放置与操作、修复菜单、领奖、同时捐赠、旧实例全量清理。stop 故意留下一个打开且含材料的菜单后正常停服；restart 验证埋藏物、阶段内进度、图鉴、领奖、待领取、馆藏和关闭服务器的材料归还。
+all 创建独立玩家/场地，覆盖真实原版刷洗、大型家具放置与操作、修复菜单、领奖和同时捐赠。stop 故意留下一个打开且含材料的菜单后正常停服；restart 验证埋藏物、阶段内进度、图鉴、领奖、待领取、馆藏和关闭服务器的材料归还。
 
 extra 补查普通玩家权限、装饰掉落、小手电、模型/碰撞体原点、部分刷洗后重置内部计数、未加载点重置。配置回退可在隔离服手动把 fish 池第一条 weight 改成 intentionally-invalid-number 后运行 config-invalid，再恢复为 1 并运行 config-valid；停服前必须恢复有效配置。
 
-分组调试可用 native、large、restore、pending、rewards、museum、legacy。不要把同一玩家已领取奖励后的重跑当成新玩家验收。正式结论需要 all --new 的全新运行。
+分组调试可用 native、large、restore、pending、rewards、museum。不要把同一玩家已领取奖励后的重跑当成新玩家验收。正式结论需要 all --new 的全新运行。
 
-脚本比较 build/libs JAR 和实际部署 JAR 的 SHA-256；JAR 改变后必须启动 --new，不能沿用旧通过记录。旧报告移到 evidence-v2/archive，不纳入分发包。v1 的 e2e.js 和旧 evidence 仅供历史追溯，不能作为 0.2.0 结论。
+脚本比较 build/libs JAR 和实际部署 JAR 的 SHA-256；JAR 改变后必须启动 --new，不能沿用以前的通过记录。历史报告仅供追溯，不纳入分发包。
 
 ## 测试方式与限制
 

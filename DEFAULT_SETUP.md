@@ -8,7 +8,7 @@
 
 已有服务器：先备份原配置，把新默认配置 native-pools 下的 riverbank、beach、mixed 三个条目合并进去，再执行 /ra reload。不要复制出第二个 native-pools 根节点，不要覆盖自己的工具、配方、奖励或冷却设置。已有点的古物不会随重载重新抽取。
 
-分发 ZIP 提供 config.example.yml 作对照；另有独立的 RookieArcheology-0.2.0-config.yml。升级 JAR 不会自动合并或覆盖已存在的 config.yml。
+分发 ZIP 提供 config.example.yml 作对照；另有独立的 RookieArcheology-0.2.0-config.yml。插件不会自动合并或覆盖已存在的当前格式 config.yml。
 
 ## 2. 普通考古点
 
@@ -45,7 +45,7 @@
 
 ## 3. 三种大型化石与工具
 
-用下列命令发放后，让管理员手持家具物品实际放置。把 <玩家名> 替换成真实玩家名；不要使用 CE 调试 spawn-furniture 绕过放置事件。
+用下列命令发放后，让管理员手持家具物品实际放置。把 <玩家名> 替换成真实玩家名；这样也能覆盖正常的家具放置事件和朝向逻辑。
 
 ~~~text
 /ce item give <玩家名> elitefantasy:dinosaur_fosil_sand_0 1
@@ -117,4 +117,4 @@
 
 默认五项首次收藏各 4 颗绿宝石；全套额外 8 颗和一把考古镐。奖励 ID 沿用 first_fish 等原有稳定标识，不能通过改名调整顺序。检查登记和阶段时使用 /ra debug。
 
-这是一套默认布置说明，不会代替世界备份。0.1.x 升级的旧实例删除规则仍然适用，请先阅读 UPGRADING.md。
+这是一套默认布置说明，不会代替日常服务器备份。

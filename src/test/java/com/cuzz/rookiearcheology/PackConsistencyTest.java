@@ -258,6 +258,21 @@ final class PackConsistencyTest {
     }
 
     @Test
+    void freshInstallHasNoMigrationOrCleanupSurface() throws IOException {
+        String pluginYml = Files.readString(ROOT.resolve("src/main/resources/plugin.yml"), StandardCharsets.UTF_8);
+        String pluginMain = Files.readString(ROOT.resolve("src/main/java/com/cuzz/rookiearcheology/RookieArcheologyPlugin.java"), StandardCharsets.UTF_8);
+        String command = Files.readString(ROOT.resolve("src/main/java/com/cuzz/rookiearcheology/command/RookieCommand.java"), StandardCharsets.UTF_8);
+
+        assertFalse(pluginYml.contains("legacy"));
+        assertFalse(pluginMain.contains("config-v0.1"));
+        assertFalse(pluginMain.contains("LegacyCleanupService"));
+        assertFalse(command.contains("\"legacy\""));
+        assertFalse(Files.exists(ROOT.resolve("src/main/java/com/cuzz/rookiearcheology/service/LegacyCleanupService.java")));
+        assertFalse(Files.exists(ROOT.resolve("src/main/java/com/cuzz/rookiearcheology/storage/EntityRegionIndex.java")));
+        assertFalse(Files.exists(ROOT.resolve("UPGRADING.md")));
+    }
+
+    @Test
     void retiredSitesCannotBePlacedButTheirModelItemsRemain() throws IOException {
         Map<String, Object> items = section(loadYaml("craftengine-pack/configuration/items/content.yml"), "items");
         Map<String, Object> furniture = section(loadYaml("craftengine-pack/configuration/furniture/content.yml"), "furniture");

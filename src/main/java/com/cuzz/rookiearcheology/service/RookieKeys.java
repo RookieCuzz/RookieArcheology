@@ -3,7 +3,6 @@ import org.bukkit.NamespacedKey;
 public final class RookieKeys {
     private RookieKeys() { }
     private static NamespacedKey key(String value) { return new NamespacedKey("rookiearcheology", value); }
-    public static final NamespacedKey INSTANCE_VERSION = key("instance_version");
     public static final NamespacedKey STAGE_VARIANT = key("stage_variant");
     public static final NamespacedKey STAGE_HITS = key("stage_hits");
     public static final NamespacedKey NATIVE_SITE = key("native_site");

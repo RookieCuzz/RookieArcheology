@@ -12,7 +12,7 @@ import org.bukkit.Bukkit;
 import org.bukkit.configuration.file.YamlConfiguration;
 import org.bukkit.event.*;
 import org.bukkit.plugin.java.JavaPlugin;
-import java.nio.file.*;
+import java.nio.file.Files;
 import java.util.logging.Level;
 
 public final class RookieArcheologyPlugin extends JavaPlugin implements Listener {
@@ -21,7 +21,6 @@ public final class RookieArcheologyPlugin extends JavaPlugin implements Listener
     private WorldIndex index;
     private NativeArchaeologyService nativeSites;
     private MuseumService museums;
-    private LegacyCleanupService legacy;
     private MenuService menus;
     private DeliveryService deliveries;
     private CooldownService cooldowns;
@@ -30,14 +29,6 @@ public final class RookieArcheologyPlugin extends JavaPlugin implements Listener
             Files.createDirectories(getDataFolder().toPath());
             saveDefaultConfig();
             YamlConfiguration config = readConfiguration();
-            if (config.getInt("config-version", 1) == 1 && config.isConfigurationSection("sites")) {
-                Path source = getDataFolder().toPath().resolve("config.yml");
-                Path backup = getDataFolder().toPath().resolve("config-v0.1-backup-" + System.currentTimeMillis() + ".yml");
-                Files.copy(source, backup);
-                saveResource("config.yml", true);
-                getLogger().warning("旧配置已备份为 " + backup.getFileName() + "；启用 v2 默认配置，不迁移旧家具阶段。");
-                config = readConfiguration();
-            }
             registry = new ArchaeologyRegistry(this);
             registry.load(config);
             store = new RookieStorage(getDataFolder().toPath().resolve("rookie-archeology.db"));
@@ -54,9 +45,8 @@ public final class RookieArcheologyPlugin extends JavaPlugin implements Listener
             JournalService journal = new JournalService(registry, store, items, deliveries);
             museums = new MuseumService(this, registry, index, store, items, operations);
             nativeSites = new NativeArchaeologyService(this, registry, index, items, journal);
-            legacy = new LegacyCleanupService(this, registry, operations);
             menus = new MenuService(this, registry, index, store, items, deliveries, journal, museums);
-            for (Listener listener : new Listener[]{this, museums, nativeSites, legacy, menus,
+            for (Listener listener : new Listener[]{this, museums, nativeSites, menus,
                     new ArchaeologyListener(this, registry, cooldowns, new FeedbackService(this, registry), operations, items, journal)})
                 getServer().getPluginManager().registerEvents(listener, this);
             var command = getCommand("ra");
@@ -85,10 +75,9 @@ public final class RookieArcheologyPlugin extends JavaPlugin implements Listener
         return config;
     }
     private void readyContent() {
-        if (registry == null || legacy == null) return;
+        if (registry == null) return;
         ValidationSummary summary = registry.validateAgainstCraftEngine();
         if (registry.ready()) {
-            legacy.loadedCleanup();
             museums.reconcileAll();
             getLogger().info("Validated CE content: " + summary.sites() + " large sites, " + registry.artifacts().size() + " artifacts.");
         }
@@ -119,7 +108,6 @@ public final class RookieArcheologyPlugin extends JavaPlugin implements Listener
     public WorldIndex index() { return index; }
     public NativeArchaeologyService nativeSites() { return nativeSites; }
     public MuseumService museums() { return museums; }
-    public LegacyCleanupService legacy() { return legacy; }
     public MenuService menus() { return menus; }
     public DeliveryService deliveries() { return deliveries; }
     public CooldownService cooldowns() { return cooldowns; }

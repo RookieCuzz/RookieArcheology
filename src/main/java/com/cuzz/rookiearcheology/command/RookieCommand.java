@@ -36,11 +36,6 @@ public final class RookieCommand implements CommandExecutor, TabCompleter {
                 case "museum" -> museum(sender, args);
                 case "site" -> { admin(sender); site(sender, args); }
                 case "station" -> { admin(sender); station(sender, args); }
-                case "legacy" -> {
-                    admin(sender);
-                    if (args.length > 1 && args[1].equalsIgnoreCase("purge")) { need(args, 3, "/ra legacy purge <world|all>"); plugin.legacy().purge(sender, args[2]); }
-                    else sender.sendMessage(plugin.legacy().status());
-                }
                 case "reload" -> {
                     admin(sender);
                     var result = plugin.reloadRookieConfig();
@@ -124,7 +119,6 @@ public final class RookieCommand implements CommandExecutor, TabCompleter {
         if (furniture != null) {
             player.sendMessage("Furniture: " + furniture.id());
             player.sendMessage("Variant: " + furniture.currentVariant().name());
-            player.sendMessage("Instance-v2: " + ArchaeologyListener.current(furniture));
             var site = plugin.registry().site(furniture.id());
             if (site != null) {
                 var stage = site.stage(furniture.currentVariant().name());
@@ -170,20 +164,19 @@ public final class RookieCommand implements CommandExecutor, TabCompleter {
     private static void need(String[] args, int length, String usage) { if (args.length < length) throw new IllegalArgumentException(usage); }
     private static void help(CommandSender sender) {
         sender.sendMessage("/ra journal | rewards | claim [all] | museum [id]");
-        if (sender.hasPermission("rookiearcheology.admin")) sender.sendMessage("/ra site | station | museum create/exhibit/enable/disable | legacy purge/status | reload | debug [reviews]");
+        if (sender.hasPermission("rookiearcheology.admin")) sender.sendMessage("/ra site | station | museum create/exhibit/enable/disable | reload | debug [reviews]");
     }
     @Override public List<String> onTabComplete(@NotNull CommandSender sender, @NotNull Command command, @NotNull String alias, @NotNull String[] args) {
         List<String> values = new ArrayList<>();
         boolean admin = sender.hasPermission("rookiearcheology.admin");
         if (args.length == 1) {
             values.addAll(List.of("journal", "rewards", "claim", "museum"));
-            if (admin) values.addAll(List.of("site", "station", "legacy", "reload", "debug"));
+            if (admin) values.addAll(List.of("site", "station", "reload", "debug"));
         } else if (args.length == 2) {
             switch (args[0]) {
                 case "site" -> { if (admin) values.addAll(List.of("create", "reset", "remove")); }
                 case "station" -> { if (admin) values.addAll(List.of("add", "remove")); }
                 case "museum" -> { values.addAll(plugin.index().museums().keySet()); if (admin) values.addAll(List.of("create", "exhibit", "enable", "disable")); }
-                case "legacy" -> { if (admin) values.addAll(List.of("purge", "status")); }
                 case "debug" -> { if (admin) values.add("reviews"); }
                 case "claim" -> values.add("all");
                 default -> { }
@@ -192,7 +185,6 @@ public final class RookieCommand implements CommandExecutor, TabCompleter {
             if (args[0].equals("site") && args.length == 3) { values.addAll(plugin.index().sites().keySet()); if (args[1].equals("reset")) values.add("all"); }
             if (args[0].equals("site") && args[1].equals("create") && args.length == 4) values.addAll(plugin.registry().pools().keySet());
             if (args[0].equals("station") && args.length == 3) values.addAll(plugin.index().stations().keySet());
-            if (args[0].equals("legacy") && args.length == 3) { values.add("all"); Bukkit.getWorlds().forEach(w -> values.add(w.getName())); }
             if (args[0].equals("museum")) {
                 if (args[1].equals("exhibit")) {
                     if (args.length == 3) values.addAll(List.of("set", "unset"));

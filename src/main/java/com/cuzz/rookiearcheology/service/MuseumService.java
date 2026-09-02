@@ -147,7 +147,6 @@ public final class MuseumService implements Listener {
             if (furniture == null) return;
             keep = furniture.getBukkitEntity();
             keep.getPersistentDataContainer().set(RookieKeys.MUSEUM_EXHIBIT, PersistentDataType.STRING, exhibit.id());
-            keep.getPersistentDataContainer().set(RookieKeys.INSTANCE_VERSION, PersistentDataType.INTEGER, 2);
             keep.setInvulnerable(true);
             furniture.saveIfDirty();
         }

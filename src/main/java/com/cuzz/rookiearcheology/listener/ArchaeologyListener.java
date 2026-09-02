@@ -34,10 +34,6 @@ public final class ArchaeologyListener implements Listener {
         this.plugin = plugin; this.registry = registry; this.cooldowns = cooldowns; this.feedback = feedback;
         this.operations = operations; this.items = items; this.journal = journal;
     }
-    public static boolean current(BukkitFurniture furniture) {
-        var entity = furniture.getBukkitEntity();
-        return entity != null && entity.getPersistentDataContainer().getOrDefault(RookieKeys.INSTANCE_VERSION, PersistentDataType.INTEGER, 0) >= 2;
-    }
     public static int progress(BukkitFurniture furniture) {
         var entity = furniture.getBukkitEntity();
         if (entity == null) return 0;
@@ -54,7 +50,6 @@ public final class ArchaeologyListener implements Listener {
     @EventHandler(priority = EventPriority.MONITOR, ignoreCancelled = true)
     public void placed(FurniturePlaceEvent event) {
         if (registry.site(event.furniture().id()) == null) return;
-        event.furniture().getBukkitEntity().getPersistentDataContainer().set(RookieKeys.INSTANCE_VERSION, PersistentDataType.INTEGER, 2);
         saveProgress(event.furniture(), 0);
     }
     @EventHandler(priority = EventPriority.HIGHEST, ignoreCancelled = true)
@@ -64,7 +59,7 @@ public final class ArchaeologyListener implements Listener {
         if (site == null) return;
         event.setCancelled(true);
         Player player = event.player();
-        if (!player.hasPermission("rookiearcheology.use") || !registry.ready() || !current(furniture) || !furniture.isValid()) return;
+        if (!player.hasPermission("rookiearcheology.use") || !registry.ready() || !furniture.isValid()) return;
         StageDefinition stage = site.stage(furniture.currentVariant().name());
         if (stage == null) { player.sendMessage("家具阶段不在当前配置中，未执行操作。"); return; }
         int slot = player.getInventory().getHeldItemSlot();
@@ -162,7 +157,7 @@ public final class ArchaeologyListener implements Listener {
             dismantle(event.player(), event.furniture(), site);
     }
     private void dismantle(Player player, BukkitFurniture furniture, SiteDefinition site) {
-        if (!current(furniture) || !player.hasPermission("rookiearcheology.use") || !pending.add(furniture.uuid())) return;
+        if (!player.hasPermission("rookiearcheology.use") || !pending.add(furniture.uuid())) return;
         operations.runNextTick(() -> {
             try {
                 if (!player.isOnline() || !player.isSneaking() || !furniture.isValid()) return;

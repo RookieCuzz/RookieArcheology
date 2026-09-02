@@ -69,20 +69,10 @@ tasks {
         from("SMOKE_TEST.md")
         from("CONFIGURATION.md")
         from("DEFAULT_SETUP.md")
-        from("DEFAULT_CONFIG_VERIFICATION.md")
-        from("UPGRADING.md")
         from("TEST_EVIDENCE.md")
         from("src/main/resources/config.yml") {
             into("plugins/RookieArcheology")
             rename { "config.example.yml" }
-        }
-        from("e2e/mineflayer/evidence-v2") {
-            into("test-evidence/mineflayer")
-            exclude("archive/**")
-        }
-        from("e2e/mineflayer/evidence-defaults") {
-            into("test-evidence/defaults")
-            exclude("archive/**")
         }
         from("build/test-results/test") {
             into("test-evidence/unit")

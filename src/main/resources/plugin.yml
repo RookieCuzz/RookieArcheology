@@ -9,10 +9,10 @@ depend:
 commands:
   ra:
     description: Archaeology, restoration, collections and museum management
-    usage: /ra <journal|rewards|claim|museum|site|station|legacy|reload|debug>
+    usage: /ra <journal|rewards|claim|museum|site|station|reload|debug>
 permissions:
   rookiearcheology.admin:
-    description: Manage archaeology sites, stations, museums and legacy cleanup
+    description: Manage archaeology sites, stations and museums
     default: op
   rookiearcheology.use:
     description: Use archaeology, restoration, collection and museum features

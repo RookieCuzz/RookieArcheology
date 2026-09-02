@@ -192,8 +192,6 @@ async function placeFurniture(bot, key, offset) {
     check(model && Math.min(model.yaw % 90, 90 - model.yaw % 90) < 1, `four-direction furniture ${key}`, { inputYaw, visuals })
   else check(!!model, `finished/decorative furniture model ${key}`, { inputYaw, visuals })
   await teleport(bot, p)
-  const info = await debug(bot, p)
-  if (['dinosaur_fosil_sand_0', 'mob_fosil_sand_1', 'fossil_shell_stone_0'].includes(key)) check(info.includes('Instance-v2: true'), `new persistent version mark ${key}`, { info })
   return p
 }
 async function hit(bot, p, options = {}) {
@@ -462,78 +460,13 @@ async function museumTests() {
   check(Number(scalar("SELECT count(*) FROM records WHERE kind='museum' AND id LIKE ?", museum + '%')) === 2, 'multiple independent public museums can be registered')
 }
 
-const legacyIds = ['fish_destroyed_sand_1', 'fish_destroyed_sand_6', 'fossil_shell_sand_0', 'dinosaur_fosil_sand_0', 'mob_fosil_sand_1', 'fossil_shell_stone_0', 'fish_destroyed_2', 'fish_destroyed_3']
-async function summonLegacy(key, p, label, version = 0) {
-  const tags = { Tags: [label], BukkitValues: { 'craftengine:furniture_id': id(key), 'rookiearcheology:instance_version': version } }
-  const reply = await cmd(admin, `/summon minecraft:item_display ${p.x + .5} ${p.y} ${p.z + .5} ${JSON.stringify(tags)}`, 300)
-  check(reply.some(m => m.includes('Summoned')), `legacy fixture ${label} summoned`, { reply })
-}
-async function legacyTests() {
-  const p = pos(139)
-  // Exact known fixtures in the existing loaded scene; never delete by proximity.
-  for (let i = 0; i < legacyIds.length; i++) await summonLegacy(legacyIds[i], p.offset(0, 0, 3), `ra2old_${state.tag}_${i}`)
-  await block(p.offset(1, 0, 3), 'barrier')
-  const finish = await placeFurniture(a, 'fish_clean_1', 135)
-  const decor = await placeFurniture(a, 'big_lantern_off', 151)
-  const far = pos(4096)
-  const start = admin.messages.length
-  await cmd(admin, `/forceload add ${far.x} ${far.z}`, 300)
-  await until(() => admin.messages.slice(start).some(m => /force load|already marked|already forced|No chunks were/.test(m)), 'unloaded legacy fixture chunk creation', 60000)
-  await summonLegacy('fish_destroyed_3', far, `ra2far_${state.tag}`)
-  await cmd(admin, '/save-all flush', 800)
-  await cmd(admin, `/forceload remove ${far.x} ${far.z}`, 350)
-  let unloaded = false
-  for (let i = 0; i < 35; i++) {
-    const replies = await cmd(admin, `/execute unless loaded ${far.x} ${far.y} ${far.z} run say RA2_UNLOADED_${state.tag}`, 500)
-    if (replies.some(m => m.includes(`RA2_UNLOADED_${state.tag}`))) { unloaded = true; break }
-    await sleep(500)
-  }
-  check(unloaded, 'legacy fixture is actually in an unloaded saved entity chunk before purge')
-  const beforeDropped = drops(a, p).length
-  await cmd(a, '/ra legacy purge world', 600)
-  let last
-  for (let i = 0; i < 480; i++) {
-    last = (await cmd(a, '/ra legacy status', 300)).join('\n')
-    if (last.includes('running=false')) break
-    if (i % 10 === 0) { emit('legacy-progress', { message: last }); save() }
-    await sleep(700)
-  }
-  check(last?.includes('running=false') && last.includes('failures=0') && Number(last.match(/removed=(\d+)/)?.[1]) >= 9, 'full legacy purge completes loaded and unloaded fixtures without failure', { last })
-  const log = fs.readFileSync(path.join(root, '.mineflayer-test/server/logs/latest.log'), 'utf8')
-  for (const key of legacyIds) check(log.includes(`LEGACY_PURGE removed id=${id(key)}`), `legacy whitelist audit contains ${key}`)
-  for (let i = 0; i < legacyIds.length; i++) {
-    const answer = await cmd(admin, `/execute unless entity @e[tag=ra2old_${state.tag}_${i}] run say RA2_REMOVED_${state.tag}_${i}`)
-    check(answer.some(m => m.includes(`RA2_REMOVED_${state.tag}_${i}`)), `this run's exact legacy fixture removed ${legacyIds[i]}`)
-  }
-  check(log.includes(`xyz=${far.x + .5},${far.y}.0,${far.z + .5}`), 'audit confirms removal at the formerly unloaded chunk coordinates')
-  const gone = await cmd(admin, `/execute unless entity @e[tag=ra2far_${state.tag}] run say RA2_FAR_REMOVED_${state.tag}`)
-  check(gone.some(m => m.includes(`RA2_FAR_REMOVED_${state.tag}`)), 'previously unloaded legacy anchor is removed after indexed purge')
-  await teleport(a, p)
-  check(a.blockAt(p.offset(1, 0, 3)).name === 'barrier' && remainingFurniture(a, p.offset(0, 0, 3)).length === 0 && drops(a, p.offset(0, 0, 3)).length === 0, 'legacy purge removes owned colliders without drops and preserves an unrelated adjacent barrier')
-  await teleport(a, new Vec3(...state.partialRestart))
-  const partial = await debug(a, new Vec3(...state.partialRestart))
-  check(partial.includes('Instance-v2: true') && partial.includes('Hits: 1/2'), 'new same-ID v2 instance and in-stage progress survive legacy purge', { partial })
-  await teleport(a, finish)
-  check((await debug(a, finish)).includes('Furniture: elitefantasy:fish_clean_1'), 'completed fossil furniture is not in legacy cleanup scope')
-  await teleport(a, decor)
-  check((await debug(a, decor)).includes('Furniture: elitefantasy:big_lantern_off'), 'neighboring decoration is not deleted by legacy cleanup')
-  // Toggle is still a real right-click interaction, not a debug variant mutation.
-  const interaction = nearby(a, decor).find(e => e.name === 'interaction')
-  await a.lookAt(interaction.position.offset(0, .5, 0), true); await sleep(150)
-  await a.activateEntityAt(interaction, interaction.position.offset(0, .5, 0)); await sleep(500)
-  check((await debug(a, decor)).includes('Variant: lit'), 'existing lantern right-click toggle remains functional')
-  state.legacyStatus = last
-  state.legacyAudit = log.split(/\r?\n/).filter(line => line.includes('LEGACY_PURGE removed'))
-  state.preservedDecor = [decor.x, decor.y, decor.z]
-}
-
 async function restartCheck() {
   const native = state.nativeRestart; const p = new Vec3(...native.p)
   await teleport(a, p); const info = await debug(a, p)
   check(a.blockAt(p).name === native.material && info.includes(native.generation) && info.includes(native.item), 'restart keeps the exact buried CE item and generation, no reroll', { info })
   const partial = new Vec3(...state.partialRestart); await teleport(a, partial)
   const partialInfo = await debug(a, partial)
-  check(partialInfo.includes('Variant: ground') && partialInfo.includes('Hits: 1/2') && partialInfo.includes('Instance-v2: true'), 'CE variant and PDC within-stage progress survive restart', { partialInfo })
+  check(partialInfo.includes('Variant: ground') && partialInfo.includes('Hits: 1/2'), 'CE variant and PDC within-stage progress survive restart', { partialInfo })
   const variant = new Vec3(...state.largeRestart); await teleport(a, variant)
   check((await debug(a, variant)).includes('Variant: stage_1'), 'advanced large-fossil variant survives restart')
   check(Number(scalar('SELECT count(*) FROM unlocks WHERE player=?', a.uuid)) === 5 && Number(scalar('SELECT count(*) FROM reward_claims WHERE player=?', a.uuid)) === 6, 'journal and one-time reward claims persist through restart')
@@ -580,6 +513,11 @@ async function extraTests() {
     await a.activateEntityAt(target, target.position.offset(0, .5, 0)); await sleep(500)
     check((await debug(a, flashlight)).includes(`Variant: ${variant}`), `small flashlight real right click toggles to ${variant}`)
   }
+  const lantern = await placeFurniture(a, 'big_lantern_off', 75)
+  const lanternTarget = nearby(a, lantern).find(e => e.name === 'interaction')
+  await a.lookAt(lanternTarget.position.offset(0, .5, 0), true); await sleep(150)
+  await a.activateEntityAt(lanternTarget, lanternTarget.position.offset(0, .5, 0)); await sleep(500)
+  check((await debug(a, lantern)).includes('Variant: lit'), 'big lantern real right click toggles to lit')
   const site = await nativeCreate(a, 87, 'shell', 'suspicious_sand', 'partial_reset')
   await equip(a, 'minecraft:brush'); await brush(a, site.p, 3200)
   check(a.blockAt(site.p).name === 'suspicious_sand' && Number(a.blockAt(site.p).getProperties().dusted) > 0, 'partial-reset fixture has real native brush progress')
@@ -674,7 +612,6 @@ async function main() {
   if (phase === 'rewards' || phase === 'all') await rewardTests()
   if (phase === 'pending') await pendingDisconnectTest()
   if (phase === 'museum' || phase === 'all') await museumTests()
-  if (phase === 'legacy' || phase === 'all') await legacyTests()
   if (phase === 'restart') await restartCheck()
   if (phase === 'extra') await extraTests()
   if (phase === 'config-invalid' || phase === 'config-valid') await configTests(phase === 'config-invalid')
@@ -687,7 +624,7 @@ async function main() {
     save(); admin.chat('/stop')
     await until(() => bots.every(bot => bot.e2eEnded), 'server closes clients with escrow menu still open', 60000)
   }
-  if (!['native', 'large', 'restore', 'rewards', 'pending', 'museum', 'legacy', 'restart', 'extra', 'config-invalid', 'config-valid', 'stop', 'all'].includes(phase)) throw new Error(`Unimplemented phase ${phase}`)
+  if (!['native', 'large', 'restore', 'rewards', 'pending', 'museum', 'restart', 'extra', 'config-invalid', 'config-valid', 'stop', 'all'].includes(phase)) throw new Error(`Unimplemented phase ${phase}`)
   report.phases[phase].status = 'PASS'; report.phases[phase].finished = new Date().toISOString(); save()
 }
 main().catch(error => { report.phases[phase].status = 'FAIL'; report.phases[phase].error = error.stack; emit('ERROR', { message: error.stack }); process.exitCode = 1 }).finally(async () => { save(); for (const bot of bots) { if (phase !== 'stop' && bot.currentWindow) bot.closeWindow(bot.currentWindow); if (!bot.e2eEnded) bot.quit('RA 0.2 test phase finished') } await sleep(600); db?.close() })
