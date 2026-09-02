@@ -5,7 +5,7 @@ plugins {
 }
 
 group = "com.cuzz.rookiearcheology"
-version = "0.1.2"
+version = "0.2.0"
 
 repositories {
     mavenCentral()
@@ -23,6 +23,7 @@ dependencies {
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
     testImplementation("org.yaml:snakeyaml:2.5")
     testImplementation("com.google.code.gson:gson:2.13.1")
+    testImplementation("org.xerial:sqlite-jdbc:3.47.0.0")
 }
 
 java {
@@ -45,6 +46,8 @@ tasks {
 
     test {
         useJUnitPlatform()
+        inputs.file("src/main/resources/config.yml")
+        inputs.dir("craftengine-pack")
     }
 
     jar {
@@ -53,7 +56,7 @@ tasks {
     }
 
     register<Zip>("distZip") {
-        dependsOn(jar)
+        dependsOn(jar, test)
         archiveFileName.set("RookieArcheology-${project.version}-dist.zip")
         destinationDirectory.set(layout.buildDirectory.dir("distributions"))
         from(jar) {
@@ -64,9 +67,44 @@ tasks {
         }
         from("README.md")
         from("SMOKE_TEST.md")
+        from("CONFIGURATION.md")
+        from("DEFAULT_SETUP.md")
+        from("DEFAULT_CONFIG_VERIFICATION.md")
+        from("UPGRADING.md")
+        from("TEST_EVIDENCE.md")
+        from("src/main/resources/config.yml") {
+            into("plugins/RookieArcheology")
+            rename { "config.example.yml" }
+        }
+        from("e2e/mineflayer/evidence-v2") {
+            into("test-evidence/mineflayer")
+            exclude("archive/**")
+        }
+        from("e2e/mineflayer/evidence-defaults") {
+            into("test-evidence/defaults")
+            exclude("archive/**")
+        }
+        from("build/test-results/test") {
+            into("test-evidence/unit")
+            include("TEST-*.xml")
+        }
+    }
+
+    register<Zip>("packZip") {
+        archiveFileName.set("RookieArcheology-${project.version}-craftengine-pack.zip")
+        destinationDirectory.set(layout.buildDirectory.dir("distributions"))
+        from("craftengine-pack") { into("rookie_archeology") }
+    }
+
+    register<Copy>("defaultConfig") {
+        from("src/main/resources/config.yml")
+        into(layout.buildDirectory.dir("distributions"))
+        rename { "RookieArcheology-${project.version}-config.yml" }
     }
 
     build {
         dependsOn("distZip")
+        dependsOn("packZip")
+        dependsOn("defaultConfig")
     }
 }

@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-08-30T19:24:47.6576534+08:00",
+  "serverStopped": true,
+  "originalConfigBackup": "C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\.mineflayer-test\\backups\\default-config-20260830-191919/config.yml",
+  "originalConfigSha256": "4a6ba273c6bb3ed6df3258c623b11677db3b4dde55b7718b4b27a76a1c1255ec",
+  "restoredConfigSha256": "4a6ba273c6bb3ed6df3258c623b11677db3b4dde55b7718b4b27a76a1c1255ec",
+  "testedDefaultConfigSha256": "2f1454396b6d51c9038a843d642e728dce0d913765aa23dffbf585ade526ecd2",
+  "productionConfigModified": false
+}

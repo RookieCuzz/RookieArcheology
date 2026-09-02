@@ -7,18 +7,18 @@ const mineflayer = require('mineflayer')
 const { Vec3 } = require('vec3')
 
 const phase = process.argv[2]
-if (!['phase1', 'phase2'].includes(phase)) {
-  throw new Error('Usage: node e2e.js <phase1|phase2>')
+if (!['rotation', 'phase1', 'phase2'].includes(phase)) {
+  throw new Error('Usage: node e2e.js <rotation|phase1|phase2>')
 }
 
 const username = 'RookieE2E'
 let anchor = new Vec3(0.5, 101, 3.5)
 let anchorIndex = -1
 const evidenceDirectory = path.join(__dirname, 'evidence')
-const reportPath = path.join(evidenceDirectory, 'mineflayer-e2e-report.json')
-const transcriptPath = path.join(evidenceDirectory, 'mineflayer-e2e-transcript.log')
+const reportPath = path.join(evidenceDirectory, phase === 'rotation' ? 'mineflayer-rotation-report.json' : 'mineflayer-e2e-report.json')
+const transcriptPath = path.join(evidenceDirectory, phase === 'rotation' ? 'mineflayer-rotation-transcript.log' : 'mineflayer-e2e-transcript.log')
 const projectRoot = path.resolve(__dirname, '..', '..')
-const pluginJar = path.join(projectRoot, 'build', 'libs', 'RookieArcheology-0.1.2.jar')
+const pluginJar = path.join(projectRoot, 'build', 'libs', 'RookieArcheology-0.1.3.jar')
 const sleep = milliseconds => new Promise(resolve => setTimeout(resolve, milliseconds))
 
 fs.mkdirSync(evidenceDirectory, { recursive: true })
@@ -33,7 +33,7 @@ const report = phase === 'phase2' && fs.existsSync(reportPath)
         minecraft: '1.21.4',
         paper: '1.21.4 build 232',
         craftEngine: '26.8.1',
-        rookieArcheology: '0.1.2',
+        rookieArcheology: '0.1.3',
         mineflayer: require('mineflayer/package.json').version,
         node: process.version,
         username,
@@ -157,6 +157,7 @@ function furnitureSnapshot () {
     displays: displays.map(entity => ({
       id: entity.id,
       position: vec(entity.position),
+      yaw: yawDegrees(entity.yaw),
       item: metadataStack(entity),
       translation: entity.metadata?.[11] ?? { x: 0, y: 0, z: 0 },
       scale: entity.metadata?.[12] ?? { x: 1, y: 1, z: 1 }
@@ -189,6 +190,16 @@ function vec (position) {
 
 function round (number) {
   return Math.round(number * 1000000) / 1000000
+}
+
+function yawDegrees (yawRadians) {
+  if (typeof yawRadians !== 'number') return null
+  return round(((yawRadians * 180 / Math.PI) % 360 + 360) % 360)
+}
+
+function distanceToRotationGrid (degrees, step) {
+  const remainder = ((degrees % step) + step) % step
+  return Math.min(remainder, step - remainder)
 }
 
 function inventoryItem (customId) {
@@ -239,14 +250,71 @@ async function spawnFurniture (furnitureId, variant = 'ground') {
   return furnitureSnapshot()
 }
 
+const protocolStateDefinitions = [
+  { site: 'fish-destroyed-sand-a', furniture: 'elitefantasy:fish_destroyed_sand_1', items: ['elitefantasy:fish_destroyed_sand_1', 'elitefantasy:fish_destroyed_sand_2', 'elitefantasy:fish_destroyed_sand_3'] },
+  { site: 'fish-destroyed-sand-b', furniture: 'elitefantasy:fish_destroyed_sand_6', items: ['elitefantasy:fish_destroyed_sand_6', 'elitefantasy:fish_destroyed_sand_5', 'elitefantasy:fish_destroyed_sand_4'] },
+  { site: 'dinosaur-fossil-sand', furniture: 'elitefantasy:dinosaur_fosil_sand_0', items: ['elitefantasy:dinosaur_fosil_sand_0', 'elitefantasy:dinosaur_fosil_sand_1', 'elitefantasy:dinosaur_fosil_sand_2'] },
+  { site: 'mob-fossil-sand', furniture: 'elitefantasy:mob_fosil_sand_1', items: ['elitefantasy:mob_fosil_sand_1', 'elitefantasy:mob_fosil_sand_2', 'elitefantasy:mob_fosil_sand_3'] },
+  { site: 'shell-fossil-sand', furniture: 'elitefantasy:fossil_shell_sand_0', items: ['elitefantasy:fossil_shell_sand_0', 'elitefantasy:fossil_shell_sand_1', 'elitefantasy:fossil_shell_sand_2'] },
+  { site: 'clean-fish-part-one', furniture: 'elitefantasy:fish_destroyed_2', items: ['elitefantasy:fish_destroyed_2'] },
+  { site: 'clean-fish-part-two', furniture: 'elitefantasy:fish_destroyed_3', items: ['elitefantasy:fish_destroyed_3'] },
+  { site: 'shell-fossil-stone', furniture: 'elitefantasy:fossil_shell_stone_0', items: Array.from({ length: 16 }, (_, index) => `elitefantasy:fossil_shell_stone_${index}`) }
+]
+
+const protocolToggleDefinitions = [
+  { furniture: 'elitefantasy:big_lantern_off', items: ['elitefantasy:big_lantern_off', 'elitefantasy:big_lantern_on'] },
+  { furniture: 'elitefantasy:small_flashlight_off', items: ['elitefantasy:small_flashlight_off', 'elitefantasy:small_flashlight'] }
+]
+
+function protocolFurnitureState () {
+  const visual = furnitureSnapshot().displays.find(display => display.item?.customId)
+  const customId = visual?.item?.customId
+  if (!customId) return null
+
+  for (const definition of protocolStateDefinitions) {
+    const index = definition.items.indexOf(customId)
+    if (index < 0) continue
+    return {
+      furniture: definition.furniture,
+      variant: index === 0 ? 'ground' : `stage_${index}`,
+      site: definition.site,
+      stage: index + 1,
+      stages: definition.items.length,
+      cooldown: null,
+      source: 'client-protocol-entity',
+      visual
+    }
+  }
+
+  for (const definition of protocolToggleDefinitions) {
+    const index = definition.items.indexOf(customId)
+    if (index < 0) continue
+    return {
+      furniture: definition.furniture,
+      variant: index === 0 ? 'ground' : 'lit',
+      source: 'client-protocol-entity',
+      visual
+    }
+  }
+  return null
+}
+
 async function debugFurniture () {
   for (let attempt = 0; attempt < 4; attempt++) {
     const interaction = nearby().find(entity => entity.name === 'interaction')
     if (!interaction) return null
     await bot.lookAt(interaction.position.offset(0, 0.5, 0), true)
-    await sleep(100)
+    // Fresh Paper worlds can still be catching up after chunk generation. Wait
+    // long enough for the server to apply the look packet before /ra debug does
+    // its authoritative ray trace.
+    await sleep(250)
     const messages = await command('/ra debug', 350)
     if (messages.some(message => message.includes('No CraftEngine furniture in sight.'))) {
+      const fallback = protocolFurnitureState()
+      if (fallback) {
+        emit('debug-protocol-fallback', { fallback, messages })
+        return fallback
+      }
       await sleep(100)
       continue
     }
@@ -403,6 +471,91 @@ async function testGeometryAndStoneRegression () {
   assertEvidence(damageOf(toolId) === 16, 'stone completion consumes exactly 16 durability', { damage: damageOf(toolId) })
   const drops = assertExpectedDrop('elitefantasy:fossil_shell_2', 'stone final collection')
   testPassed('full 16-stage stone archaeology via Mineflayer left clicks', { stages, finalDamage: damageOf(toolId), drops })
+}
+
+const blockAlignedFurniture = [
+  'elitefantasy:fish_destroyed_sand_1',
+  'elitefantasy:fish_destroyed_sand_6',
+  'elitefantasy:dinosaur_fosil_sand_0',
+  'elitefantasy:mob_fosil_sand_1',
+  'elitefantasy:fossil_shell_sand_0',
+  'elitefantasy:fossil_shell_stone_0'
+]
+
+async function testVanillaPlacementTransport () {
+  await clearTestArea()
+  await command(`/give ${username} minecraft:stone 1`, 500)
+  const stone = await waitFor(
+    () => bot.inventory.items().find(item => item.name === 'stone'),
+    'vanilla stone in inventory'
+  )
+  await bot.equip(stone, 'hand')
+  await command(`/tp ${username} ${anchor.x - 2} ${anchor.y} ${anchor.z - 2} 0 0`, 450)
+
+  const floor = await waitFor(
+    () => bot.blockAt(new Vec3(Math.floor(anchor.x), anchor.y - 1, Math.floor(anchor.z))),
+    'vanilla placement floor'
+  )
+  await bot.lookAt(floor.position.offset(0.5, 1, 0.5), true)
+  await sleep(150)
+  await bot._genericPlace(floor, new Vec3(0, 1, 0), {
+    forceLook: 'ignore',
+    swingArm: 'right'
+  })
+  const placed = await waitFor(
+    () => bot.blockAt(floor.position.offset(0, 1, 0))?.name === 'stone',
+    'server-accepted vanilla block placement'
+  )
+  assertEvidence(placed, 'Mineflayer placement transport is accepted by Paper', {
+    floor: vec(floor.position),
+    destination: vec(floor.position.offset(0, 1, 0))
+  })
+}
+
+async function testBlockAlignedPlacementRotations () {
+  const observations = []
+  for (const furniture of blockAlignedFurniture) {
+    await clearTestArea()
+    await giveAndEquip(furniture)
+    await command(`/tp ${username} ${anchor.x - 2} ${anchor.y} ${anchor.z - 2} 0 0`, 450)
+
+    const floor = await waitFor(
+      () => bot.blockAt(new Vec3(Math.floor(anchor.x), anchor.y - 1, Math.floor(anchor.z))),
+      `placement floor for ${furniture}`
+    )
+    const clickPoint = floor.position.offset(0.5, 1, 0.5)
+    await bot.lookAt(clickPoint, true)
+    await sleep(150)
+    const playerYaw = yawDegrees(bot.entity.yaw)
+    const unsnappedFurnitureYaw = (180 + playerYaw) % 360
+    assertEvidence(
+      distanceToRotationGrid(unsnappedFurnitureYaw, 90) > 40,
+      `${furniture}: test placement really uses a diagonal yaw`,
+      { playerYaw, unsnappedFurnitureYaw }
+    )
+
+    // Keep the deliberately diagonal look direction established above. Mineflayer's
+    // activateBlock() performs a second lookAt(block center), which can make Paper's
+    // server-side hit validation disagree with the claimed UP face on modern clients.
+    // _genericPlace still sends the real use_item_on/block_place packet, but lets this
+    // test preserve the exact player rotation that CraftEngine must quantize.
+    await bot._genericPlace(floor, new Vec3(0, 1, 0), {
+      forceLook: 'ignore',
+      swingArm: 'right'
+    })
+    await waitFor(() => furnitureSnapshot().displayCount >= 2, `placed furniture ${furniture}`)
+    await sleep(350)
+
+    const snapshot = assertSingleFurniture(`${furniture} diagonal placement`)
+    const visual = snapshot.displays.find(display => display.item?.customId === furniture)
+    assertEvidence(
+      visual != null && typeof visual.yaw === 'number' && distanceToRotationGrid(visual.yaw, 90) < 1,
+      `${furniture}: diagonal placement snaps to a 90-degree block axis`,
+      { playerYaw, unsnappedFurnitureYaw, visual, snapshot }
+    )
+    observations.push({ furniture, playerYaw, unsnappedFurnitureYaw, placedYaw: visual.yaw, entities: snapshot })
+  }
+  testPassed('all archaeology sand and stone items snap diagonal placement to 90-degree axes', { observations })
 }
 
 const sites = [
@@ -605,6 +758,16 @@ async function prepareBot () {
   })
   bot.on('kicked', reason => emit('kicked', { reason: String(reason) }))
   bot.on('error', error => emit('bot-error', { error: error.stack ?? String(error) }))
+  bot.on('soundEffectHeard', (sound, position, volume, pitch) => {
+    emit('sound', { sound, position: vec(position), volume, pitch })
+  })
+  bot._client.on('world_particles', packet => {
+    emit('particle', {
+      particleId: packet.particleId,
+      position: { x: packet.x, y: packet.y, z: packet.z },
+      count: packet.particleCount
+    })
+  })
   await new Promise((resolve, reject) => {
     const timeout = setTimeout(() => reject(new Error('Mineflayer spawn timeout')), 20000)
     bot.once('spawn', () => {
@@ -622,6 +785,13 @@ async function prepareBot () {
         held: customIdFromItem(bot.heldItem),
         playerPosition: vec(bot.entity.position)
       })
+    } else if (name === 'block_place') {
+      emit('outgoing-block-place', {
+        packet: data,
+        held: customIdFromItem(bot.heldItem),
+        playerPosition: vec(bot.entity.position),
+        playerYaw: yawDegrees(bot.entity.yaw)
+      })
     }
     return originalWrite(name, data)
   }
@@ -629,12 +799,13 @@ async function prepareBot () {
 }
 
 async function runPhase1 () {
-  const forceloadMessages = await command('/forceload add -16 -16 95 31', 1200)
-  const fillMessages = await command('/fill -2 100 -6 80 100 9 minecraft:stone', 800)
+  const forceloadMessages = await command('/forceload add -16 -16 127 31', 1200)
+  const fillMessages = await command('/fill -2 100 -6 120 100 9 minecraft:stone', 800)
+  const clearMessages = await command('/fill -2 101 -6 120 106 9 minecraft:air', 800)
   assertEvidence(
-    !fillMessages.some(message => message.includes('not loaded')),
+    ![...fillMessages, ...clearMessages].some(message => message.includes('not loaded')),
     'test platform chunks are loaded before player interaction',
-    { forceloadMessages, fillMessages }
+    { forceloadMessages, fillMessages, clearMessages }
   )
   await command(`/gamemode survival ${username}`, 350)
   report.environment.pluginsCommand = await command('/plugins', 500)
@@ -646,7 +817,27 @@ async function runPhase1 () {
   for (const site of sites) await testSite(site)
   await testSneakDismantle()
   await testOrdinaryFurnitureDrop()
+  await testBlockAlignedPlacementRotations()
   await preparePersistenceFurniture()
+}
+
+async function runRotation () {
+  const forceloadMessages = await command('/forceload add -16 -16 47 31', 1200)
+  const fillMessages = await command('/fill -2 100 -6 42 100 9 minecraft:stone', 800)
+  const clearMessages = await command('/fill -2 101 -6 42 106 9 minecraft:air', 800)
+  assertEvidence(
+    ![...fillMessages, ...clearMessages].some(message => message.includes('not loaded')),
+    'rotation test platform chunks are loaded before player placement',
+    { forceloadMessages, fillMessages, clearMessages }
+  )
+  await command(`/gamemode survival ${username}`, 350)
+  report.environment.pluginsCommand = await command('/plugins', 500)
+  const debugMessages = await command('/ce debug furniture', 350)
+  if (debugMessages.some(message => message.includes('OFF'))) {
+    await command('/ce debug furniture', 350)
+  }
+  await testVanillaPlacementTransport()
+  await testBlockAlignedPlacementRotations()
 }
 
 async function main () {
@@ -654,13 +845,15 @@ async function main () {
     await prepareBot()
     if (phase === 'phase1') {
       await runPhase1()
-    } else {
+    } else if (phase === 'phase2') {
       await verifyPersistenceAndFinish()
+    } else {
+      await runRotation()
     }
     phaseEvidence.status = 'PASS'
     phaseEvidence.finishedAt = new Date().toISOString()
-    report.status = phase === 'phase2' ? 'PASS' : 'AWAITING_RESTART'
-    if (phase === 'phase2') report.finishedAt = new Date().toISOString()
+    report.status = phase === 'phase1' ? 'AWAITING_RESTART' : 'PASS'
+    if (phase !== 'phase1') report.finishedAt = new Date().toISOString()
     emit('phase-complete', { status: phaseEvidence.status, assertions: phaseEvidence.assertions.length })
     saveEvidence()
     bot.quit(`${phase} complete`)

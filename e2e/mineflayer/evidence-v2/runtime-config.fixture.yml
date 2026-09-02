@@ -1,0 +1,270 @@
+config-version: 2
+
+settings:
+  default-cooldown-ticks: 10
+  debug-ray-distance: 6.0
+  wrong-tool-message: "<!i><red>需要工具：<white>{tools}"
+  cooldown-message: "<!i><gray>请稍候 <white>{ticks}</white> tick"
+  progress-message: "<!i><gold>考古进度 <white>{current}/{total}"
+  complete-message: "<!i><green>考古完成！"
+  dismantle-message: "<!i><yellow>已拆除考古点"
+
+feedback:
+  sand:
+    sound: minecraft:block.sand.hit
+    volume: 1.0
+    pitch: 0.9
+    particle: BLOCK
+    particle-material: SAND
+    particle-count: 12
+    offset: 0.3
+    extra: 0.02
+  stone:
+    sound: minecraft:block.stone.hit
+    volume: 1.0
+    pitch: 1.0
+    particle: BLOCK
+    particle-material: STONE
+    particle-count: 10
+    offset: 0.25
+    extra: 0.02
+  brush:
+    sound: minecraft:item.brush.brushing.generic
+    volume: 0.8
+    pitch: 1.1
+    particle: BLOCK
+    particle-material: SAND
+    particle-count: 7
+    offset: 0.2
+    extra: 0.01
+
+# 创建/重置时只抽取一次；每点固定一件物品。
+native-pools:
+  fish:
+    entries:
+      - item: elitefantasy:fish_destroyed_2
+        weight: 1
+      - item: elitefantasy:fish_destroyed_3
+        weight: 1
+  shell:
+    entries:
+      - item: elitefantasy:fossil_shell_1
+        weight: 1
+
+large-sites:
+  dinosaur-fossil:
+    furniture: elitefantasy:dinosaur_fosil_sand_0
+    stages:
+      - variant: ground
+        tools: [elitefantasy:copper_shovel]
+        hits: 2
+      - variant: stage_1
+        tools: [elitefantasy:big_brush]
+        hits: 1
+      - variant: stage_2
+        tools: [elitefantasy:brush_bone]
+        hits: 1
+    final-drops:
+      - item: elitefantasy:dinosaur_fosil_1
+        amount: 1
+        chance: 1.0
+    break-material: SAND
+    feedback: brush
+  mob-fossil:
+    furniture: elitefantasy:mob_fosil_sand_1
+    stages:
+      - variant: ground
+        tools: [elitefantasy:copper_shovel]
+        hits: 1
+      - variant: stage_1
+        tools: [elitefantasy:big_brush]
+        hits: 1
+      - variant: stage_2
+        tools: [elitefantasy:brush_bone]
+        hits: 1
+    final-drops:
+      - item: elitefantasy:mob_fosil_1
+        amount: 1
+        chance: 1.0
+    break-material: SAND
+    feedback: brush
+  shell-fossil-stone:
+    furniture: elitefantasy:fossil_shell_stone_0
+    stages:
+      - variant: ground
+        tools: [elitefantasy:archeology_pickaxe]
+        hits: 1
+      - variant: stage_1
+        tools: [elitefantasy:archeology_pickaxe]
+        hits: 1
+      - variant: stage_2
+        tools: [elitefantasy:archeology_pickaxe]
+        hits: 1
+      - variant: stage_3
+        tools: [elitefantasy:archeology_pickaxe]
+        hits: 1
+      - variant: stage_4
+        tools: [elitefantasy:archeology_pickaxe]
+        hits: 1
+      - variant: stage_5
+        tools: [elitefantasy:archeology_pickaxe]
+        hits: 1
+      - variant: stage_6
+        tools: [elitefantasy:archeology_pickaxe]
+        hits: 1
+      - variant: stage_7
+        tools: [elitefantasy:archeology_pickaxe]
+        hits: 1
+      - variant: stage_8
+        tools: [elitefantasy:archeology_pickaxe]
+        hits: 1
+      - variant: stage_9
+        tools: [elitefantasy:archeology_pickaxe]
+        hits: 1
+      - variant: stage_10
+        tools: [elitefantasy:archeology_pickaxe]
+        hits: 1
+      - variant: stage_11
+        tools: [elitefantasy:archeology_pickaxe]
+        hits: 1
+      - variant: stage_12
+        tools: [elitefantasy:big_brush]
+        hits: 1
+      - variant: stage_13
+        tools: [elitefantasy:big_brush]
+        hits: 1
+      - variant: stage_14
+        tools: [elitefantasy:big_brush]
+        hits: 1
+      - variant: stage_15
+        tools: [elitefantasy:brush_bone]
+        hits: 1
+    final-drops:
+      - item: elitefantasy:fossil_shell_2
+        amount: 1
+        chance: 1.0
+    break-material: STONE
+    feedback: stone
+
+restoration-recipes:
+  clean-fish-one:
+    name: "清理鱼化石部件一"
+    action: clean
+    inputs:
+      - item: elitefantasy:fish_destroyed_2
+        amount: 1
+    tools: [elitefantasy:brush_bone]
+    tool-damage: 1
+    output:
+      item: elitefantasy:fish_clean_2
+      amount: 1
+  clean-fish-two:
+    name: "清理鱼化石部件二"
+    action: clean
+    inputs:
+      - item: elitefantasy:fish_destroyed_3
+        amount: 1
+    tools: [elitefantasy:brush_bone]
+    tool-damage: 1
+    output:
+      item: elitefantasy:fish_clean_3
+      amount: 1
+  assemble-fish:
+    name: "拼合完整鱼化石"
+    action: assemble
+    inputs:
+      - item: elitefantasy:fish_clean_2
+        amount: 1
+      - item: elitefantasy:fish_clean_3
+        amount: 1
+    tools: []
+    tool-damage: 0
+    output:
+      item: elitefantasy:fish_clean_1
+      amount: 1
+
+artifacts:
+  fish:
+    name: "完整鱼化石"
+    item: elitefantasy:fish_clean_1
+    exhibit-furniture: elitefantasy:museum_fish
+    tracked-items: [elitefantasy:fish_destroyed_2, elitefantasy:fish_destroyed_3, elitefantasy:fish_clean_2, elitefantasy:fish_clean_3]
+  dinosaur:
+    name: "恐龙化石"
+    item: elitefantasy:dinosaur_fosil_1
+    exhibit-furniture: elitefantasy:museum_dinosaur
+    tracked-items: []
+  mob:
+    name: "生物化石"
+    item: elitefantasy:mob_fosil_1
+    exhibit-furniture: elitefantasy:museum_mob
+    tracked-items: []
+  shell_sand:
+    name: "沙土贝壳"
+    item: elitefantasy:fossil_shell_1
+    exhibit-furniture: elitefantasy:museum_shell_sand
+    tracked-items: []
+  shell_stone:
+    name: "岩石贝壳"
+    item: elitefantasy:fossil_shell_2
+    exhibit-furniture: elitefantasy:museum_shell_stone
+    tracked-items: []
+
+# ID 是永久领奖标识；不要为了调整显示顺序改名。
+rewards:
+  first_fish:
+    name: "完整鱼化石首次收藏"
+    requires: [fish]
+    items:
+      - item: minecraft:emerald
+        amount: 4
+  first_dinosaur:
+    name: "恐龙化石首次收藏"
+    requires: [dinosaur]
+    items:
+      - item: minecraft:emerald
+        amount: 4
+  first_mob:
+    name: "生物化石首次收藏"
+    requires: [mob]
+    items:
+      - item: minecraft:emerald
+        amount: 4
+  first_shell_sand:
+    name: "沙土贝壳首次收藏"
+    requires: [shell_sand]
+    items:
+      - item: minecraft:emerald
+        amount: 4
+  first_shell_stone:
+    name: "岩石贝壳首次收藏"
+    requires: [shell_stone]
+    items:
+      - item: minecraft:emerald
+        amount: 4
+  series_vol1:
+    name: "Unearth & Discover 第一卷完整收藏"
+    requires: [fish, dinosaur, mob, shell_sand, shell_stone]
+    items:
+      - item: minecraft:emerald
+        amount: 8
+      - item: elitefantasy:archeology_pickaxe
+        amount: 1
+
+toggles:
+  big-lantern:
+    furniture: elitefantasy:big_lantern_off
+    transitions:
+      ground: lit
+      lit: ground
+    sound: minecraft:block.lantern.place
+    volume: 0.8
+    pitch: 1.2
+  small-flashlight:
+    furniture: elitefantasy:small_flashlight_off
+    transitions:
+      ground: lit
+      lit: ground
+    sound: minecraft:block.lever.click
+    volume: 0.7
+    pitch: 1.5

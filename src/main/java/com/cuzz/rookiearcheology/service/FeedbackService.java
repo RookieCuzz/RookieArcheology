@@ -81,7 +81,7 @@ public final class FeedbackService {
                     profile.offset(),
                     profile.offset(),
                     profile.extra(),
-                    blockData,
+                    particle.getDataType() == BlockData.class ? blockData : null,
                     true
             );
         } catch (IllegalArgumentException exception) {

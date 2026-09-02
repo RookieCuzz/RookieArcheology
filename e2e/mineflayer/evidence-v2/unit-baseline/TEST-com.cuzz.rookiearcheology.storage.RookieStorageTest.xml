@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.cuzz.rookiearcheology.storage.RookieStorageTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-08-30T10:39:00.525Z" hostname="XXL" time="1.495">
+  <properties/>
+  <testcase name="registrationUpsertsAndDeletesOnlyExactKindAndId()" classname="com.cuzz.rookiearcheology.storage.RookieStorageTest" time="0.715"/>
+  <testcase name="craftingEscrowOutputAndProgressCommitTogether()" classname="com.cuzz.rookiearcheology.storage.RookieStorageTest" time="0.074"/>
+  <testcase name="rewardsRequireEligibilityAndHaveStableOneTimeClaims()" classname="com.cuzz.rookiearcheology.storage.RookieStorageTest" time="0.091"/>
+  <testcase name="normalCloseReturnsExactEscrowOnce()" classname="com.cuzz.rookiearcheology.storage.RookieStorageTest" time="0.085"/>
+  <testcase name="completionEventsAreIdempotentAndUnlockOnlyExplicitArtifacts()" classname="com.cuzz.rookiearcheology.storage.RookieStorageTest" time="0.076"/>
+  <testcase name="lockedDatabaseCannotPartiallyReserveRewardOrConsumeEscrow()" classname="com.cuzz.rookiearcheology.storage.RookieStorageTest" time="0.077"/>
+  <testcase name="finalFurnitureOperationHasDurableIntentAndExactlyOnceReference()" classname="com.cuzz.rookiearcheology.storage.RookieStorageTest" time="0.106"/>
+  <testcase name="escrowCannotBeCraftedOrRefundedToAnotherPlayer()" classname="com.cuzz.rookiearcheology.storage.RookieStorageTest" time="0.069"/>
+  <testcase name="donationReservationAndCommitAreUniqueAcrossRestarts()" classname="com.cuzz.rookiearcheology.storage.RookieStorageTest" time="0.085"/>
+  <testcase name="interruptedCrossInventoryOperationsFreezeInsteadOfReplaying()" classname="com.cuzz.rookiearcheology.storage.RookieStorageTest" time="0.11"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

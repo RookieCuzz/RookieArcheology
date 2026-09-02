@@ -1,0 +1,209 @@
+{"at":"2026-08-30T11:21:40.567Z","event":"headless-resourcepack-ack","player":"RookieE2E","visualValidation":false}
+{"at":"2026-08-30T11:21:41.696Z","event":"chat","player":"RookieE2E","message":"RookieE2E joined the game"}
+{"at":"2026-08-30T11:21:48.919Z","event":"headless-resourcepack-ack","player":"RADeffpyow7","visualValidation":false}
+{"at":"2026-08-30T11:21:48.964Z","event":"chat","player":"RookieE2E","message":"RADeffpyow7 joined the game"}
+{"at":"2026-08-30T11:21:48.982Z","event":"chat","player":"RADeffpyow7","message":"RADeffpyow7 joined the game"}
+{"at":"2026-08-30T11:21:49.613Z","event":"command","player":"RookieE2E","command":"/op RADeffpyow7"}
+{"at":"2026-08-30T11:21:49.664Z","event":"chat","player":"RookieE2E","message":"Made RADeffpyow7 a server operator"}
+{"at":"2026-08-30T11:21:49.676Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Made RADeffpyow7 a server operator]"}
+{"at":"2026-08-30T11:21:50.846Z","event":"command","player":"RookieE2E","command":"/gamemode creative RADeffpyow7"}
+{"at":"2026-08-30T11:21:50.880Z","event":"chat","player":"RookieE2E","message":"Set RADeffpyow7's game mode to Creative Mode"}
+{"at":"2026-08-30T11:21:50.881Z","event":"chat","player":"RADeffpyow7","message":"Your game mode has been updated to Creative Mode"}
+{"at":"2026-08-30T11:21:50.883Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Set RADeffpyow7's game mode to Creative Mode]"}
+{"at":"2026-08-30T11:21:51.198Z","event":"command","player":"RookieE2E","command":"/tp RADeffpyow7 2056.5 231 97.5 0 12"}
+{"at":"2026-08-30T11:21:51.218Z","event":"chat","player":"RookieE2E","message":"Teleported RADeffpyow7 to 2056.500000, 231.000000, 97.500000"}
+{"at":"2026-08-30T11:21:51.220Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Teleported RADeffpyow7 to 2056.500000, 231.000000, 97.500000]"}
+{"at":"2026-08-30T11:22:07.412Z","event":"command","player":"RookieE2E","command":"/fill 2046 230 96 2070 230 102 stone_bricks"}
+{"at":"2026-08-30T11:22:07.472Z","event":"chat","player":"RookieE2E","message":"Successfully filled  block(s)"}
+{"at":"2026-08-30T11:22:07.473Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Successfully filled  block(s)]"}
+{"at":"2026-08-30T11:22:07.772Z","event":"command","player":"RookieE2E","command":"/tp RADeffpyow7 2048.5 231 97.5 0 12"}
+{"at":"2026-08-30T11:22:07.779Z","event":"chat","player":"RookieE2E","message":"Teleported RADeffpyow7 to 2048.500000, 231.000000, 97.500000"}
+{"at":"2026-08-30T11:22:07.782Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Teleported RADeffpyow7 to 2048.500000, 231.000000, 97.500000]"}
+{"at":"2026-08-30T11:22:08.470Z","event":"command","player":"RookieE2E","command":"/gamemode survival RADeffpyow7"}
+{"at":"2026-08-30T11:22:08.474Z","event":"chat","player":"RADeffpyow7","message":"Your game mode has been updated to Survival Mode"}
+{"at":"2026-08-30T11:22:08.476Z","event":"chat","player":"RookieE2E","message":"Set RADeffpyow7's game mode to Survival Mode"}
+{"at":"2026-08-30T11:22:08.477Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Set RADeffpyow7's game mode to Survival Mode]"}
+{"at":"2026-08-30T11:22:08.821Z","event":"command","player":"RookieE2E","command":"/give RADeffpyow7 minecraft:brush 1"}
+{"at":"2026-08-30T11:22:08.870Z","event":"chat","player":"RookieE2E","message":"Gave 1 [Brush] to RADeffpyow7"}
+{"at":"2026-08-30T11:22:08.873Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Gave 1 [Brush] to RADeffpyow7]"}
+{"at":"2026-08-30T11:22:09.180Z","event":"command","player":"RADeffpyow7","command":"/ra reload"}
+{"at":"2026-08-30T11:22:09.211Z","event":"chat","player":"RADeffpyow7","message":"RookieArcheology reloaded: 3 large sites, 5 artifacts."}
+{"at":"2026-08-30T11:22:09.213Z","event":"chat","player":"RADeffpyow7","message":"已埋入古物和奖励记录未重置。模型变更还需 /ce reload all。"}
+{"at":"2026-08-30T11:22:09.787Z","event":"command","player":"RookieE2E","command":"/setblock 2048 231 100 suspicious_sand"}
+{"at":"2026-08-30T11:22:09.794Z","event":"chat","player":"RookieE2E","message":"Changed the block at , , "}
+{"at":"2026-08-30T11:22:09.800Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Changed the block at , , ]"}
+{"at":"2026-08-30T11:22:10.143Z","event":"command","player":"RookieE2E","command":"/tp RADeffpyow7 2048.5 231 97.5 0 12"}
+{"at":"2026-08-30T11:22:10.153Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Teleported RADeffpyow7 to 2048.500000, 231.000000, 97.500000]"}
+{"at":"2026-08-30T11:22:10.154Z","event":"chat","player":"RookieE2E","message":"Teleported RADeffpyow7 to 2048.500000, 231.000000, 97.500000"}
+{"at":"2026-08-30T11:22:10.852Z","event":"command","player":"RADeffpyow7","command":"/ra site create defaults_fpyow7_fish fish"}
+{"at":"2026-08-30T11:22:10.891Z","event":"chat","player":"RADeffpyow7","message":"已创建原版考古点：defaults_fpyow7_fish"}
+{"at":"2026-08-30T11:22:11.568Z","event":"command","player":"RADeffpyow7","command":"/ra debug"}
+{"at":"2026-08-30T11:22:11.806Z","event":"chat","player":"RADeffpyow7","message":"Native: defaults_fpyow7_fish"}
+{"at":"2026-08-30T11:22:11.808Z","event":"chat","player":"RADeffpyow7","message":"Pool: fish Generation: f462497a-cb0f-4df0-b466-ceb5c8fb7197 Exhausted: false"}
+{"at":"2026-08-30T11:22:11.808Z","event":"chat","player":"RADeffpyow7","message":"Item: elitefantasy:fish_destroyed_2"}
+{"at":"2026-08-30T11:22:11.809Z","event":"chat","player":"RADeffpyow7","message":"Dusted: 0/3"}
+{"at":"2026-08-30T11:22:11.810Z","event":"chat","player":"RADeffpyow7","message":"Tool: minecraft:brush / CE brush; vanilla brushing cooldown"}
+{"at":"2026-08-30T11:22:11.929Z","event":"command","player":"RADeffpyow7","command":"/ra reload"}
+{"at":"2026-08-30T11:22:11.974Z","event":"chat","player":"RADeffpyow7","message":"RookieArcheology reloaded: 3 large sites, 5 artifacts."}
+{"at":"2026-08-30T11:22:11.974Z","event":"chat","player":"RADeffpyow7","message":"已埋入古物和奖励记录未重置。模型变更还需 /ce reload all。"}
+{"at":"2026-08-30T11:22:12.619Z","event":"command","player":"RADeffpyow7","command":"/ra debug"}
+{"at":"2026-08-30T11:22:12.622Z","event":"chat","player":"RADeffpyow7","message":"Native: defaults_fpyow7_fish"}
+{"at":"2026-08-30T11:22:12.622Z","event":"chat","player":"RADeffpyow7","message":"Pool: fish Generation: f462497a-cb0f-4df0-b466-ceb5c8fb7197 Exhausted: false"}
+{"at":"2026-08-30T11:22:12.622Z","event":"chat","player":"RADeffpyow7","message":"Item: elitefantasy:fish_destroyed_2"}
+{"at":"2026-08-30T11:22:12.622Z","event":"chat","player":"RADeffpyow7","message":"Dusted: 0/3"}
+{"at":"2026-08-30T11:22:12.623Z","event":"chat","player":"RADeffpyow7","message":"Tool: minecraft:brush / CE brush; vanilla brushing cooldown"}
+{"at":"2026-08-30T11:22:12.975Z","event":"packet","player":"RADeffpyow7","name":"block_place","data":{"location":{"x":2048,"y":231,"z":100},"direction":2,"hand":0,"cursorX":0.5,"cursorY":0.5,"cursorZ":0,"insideBlock":false,"sequence":0,"worldBorderHit":false}}
+{"at":"2026-08-30T11:22:17.961Z","event":"chat","player":"RADeffpyow7","message":"已记录化石部件进度，使用 /ra journal 查看。"}
+{"at":"2026-08-30T11:22:17.964Z","event":"packet","player":"RADeffpyow7","name":"block_dig","data":{"status":5,"location":{"x":0,"y":0,"z":0},"face":0,"sequence":0}}
+{"at":"2026-08-30T11:22:18.429Z","event":"command","player":"RookieE2E","command":"/tp RADeffpyow7 2048.5 231 100.5"}
+{"at":"2026-08-30T11:22:18.439Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Teleported RADeffpyow7 to 2048.500000, 231.000000, 100.500000]"}
+{"at":"2026-08-30T11:22:18.444Z","event":"chat","player":"RookieE2E","message":"Teleported RADeffpyow7 to 2048.500000, 231.000000, 100.500000"}
+{"at":"2026-08-30T11:22:19.339Z","event":"command","player":"RookieE2E","command":"/tp RADeffpyow7 2048.5 231 97.5 0 12"}
+{"at":"2026-08-30T11:22:19.347Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Teleported RADeffpyow7 to 2048.500000, 231.000000, 97.500000]"}
+{"at":"2026-08-30T11:22:19.348Z","event":"chat","player":"RookieE2E","message":"Teleported RADeffpyow7 to 2048.500000, 231.000000, 97.500000"}
+{"at":"2026-08-30T11:22:20.029Z","event":"command","player":"RADeffpyow7","command":"/ra site remove defaults_fpyow7_fish"}
+{"at":"2026-08-30T11:22:20.076Z","event":"chat","player":"RADeffpyow7","message":"解除完成：1，跳过：0"}
+{"at":"2026-08-30T11:22:20.734Z","event":"command","player":"RookieE2E","command":"/setblock 2052 231 100 suspicious_gravel"}
+{"at":"2026-08-30T11:22:20.737Z","event":"chat","player":"RookieE2E","message":"Changed the block at , , "}
+{"at":"2026-08-30T11:22:20.739Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Changed the block at , , ]"}
+{"at":"2026-08-30T11:22:21.092Z","event":"command","player":"RookieE2E","command":"/tp RADeffpyow7 2052.5 231 97.5 0 12"}
+{"at":"2026-08-30T11:22:21.100Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Teleported RADeffpyow7 to 2052.500000, 231.000000, 97.500000]"}
+{"at":"2026-08-30T11:22:21.101Z","event":"chat","player":"RookieE2E","message":"Teleported RADeffpyow7 to 2052.500000, 231.000000, 97.500000"}
+{"at":"2026-08-30T11:22:21.799Z","event":"command","player":"RADeffpyow7","command":"/ra site create defaults_fpyow7_shell shell"}
+{"at":"2026-08-30T11:22:21.832Z","event":"chat","player":"RADeffpyow7","message":"已创建原版考古点：defaults_fpyow7_shell"}
+{"at":"2026-08-30T11:22:22.501Z","event":"command","player":"RADeffpyow7","command":"/ra debug"}
+{"at":"2026-08-30T11:22:22.504Z","event":"chat","player":"RADeffpyow7","message":"Native: defaults_fpyow7_shell"}
+{"at":"2026-08-30T11:22:22.505Z","event":"chat","player":"RADeffpyow7","message":"Pool: shell Generation: 5715b076-29e4-4a1a-98bb-b90ef00d7007 Exhausted: false"}
+{"at":"2026-08-30T11:22:22.505Z","event":"chat","player":"RADeffpyow7","message":"Item: elitefantasy:fossil_shell_1"}
+{"at":"2026-08-30T11:22:22.505Z","event":"chat","player":"RADeffpyow7","message":"Dusted: 0/3"}
+{"at":"2026-08-30T11:22:22.506Z","event":"chat","player":"RADeffpyow7","message":"Tool: minecraft:brush / CE brush; vanilla brushing cooldown"}
+{"at":"2026-08-30T11:22:22.866Z","event":"command","player":"RADeffpyow7","command":"/ra reload"}
+{"at":"2026-08-30T11:22:22.894Z","event":"chat","player":"RADeffpyow7","message":"RookieArcheology reloaded: 3 large sites, 5 artifacts."}
+{"at":"2026-08-30T11:22:22.894Z","event":"chat","player":"RADeffpyow7","message":"已埋入古物和奖励记录未重置。模型变更还需 /ce reload all。"}
+{"at":"2026-08-30T11:22:23.560Z","event":"command","player":"RADeffpyow7","command":"/ra debug"}
+{"at":"2026-08-30T11:22:23.573Z","event":"chat","player":"RADeffpyow7","message":"Native: defaults_fpyow7_shell"}
+{"at":"2026-08-30T11:22:23.573Z","event":"chat","player":"RADeffpyow7","message":"Pool: shell Generation: 5715b076-29e4-4a1a-98bb-b90ef00d7007 Exhausted: false"}
+{"at":"2026-08-30T11:22:23.573Z","event":"chat","player":"RADeffpyow7","message":"Item: elitefantasy:fossil_shell_1"}
+{"at":"2026-08-30T11:22:23.573Z","event":"chat","player":"RADeffpyow7","message":"Dusted: 0/3"}
+{"at":"2026-08-30T11:22:23.574Z","event":"chat","player":"RADeffpyow7","message":"Tool: minecraft:brush / CE brush; vanilla brushing cooldown"}
+{"at":"2026-08-30T11:22:24.169Z","event":"packet","player":"RADeffpyow7","name":"block_place","data":{"location":{"x":2052,"y":231,"z":100},"direction":2,"hand":0,"cursorX":0.5,"cursorY":0.5,"cursorZ":0,"insideBlock":false,"sequence":0,"worldBorderHit":false}}
+{"at":"2026-08-30T11:22:28.986Z","event":"chat","player":"RADeffpyow7","message":"已解锁藏品：沙土贝壳，使用 /ra rewards 查看奖励。"}
+{"at":"2026-08-30T11:22:29.006Z","event":"packet","player":"RADeffpyow7","name":"block_dig","data":{"status":5,"location":{"x":0,"y":0,"z":0},"face":0,"sequence":0}}
+{"at":"2026-08-30T11:22:29.462Z","event":"command","player":"RookieE2E","command":"/tp RADeffpyow7 2052.5 231 100.5"}
+{"at":"2026-08-30T11:22:29.478Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Teleported RADeffpyow7 to 2052.500000, 231.000000, 100.500000]"}
+{"at":"2026-08-30T11:22:29.479Z","event":"chat","player":"RookieE2E","message":"Teleported RADeffpyow7 to 2052.500000, 231.000000, 100.500000"}
+{"at":"2026-08-30T11:22:30.368Z","event":"command","player":"RookieE2E","command":"/tp RADeffpyow7 2052.5 231 97.5 0 12"}
+{"at":"2026-08-30T11:22:30.376Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Teleported RADeffpyow7 to 2052.500000, 231.000000, 97.500000]"}
+{"at":"2026-08-30T11:22:30.377Z","event":"chat","player":"RookieE2E","message":"Teleported RADeffpyow7 to 2052.500000, 231.000000, 97.500000"}
+{"at":"2026-08-30T11:22:31.061Z","event":"command","player":"RADeffpyow7","command":"/ra site remove defaults_fpyow7_shell"}
+{"at":"2026-08-30T11:22:31.150Z","event":"chat","player":"RADeffpyow7","message":"解除完成：1，跳过：0"}
+{"at":"2026-08-30T11:22:31.770Z","event":"command","player":"RookieE2E","command":"/setblock 2056 231 100 suspicious_sand"}
+{"at":"2026-08-30T11:22:31.780Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Changed the block at , , ]"}
+{"at":"2026-08-30T11:22:31.780Z","event":"chat","player":"RookieE2E","message":"Changed the block at , , "}
+{"at":"2026-08-30T11:22:32.146Z","event":"command","player":"RookieE2E","command":"/tp RADeffpyow7 2056.5 231 97.5 0 12"}
+{"at":"2026-08-30T11:22:32.217Z","event":"chat","player":"RookieE2E","message":"Teleported RADeffpyow7 to 2056.500000, 231.000000, 97.500000"}
+{"at":"2026-08-30T11:22:32.383Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Teleported RADeffpyow7 to 2056.500000, 231.000000, 97.500000]"}
+{"at":"2026-08-30T11:22:32.906Z","event":"command","player":"RADeffpyow7","command":"/ra site create defaults_fpyow7_riverbank riverbank"}
+{"at":"2026-08-30T11:22:32.988Z","event":"chat","player":"RADeffpyow7","message":"已创建原版考古点：defaults_fpyow7_riverbank"}
+{"at":"2026-08-30T11:22:33.606Z","event":"command","player":"RADeffpyow7","command":"/ra debug"}
+{"at":"2026-08-30T11:22:33.610Z","event":"chat","player":"RADeffpyow7","message":"Native: defaults_fpyow7_riverbank"}
+{"at":"2026-08-30T11:22:33.610Z","event":"chat","player":"RADeffpyow7","message":"Pool: riverbank Generation: 0603dcaf-aea1-47bd-a740-c79b3a5215de Exhausted: false"}
+{"at":"2026-08-30T11:22:33.611Z","event":"chat","player":"RADeffpyow7","message":"Item: elitefantasy:fossil_shell_1"}
+{"at":"2026-08-30T11:22:33.611Z","event":"chat","player":"RADeffpyow7","message":"Dusted: 0/3"}
+{"at":"2026-08-30T11:22:33.612Z","event":"chat","player":"RADeffpyow7","message":"Tool: minecraft:brush / CE brush; vanilla brushing cooldown"}
+{"at":"2026-08-30T11:22:33.970Z","event":"command","player":"RADeffpyow7","command":"/ra reload"}
+{"at":"2026-08-30T11:22:34.006Z","event":"chat","player":"RADeffpyow7","message":"RookieArcheology reloaded: 3 large sites, 5 artifacts."}
+{"at":"2026-08-30T11:22:34.007Z","event":"chat","player":"RADeffpyow7","message":"已埋入古物和奖励记录未重置。模型变更还需 /ce reload all。"}
+{"at":"2026-08-30T11:22:34.654Z","event":"command","player":"RADeffpyow7","command":"/ra debug"}
+{"at":"2026-08-30T11:22:34.658Z","event":"chat","player":"RADeffpyow7","message":"Native: defaults_fpyow7_riverbank"}
+{"at":"2026-08-30T11:22:34.659Z","event":"chat","player":"RADeffpyow7","message":"Pool: riverbank Generation: 0603dcaf-aea1-47bd-a740-c79b3a5215de Exhausted: false"}
+{"at":"2026-08-30T11:22:34.659Z","event":"chat","player":"RADeffpyow7","message":"Item: elitefantasy:fossil_shell_1"}
+{"at":"2026-08-30T11:22:34.660Z","event":"chat","player":"RADeffpyow7","message":"Dusted: 0/3"}
+{"at":"2026-08-30T11:22:34.660Z","event":"chat","player":"RADeffpyow7","message":"Tool: minecraft:brush / CE brush; vanilla brushing cooldown"}
+{"at":"2026-08-30T11:22:35.022Z","event":"packet","player":"RADeffpyow7","name":"block_place","data":{"location":{"x":2056,"y":231,"z":100},"direction":2,"hand":0,"cursorX":0.5,"cursorY":0.5,"cursorZ":0,"insideBlock":false,"sequence":0,"worldBorderHit":false}}
+{"at":"2026-08-30T11:22:39.870Z","event":"chat","player":"RADeffpyow7","message":"已解锁藏品：沙土贝壳，使用 /ra rewards 查看奖励。"}
+{"at":"2026-08-30T11:22:39.944Z","event":"packet","player":"RADeffpyow7","name":"block_dig","data":{"status":5,"location":{"x":0,"y":0,"z":0},"face":0,"sequence":0}}
+{"at":"2026-08-30T11:22:40.404Z","event":"command","player":"RookieE2E","command":"/tp RADeffpyow7 2056.5 231 100.5"}
+{"at":"2026-08-30T11:22:40.420Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Teleported RADeffpyow7 to 2056.500000, 231.000000, 100.500000]"}
+{"at":"2026-08-30T11:22:40.421Z","event":"chat","player":"RookieE2E","message":"Teleported RADeffpyow7 to 2056.500000, 231.000000, 100.500000"}
+{"at":"2026-08-30T11:22:41.353Z","event":"command","player":"RookieE2E","command":"/tp RADeffpyow7 2056.5 231 97.5 0 12"}
+{"at":"2026-08-30T11:22:41.361Z","event":"chat","player":"RookieE2E","message":"Teleported RADeffpyow7 to 2056.500000, 231.000000, 97.500000"}
+{"at":"2026-08-30T11:22:41.363Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Teleported RADeffpyow7 to 2056.500000, 231.000000, 97.500000]"}
+{"at":"2026-08-30T11:22:42.042Z","event":"command","player":"RADeffpyow7","command":"/ra site remove defaults_fpyow7_riverbank"}
+{"at":"2026-08-30T11:22:42.088Z","event":"chat","player":"RADeffpyow7","message":"解除完成：1，跳过：0"}
+{"at":"2026-08-30T11:22:42.759Z","event":"command","player":"RookieE2E","command":"/setblock 2060 231 100 suspicious_gravel"}
+{"at":"2026-08-30T11:22:42.772Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Changed the block at , , ]"}
+{"at":"2026-08-30T11:22:42.773Z","event":"chat","player":"RookieE2E","message":"Changed the block at , , "}
+{"at":"2026-08-30T11:22:43.117Z","event":"command","player":"RookieE2E","command":"/tp RADeffpyow7 2060.5 231 97.5 0 12"}
+{"at":"2026-08-30T11:22:43.126Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Teleported RADeffpyow7 to 2060.500000, 231.000000, 97.500000]"}
+{"at":"2026-08-30T11:22:43.127Z","event":"chat","player":"RookieE2E","message":"Teleported RADeffpyow7 to 2060.500000, 231.000000, 97.500000"}
+{"at":"2026-08-30T11:22:44.688Z","event":"command","player":"RADeffpyow7","command":"/ra site create defaults_fpyow7_beach beach"}
+{"at":"2026-08-30T11:22:44.700Z","event":"chat","player":"RADeffpyow7","message":"已创建原版考古点：defaults_fpyow7_beach"}
+{"at":"2026-08-30T11:22:45.396Z","event":"command","player":"RADeffpyow7","command":"/ra debug"}
+{"at":"2026-08-30T11:22:45.440Z","event":"chat","player":"RADeffpyow7","message":"Native: defaults_fpyow7_beach"}
+{"at":"2026-08-30T11:22:45.440Z","event":"chat","player":"RADeffpyow7","message":"Pool: beach Generation: 5e51d86a-60c2-44b5-80ef-0ac7d2e46945 Exhausted: false"}
+{"at":"2026-08-30T11:22:45.441Z","event":"chat","player":"RADeffpyow7","message":"Item: elitefantasy:fish_destroyed_2"}
+{"at":"2026-08-30T11:22:45.441Z","event":"chat","player":"RADeffpyow7","message":"Dusted: 0/3"}
+{"at":"2026-08-30T11:22:45.441Z","event":"chat","player":"RADeffpyow7","message":"Tool: minecraft:brush / CE brush; vanilla brushing cooldown"}
+{"at":"2026-08-30T11:22:45.757Z","event":"command","player":"RADeffpyow7","command":"/ra reload"}
+{"at":"2026-08-30T11:22:45.884Z","event":"chat","player":"RADeffpyow7","message":"RookieArcheology reloaded: 3 large sites, 5 artifacts."}
+{"at":"2026-08-30T11:22:45.885Z","event":"chat","player":"RADeffpyow7","message":"已埋入古物和奖励记录未重置。模型变更还需 /ce reload all。"}
+{"at":"2026-08-30T11:22:46.450Z","event":"command","player":"RADeffpyow7","command":"/ra debug"}
+{"at":"2026-08-30T11:22:46.453Z","event":"chat","player":"RADeffpyow7","message":"Native: defaults_fpyow7_beach"}
+{"at":"2026-08-30T11:22:46.453Z","event":"chat","player":"RADeffpyow7","message":"Pool: beach Generation: 5e51d86a-60c2-44b5-80ef-0ac7d2e46945 Exhausted: false"}
+{"at":"2026-08-30T11:22:46.454Z","event":"chat","player":"RADeffpyow7","message":"Item: elitefantasy:fish_destroyed_2"}
+{"at":"2026-08-30T11:22:46.455Z","event":"chat","player":"RADeffpyow7","message":"Dusted: 0/3"}
+{"at":"2026-08-30T11:22:46.456Z","event":"chat","player":"RADeffpyow7","message":"Tool: minecraft:brush / CE brush; vanilla brushing cooldown"}
+{"at":"2026-08-30T11:22:46.811Z","event":"packet","player":"RADeffpyow7","name":"block_place","data":{"location":{"x":2060,"y":231,"z":100},"direction":2,"hand":0,"cursorX":0.5,"cursorY":0.5,"cursorZ":0,"insideBlock":false,"sequence":0,"worldBorderHit":false}}
+{"at":"2026-08-30T11:22:51.667Z","event":"chat","player":"RADeffpyow7","message":"已记录化石部件进度，使用 /ra journal 查看。"}
+{"at":"2026-08-30T11:22:51.672Z","event":"packet","player":"RADeffpyow7","name":"block_dig","data":{"status":5,"location":{"x":0,"y":0,"z":0},"face":0,"sequence":0}}
+{"at":"2026-08-30T11:22:52.160Z","event":"command","player":"RookieE2E","command":"/tp RADeffpyow7 2060.5 231 100.5"}
+{"at":"2026-08-30T11:22:52.174Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Teleported RADeffpyow7 to 2060.500000, 231.000000, 100.500000]"}
+{"at":"2026-08-30T11:22:52.176Z","event":"chat","player":"RookieE2E","message":"Teleported RADeffpyow7 to 2060.500000, 231.000000, 100.500000"}
+{"at":"2026-08-30T11:22:54.104Z","event":"command","player":"RookieE2E","command":"/tp RADeffpyow7 2060.5 231 97.5 0 12"}
+{"at":"2026-08-30T11:22:54.170Z","event":"chat","player":"RookieE2E","message":"Teleported RADeffpyow7 to 2060.500000, 231.000000, 97.500000"}
+{"at":"2026-08-30T11:22:54.182Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Teleported RADeffpyow7 to 2060.500000, 231.000000, 97.500000]"}
+{"at":"2026-08-30T11:22:54.798Z","event":"command","player":"RADeffpyow7","command":"/ra site remove defaults_fpyow7_beach"}
+{"at":"2026-08-30T11:22:54.836Z","event":"chat","player":"RADeffpyow7","message":"解除完成：1，跳过：0"}
+{"at":"2026-08-30T11:22:55.502Z","event":"command","player":"RookieE2E","command":"/setblock 2064 231 100 suspicious_sand"}
+{"at":"2026-08-30T11:22:55.506Z","event":"chat","player":"RookieE2E","message":"Changed the block at , , "}
+{"at":"2026-08-30T11:22:55.513Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Changed the block at , , ]"}
+{"at":"2026-08-30T11:22:55.856Z","event":"command","player":"RookieE2E","command":"/tp RADeffpyow7 2064.5 231 97.5 0 12"}
+{"at":"2026-08-30T11:22:55.863Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Teleported RADeffpyow7 to 2064.500000, 231.000000, 97.500000]"}
+{"at":"2026-08-30T11:22:55.865Z","event":"chat","player":"RookieE2E","message":"Teleported RADeffpyow7 to 2064.500000, 231.000000, 97.500000"}
+{"at":"2026-08-30T11:22:56.557Z","event":"command","player":"RADeffpyow7","command":"/ra site create defaults_fpyow7_mixed mixed"}
+{"at":"2026-08-30T11:22:56.589Z","event":"chat","player":"RADeffpyow7","message":"已创建原版考古点：defaults_fpyow7_mixed"}
+{"at":"2026-08-30T11:22:57.261Z","event":"command","player":"RADeffpyow7","command":"/ra debug"}
+{"at":"2026-08-30T11:22:57.275Z","event":"chat","player":"RADeffpyow7","message":"Native: defaults_fpyow7_mixed"}
+{"at":"2026-08-30T11:22:57.275Z","event":"chat","player":"RADeffpyow7","message":"Pool: mixed Generation: 63d1498a-5cfc-4dd8-bac4-889586d54c49 Exhausted: false"}
+{"at":"2026-08-30T11:22:57.276Z","event":"chat","player":"RADeffpyow7","message":"Item: elitefantasy:fossil_shell_1"}
+{"at":"2026-08-30T11:22:57.276Z","event":"chat","player":"RADeffpyow7","message":"Dusted: 0/3"}
+{"at":"2026-08-30T11:22:57.276Z","event":"chat","player":"RADeffpyow7","message":"Tool: minecraft:brush / CE brush; vanilla brushing cooldown"}
+{"at":"2026-08-30T11:22:57.620Z","event":"command","player":"RADeffpyow7","command":"/ra reload"}
+{"at":"2026-08-30T11:22:57.644Z","event":"chat","player":"RADeffpyow7","message":"RookieArcheology reloaded: 3 large sites, 5 artifacts."}
+{"at":"2026-08-30T11:22:57.644Z","event":"chat","player":"RADeffpyow7","message":"已埋入古物和奖励记录未重置。模型变更还需 /ce reload all。"}
+{"at":"2026-08-30T11:22:58.422Z","event":"command","player":"RADeffpyow7","command":"/ra debug"}
+{"at":"2026-08-30T11:22:58.470Z","event":"chat","player":"RADeffpyow7","message":"Native: defaults_fpyow7_mixed"}
+{"at":"2026-08-30T11:22:58.470Z","event":"chat","player":"RADeffpyow7","message":"Pool: mixed Generation: 63d1498a-5cfc-4dd8-bac4-889586d54c49 Exhausted: false"}
+{"at":"2026-08-30T11:22:58.470Z","event":"chat","player":"RADeffpyow7","message":"Item: elitefantasy:fossil_shell_1"}
+{"at":"2026-08-30T11:22:58.470Z","event":"chat","player":"RADeffpyow7","message":"Dusted: 0/3"}
+{"at":"2026-08-30T11:22:58.470Z","event":"chat","player":"RADeffpyow7","message":"Tool: minecraft:brush / CE brush; vanilla brushing cooldown"}
+{"at":"2026-08-30T11:22:58.775Z","event":"packet","player":"RADeffpyow7","name":"block_place","data":{"location":{"x":2064,"y":231,"z":100},"direction":2,"hand":0,"cursorX":0.5,"cursorY":0.5,"cursorZ":0,"insideBlock":false,"sequence":0,"worldBorderHit":false}}
+{"at":"2026-08-30T11:23:03.698Z","event":"chat","player":"RADeffpyow7","message":"已解锁藏品：沙土贝壳，使用 /ra rewards 查看奖励。"}
+{"at":"2026-08-30T11:23:04.604Z","event":"packet","player":"RADeffpyow7","name":"block_dig","data":{"status":5,"location":{"x":0,"y":0,"z":0},"face":0,"sequence":0}}
+{"at":"2026-08-30T11:23:05.070Z","event":"command","player":"RookieE2E","command":"/tp RADeffpyow7 2064.5 231 100.5"}
+{"at":"2026-08-30T11:23:05.079Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Teleported RADeffpyow7 to 2064.500000, 231.000000, 100.500000]"}
+{"at":"2026-08-30T11:23:05.081Z","event":"chat","player":"RookieE2E","message":"Teleported RADeffpyow7 to 2064.500000, 231.000000, 100.500000"}
+{"at":"2026-08-30T11:23:05.973Z","event":"command","player":"RookieE2E","command":"/tp RADeffpyow7 2064.5 231 97.5 0 12"}
+{"at":"2026-08-30T11:23:05.978Z","event":"chat","player":"RookieE2E","message":"Teleported RADeffpyow7 to 2064.500000, 231.000000, 97.500000"}
+{"at":"2026-08-30T11:23:05.979Z","event":"chat","player":"RADeffpyow7","message":"[RookieE2E: Teleported RADeffpyow7 to 2064.500000, 231.000000, 97.500000]"}
+{"at":"2026-08-30T11:23:06.665Z","event":"command","player":"RADeffpyow7","command":"/ra site reset defaults_fpyow7_mixed"}
+{"at":"2026-08-30T11:23:06.749Z","event":"chat","player":"RADeffpyow7","message":"重置完成：1，跳过：0"}
+{"at":"2026-08-30T11:23:07.780Z","event":"command","player":"RADeffpyow7","command":"/ra debug"}
+{"at":"2026-08-30T11:23:07.790Z","event":"chat","player":"RADeffpyow7","message":"Native: defaults_fpyow7_mixed"}
+{"at":"2026-08-30T11:23:07.791Z","event":"chat","player":"RADeffpyow7","message":"Pool: mixed Generation: bcbaafd2-8115-45bf-b98d-494cd1d6fadf Exhausted: false"}
+{"at":"2026-08-30T11:23:07.791Z","event":"chat","player":"RADeffpyow7","message":"Item: elitefantasy:fossil_shell_1"}
+{"at":"2026-08-30T11:23:07.791Z","event":"chat","player":"RADeffpyow7","message":"Dusted: 0/3"}
+{"at":"2026-08-30T11:23:07.791Z","event":"chat","player":"RADeffpyow7","message":"Tool: minecraft:brush / CE brush; vanilla brushing cooldown"}
+{"at":"2026-08-30T11:23:08.147Z","event":"command","player":"RADeffpyow7","command":"/ra site remove defaults_fpyow7_mixed"}
+{"at":"2026-08-30T11:23:08.199Z","event":"chat","player":"RADeffpyow7","message":"解除完成：1，跳过：0"}

@@ -3,7 +3,7 @@
 - Models checked: 65
 - Textures checked: 33
 - Errors: 0
-- Warnings: 0
+- Warnings: 7
 - Oraxen/ItemsAdder content differences: 0
 
 ## Intentional model aliases
@@ -19,7 +19,13 @@
 
 ## Warnings
 
-- None
+- archeology_pickaxe.json: 3 original #missing face references; keep CraftEngine resource-pack.validation.enable and fix-missing-texture enabled. Verify the generated model visually; no new texture was fabricated.
+- copper_shovel.json: 1 original #missing face references; keep CraftEngine resource-pack.validation.enable and fix-missing-texture enabled. Verify the generated model visually; no new texture was fabricated.
+- magnifying_glass.json: 15 original #missing face references; keep CraftEngine resource-pack.validation.enable and fix-missing-texture enabled. Verify the generated model visually; no new texture was fabricated.
+- mob_fosil_1.json: 48 original #missing face references; keep CraftEngine resource-pack.validation.enable and fix-missing-texture enabled. Verify the generated model visually; no new texture was fabricated.
+- mob_fosil_sand_1.json: 48 original #missing face references; keep CraftEngine resource-pack.validation.enable and fix-missing-texture enabled. Verify the generated model visually; no new texture was fabricated.
+- mob_fosil_sand_2.json: 48 original #missing face references; keep CraftEngine resource-pack.validation.enable and fix-missing-texture enabled. Verify the generated model visually; no new texture was fabricated.
+- mob_fosil_sand_3.json: 49 original #missing face references; keep CraftEngine resource-pack.validation.enable and fix-missing-texture enabled. Verify the generated model visually; no new texture was fabricated.
 
 ## Oraxen / ItemsAdder differing files
 

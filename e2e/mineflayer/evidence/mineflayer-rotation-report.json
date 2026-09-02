@@ -1,0 +1,2982 @@
+{
+  "schema": 1,
+  "startedAt": "2026-08-29T12:51:18.466Z",
+  "status": "PASS",
+  "environment": {
+    "minecraft": "1.21.4",
+    "paper": "1.21.4 build 232",
+    "craftEngine": "26.8.1",
+    "rookieArcheology": "0.1.3",
+    "mineflayer": "4.38.0",
+    "node": "v22.17.0",
+    "username": "RookieE2E",
+    "pluginSha256": "ABC5FF3B4E637B28913B1C9A6E5068CFEB7E621EA02DEFDF6FD8FF5AA436BD27",
+    "pluginsCommand": [
+      "ℹ Server Plugins (2):",
+      "Paper Plugins (1):",
+      " - CraftEngine",
+      "Bukkit Plugins (1):",
+      " - RookieArcheology"
+    ]
+  },
+  "phases": {
+    "rotation": {
+      "startedAt": "2026-08-29T12:51:18.469Z",
+      "status": "PASS",
+      "assertions": [
+        {
+          "name": "rotation test platform chunks are loaded before player placement",
+          "status": "PASS",
+          "details": {
+            "forceloadMessages": [
+              "No chunks were marked for force loading"
+            ],
+            "fillMessages": [
+              "No blocks were filled"
+            ],
+            "clearMessages": [
+              "Successfully filled  block(s)"
+            ]
+          }
+        },
+        {
+          "name": "Mineflayer placement transport is accepted by Paper",
+          "status": "PASS",
+          "details": {
+            "floor": {
+              "x": 0,
+              "y": 100,
+              "z": 3
+            },
+            "destination": {
+              "x": 0,
+              "y": 101,
+              "z": 3
+            }
+          }
+        },
+        {
+          "name": "equipped elitefantasy:fish_destroyed_sand_1",
+          "status": "PASS",
+          "details": {
+            "held": "elitefantasy:fish_destroyed_sand_1"
+          }
+        },
+        {
+          "name": "server acknowledges equipped elitefantasy:fish_destroyed_sand_1",
+          "status": "PASS",
+          "details": {
+            "selectedItem": [
+              "RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fish_destroyed_sand_1\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fish_destroyed_sand_1\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fish Destroyed Sand (1)\"}'}}"
+            ]
+          }
+        },
+        {
+          "name": "elitefantasy:fish_destroyed_sand_1: test placement really uses a diagonal yaw",
+          "status": "PASS",
+          "details": {
+            "playerYaw": 225,
+            "unsnappedFurnitureYaw": 45
+          }
+        },
+        {
+          "name": "elitefantasy:fish_destroyed_sand_1 diagonal placement: exactly one visual/base/collider set",
+          "status": "PASS",
+          "details": {
+            "displayCount": 2,
+            "shulkerCount": 1,
+            "interactionCount": 1,
+            "displays": [
+              {
+                "id": 189,
+                "position": {
+                  "x": 6.5,
+                  "y": 101.5,
+                  "z": 3.5
+                },
+                "yaw": 0,
+                "item": {
+                  "itemId": 957,
+                  "name": "paper",
+                  "count": 1,
+                  "customId": "elitefantasy:fish_destroyed_sand_1",
+                  "components": [
+                    {
+                      "type": "item_model",
+                      "data": "elitefantasy:fish_destroyed_sand_1"
+                    },
+                    {
+                      "type": "item_name",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "italic": {
+                            "type": "byte",
+                            "value": 0
+                          },
+                          "color": {
+                            "type": "string",
+                            "value": "white"
+                          },
+                          "text": {
+                            "type": "string",
+                            "value": "Fish Destroyed Sand (1)"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "custom_data",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "craftengine:id": {
+                            "type": "string",
+                            "value": "elitefantasy:fish_destroyed_sand_1"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              },
+              {
+                "id": 190,
+                "position": {
+                  "x": 6.5,
+                  "y": 101,
+                  "z": 3.5
+                },
+                "yaw": 0,
+                "item": null,
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              }
+            ],
+            "shulkers": [
+              {
+                "id": 191,
+                "position": {
+                  "x": 6.5,
+                  "y": 101,
+                  "z": 3.5
+                }
+              }
+            ],
+            "interactions": [
+              {
+                "id": 192,
+                "position": {
+                  "x": 6.5,
+                  "y": 100.995,
+                  "z": 3.5
+                },
+                "width": 1.0049999952316284,
+                "height": 1.0099999904632568
+              }
+            ]
+          }
+        },
+        {
+          "name": "elitefantasy:fish_destroyed_sand_1: diagonal placement snaps to a 90-degree block axis",
+          "status": "PASS",
+          "details": {
+            "playerYaw": 225,
+            "unsnappedFurnitureYaw": 45,
+            "visual": {
+              "id": 189,
+              "position": {
+                "x": 6.5,
+                "y": 101.5,
+                "z": 3.5
+              },
+              "yaw": 0,
+              "item": {
+                "itemId": 957,
+                "name": "paper",
+                "count": 1,
+                "customId": "elitefantasy:fish_destroyed_sand_1",
+                "components": [
+                  {
+                    "type": "item_model",
+                    "data": "elitefantasy:fish_destroyed_sand_1"
+                  },
+                  {
+                    "type": "item_name",
+                    "data": {
+                      "type": "compound",
+                      "value": {
+                        "italic": {
+                          "type": "byte",
+                          "value": 0
+                        },
+                        "color": {
+                          "type": "string",
+                          "value": "white"
+                        },
+                        "text": {
+                          "type": "string",
+                          "value": "Fish Destroyed Sand (1)"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "custom_data",
+                    "data": {
+                      "type": "compound",
+                      "value": {
+                        "craftengine:id": {
+                          "type": "string",
+                          "value": "elitefantasy:fish_destroyed_sand_1"
+                        }
+                      }
+                    }
+                  }
+                ]
+              },
+              "translation": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              }
+            },
+            "snapshot": {
+              "displayCount": 2,
+              "shulkerCount": 1,
+              "interactionCount": 1,
+              "displays": [
+                {
+                  "id": 189,
+                  "position": {
+                    "x": 6.5,
+                    "y": 101.5,
+                    "z": 3.5
+                  },
+                  "yaw": 0,
+                  "item": {
+                    "itemId": 957,
+                    "name": "paper",
+                    "count": 1,
+                    "customId": "elitefantasy:fish_destroyed_sand_1",
+                    "components": [
+                      {
+                        "type": "item_model",
+                        "data": "elitefantasy:fish_destroyed_sand_1"
+                      },
+                      {
+                        "type": "item_name",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "italic": {
+                              "type": "byte",
+                              "value": 0
+                            },
+                            "color": {
+                              "type": "string",
+                              "value": "white"
+                            },
+                            "text": {
+                              "type": "string",
+                              "value": "Fish Destroyed Sand (1)"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "type": "custom_data",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "craftengine:id": {
+                              "type": "string",
+                              "value": "elitefantasy:fish_destroyed_sand_1"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                },
+                {
+                  "id": 190,
+                  "position": {
+                    "x": 6.5,
+                    "y": 101,
+                    "z": 3.5
+                  },
+                  "yaw": 0,
+                  "item": null,
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                }
+              ],
+              "shulkers": [
+                {
+                  "id": 191,
+                  "position": {
+                    "x": 6.5,
+                    "y": 101,
+                    "z": 3.5
+                  }
+                }
+              ],
+              "interactions": [
+                {
+                  "id": 192,
+                  "position": {
+                    "x": 6.5,
+                    "y": 100.995,
+                    "z": 3.5
+                  },
+                  "width": 1.0049999952316284,
+                  "height": 1.0099999904632568
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "equipped elitefantasy:fish_destroyed_sand_6",
+          "status": "PASS",
+          "details": {
+            "held": "elitefantasy:fish_destroyed_sand_6"
+          }
+        },
+        {
+          "name": "server acknowledges equipped elitefantasy:fish_destroyed_sand_6",
+          "status": "PASS",
+          "details": {
+            "selectedItem": [
+              "RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fish_destroyed_sand_6\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fish_destroyed_sand_6\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fish Destroyed Sand (6)\"}'}}"
+            ]
+          }
+        },
+        {
+          "name": "elitefantasy:fish_destroyed_sand_6: test placement really uses a diagonal yaw",
+          "status": "PASS",
+          "details": {
+            "playerYaw": 225,
+            "unsnappedFurnitureYaw": 45
+          }
+        },
+        {
+          "name": "elitefantasy:fish_destroyed_sand_6 diagonal placement: exactly one visual/base/collider set",
+          "status": "PASS",
+          "details": {
+            "displayCount": 2,
+            "shulkerCount": 1,
+            "interactionCount": 1,
+            "displays": [
+              {
+                "id": 200,
+                "position": {
+                  "x": 12.5,
+                  "y": 101.5,
+                  "z": 3.5
+                },
+                "yaw": 0,
+                "item": {
+                  "itemId": 957,
+                  "name": "paper",
+                  "count": 1,
+                  "customId": "elitefantasy:fish_destroyed_sand_6",
+                  "components": [
+                    {
+                      "type": "item_model",
+                      "data": "elitefantasy:fish_destroyed_sand_6"
+                    },
+                    {
+                      "type": "item_name",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "italic": {
+                            "type": "byte",
+                            "value": 0
+                          },
+                          "color": {
+                            "type": "string",
+                            "value": "white"
+                          },
+                          "text": {
+                            "type": "string",
+                            "value": "Fish Destroyed Sand (6)"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "custom_data",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "craftengine:id": {
+                            "type": "string",
+                            "value": "elitefantasy:fish_destroyed_sand_6"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              },
+              {
+                "id": 201,
+                "position": {
+                  "x": 12.5,
+                  "y": 101,
+                  "z": 3.5
+                },
+                "yaw": 0,
+                "item": null,
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              }
+            ],
+            "shulkers": [
+              {
+                "id": 202,
+                "position": {
+                  "x": 12.5,
+                  "y": 101,
+                  "z": 3.5
+                }
+              }
+            ],
+            "interactions": [
+              {
+                "id": 203,
+                "position": {
+                  "x": 12.5,
+                  "y": 100.995,
+                  "z": 3.5
+                },
+                "width": 1.0049999952316284,
+                "height": 1.0099999904632568
+              }
+            ]
+          }
+        },
+        {
+          "name": "elitefantasy:fish_destroyed_sand_6: diagonal placement snaps to a 90-degree block axis",
+          "status": "PASS",
+          "details": {
+            "playerYaw": 225,
+            "unsnappedFurnitureYaw": 45,
+            "visual": {
+              "id": 200,
+              "position": {
+                "x": 12.5,
+                "y": 101.5,
+                "z": 3.5
+              },
+              "yaw": 0,
+              "item": {
+                "itemId": 957,
+                "name": "paper",
+                "count": 1,
+                "customId": "elitefantasy:fish_destroyed_sand_6",
+                "components": [
+                  {
+                    "type": "item_model",
+                    "data": "elitefantasy:fish_destroyed_sand_6"
+                  },
+                  {
+                    "type": "item_name",
+                    "data": {
+                      "type": "compound",
+                      "value": {
+                        "italic": {
+                          "type": "byte",
+                          "value": 0
+                        },
+                        "color": {
+                          "type": "string",
+                          "value": "white"
+                        },
+                        "text": {
+                          "type": "string",
+                          "value": "Fish Destroyed Sand (6)"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "custom_data",
+                    "data": {
+                      "type": "compound",
+                      "value": {
+                        "craftengine:id": {
+                          "type": "string",
+                          "value": "elitefantasy:fish_destroyed_sand_6"
+                        }
+                      }
+                    }
+                  }
+                ]
+              },
+              "translation": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              }
+            },
+            "snapshot": {
+              "displayCount": 2,
+              "shulkerCount": 1,
+              "interactionCount": 1,
+              "displays": [
+                {
+                  "id": 200,
+                  "position": {
+                    "x": 12.5,
+                    "y": 101.5,
+                    "z": 3.5
+                  },
+                  "yaw": 0,
+                  "item": {
+                    "itemId": 957,
+                    "name": "paper",
+                    "count": 1,
+                    "customId": "elitefantasy:fish_destroyed_sand_6",
+                    "components": [
+                      {
+                        "type": "item_model",
+                        "data": "elitefantasy:fish_destroyed_sand_6"
+                      },
+                      {
+                        "type": "item_name",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "italic": {
+                              "type": "byte",
+                              "value": 0
+                            },
+                            "color": {
+                              "type": "string",
+                              "value": "white"
+                            },
+                            "text": {
+                              "type": "string",
+                              "value": "Fish Destroyed Sand (6)"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "type": "custom_data",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "craftengine:id": {
+                              "type": "string",
+                              "value": "elitefantasy:fish_destroyed_sand_6"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                },
+                {
+                  "id": 201,
+                  "position": {
+                    "x": 12.5,
+                    "y": 101,
+                    "z": 3.5
+                  },
+                  "yaw": 0,
+                  "item": null,
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                }
+              ],
+              "shulkers": [
+                {
+                  "id": 202,
+                  "position": {
+                    "x": 12.5,
+                    "y": 101,
+                    "z": 3.5
+                  }
+                }
+              ],
+              "interactions": [
+                {
+                  "id": 203,
+                  "position": {
+                    "x": 12.5,
+                    "y": 100.995,
+                    "z": 3.5
+                  },
+                  "width": 1.0049999952316284,
+                  "height": 1.0099999904632568
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "equipped elitefantasy:dinosaur_fosil_sand_0",
+          "status": "PASS",
+          "details": {
+            "held": "elitefantasy:dinosaur_fosil_sand_0"
+          }
+        },
+        {
+          "name": "server acknowledges equipped elitefantasy:dinosaur_fosil_sand_0",
+          "status": "PASS",
+          "details": {
+            "selectedItem": [
+              "RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:dinosaur_fosil_sand_0\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:dinosaur_fosil_sand_0\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Dinosaur Fosil Sand (0)\"}'}}"
+            ]
+          }
+        },
+        {
+          "name": "elitefantasy:dinosaur_fosil_sand_0: test placement really uses a diagonal yaw",
+          "status": "PASS",
+          "details": {
+            "playerYaw": 225,
+            "unsnappedFurnitureYaw": 45
+          }
+        },
+        {
+          "name": "elitefantasy:dinosaur_fosil_sand_0 diagonal placement: exactly one visual/base/collider set",
+          "status": "PASS",
+          "details": {
+            "displayCount": 2,
+            "shulkerCount": 1,
+            "interactionCount": 1,
+            "displays": [
+              {
+                "id": 208,
+                "position": {
+                  "x": 18.5,
+                  "y": 101.5,
+                  "z": 3.5
+                },
+                "yaw": 0,
+                "item": {
+                  "itemId": 957,
+                  "name": "paper",
+                  "count": 1,
+                  "customId": "elitefantasy:dinosaur_fosil_sand_0",
+                  "components": [
+                    {
+                      "type": "item_model",
+                      "data": "elitefantasy:dinosaur_fosil_sand_0"
+                    },
+                    {
+                      "type": "item_name",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "italic": {
+                            "type": "byte",
+                            "value": 0
+                          },
+                          "color": {
+                            "type": "string",
+                            "value": "white"
+                          },
+                          "text": {
+                            "type": "string",
+                            "value": "Dinosaur Fosil Sand (0)"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "custom_data",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "craftengine:id": {
+                            "type": "string",
+                            "value": "elitefantasy:dinosaur_fosil_sand_0"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              },
+              {
+                "id": 209,
+                "position": {
+                  "x": 18.5,
+                  "y": 101,
+                  "z": 3.5
+                },
+                "yaw": 0,
+                "item": null,
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              }
+            ],
+            "shulkers": [
+              {
+                "id": 210,
+                "position": {
+                  "x": 18.5,
+                  "y": 101,
+                  "z": 3.5
+                }
+              }
+            ],
+            "interactions": [
+              {
+                "id": 211,
+                "position": {
+                  "x": 18.5,
+                  "y": 100.995,
+                  "z": 3.5
+                },
+                "width": 1.0049999952316284,
+                "height": 1.0099999904632568
+              }
+            ]
+          }
+        },
+        {
+          "name": "elitefantasy:dinosaur_fosil_sand_0: diagonal placement snaps to a 90-degree block axis",
+          "status": "PASS",
+          "details": {
+            "playerYaw": 225,
+            "unsnappedFurnitureYaw": 45,
+            "visual": {
+              "id": 208,
+              "position": {
+                "x": 18.5,
+                "y": 101.5,
+                "z": 3.5
+              },
+              "yaw": 0,
+              "item": {
+                "itemId": 957,
+                "name": "paper",
+                "count": 1,
+                "customId": "elitefantasy:dinosaur_fosil_sand_0",
+                "components": [
+                  {
+                    "type": "item_model",
+                    "data": "elitefantasy:dinosaur_fosil_sand_0"
+                  },
+                  {
+                    "type": "item_name",
+                    "data": {
+                      "type": "compound",
+                      "value": {
+                        "italic": {
+                          "type": "byte",
+                          "value": 0
+                        },
+                        "color": {
+                          "type": "string",
+                          "value": "white"
+                        },
+                        "text": {
+                          "type": "string",
+                          "value": "Dinosaur Fosil Sand (0)"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "custom_data",
+                    "data": {
+                      "type": "compound",
+                      "value": {
+                        "craftengine:id": {
+                          "type": "string",
+                          "value": "elitefantasy:dinosaur_fosil_sand_0"
+                        }
+                      }
+                    }
+                  }
+                ]
+              },
+              "translation": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              }
+            },
+            "snapshot": {
+              "displayCount": 2,
+              "shulkerCount": 1,
+              "interactionCount": 1,
+              "displays": [
+                {
+                  "id": 208,
+                  "position": {
+                    "x": 18.5,
+                    "y": 101.5,
+                    "z": 3.5
+                  },
+                  "yaw": 0,
+                  "item": {
+                    "itemId": 957,
+                    "name": "paper",
+                    "count": 1,
+                    "customId": "elitefantasy:dinosaur_fosil_sand_0",
+                    "components": [
+                      {
+                        "type": "item_model",
+                        "data": "elitefantasy:dinosaur_fosil_sand_0"
+                      },
+                      {
+                        "type": "item_name",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "italic": {
+                              "type": "byte",
+                              "value": 0
+                            },
+                            "color": {
+                              "type": "string",
+                              "value": "white"
+                            },
+                            "text": {
+                              "type": "string",
+                              "value": "Dinosaur Fosil Sand (0)"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "type": "custom_data",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "craftengine:id": {
+                              "type": "string",
+                              "value": "elitefantasy:dinosaur_fosil_sand_0"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                },
+                {
+                  "id": 209,
+                  "position": {
+                    "x": 18.5,
+                    "y": 101,
+                    "z": 3.5
+                  },
+                  "yaw": 0,
+                  "item": null,
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                }
+              ],
+              "shulkers": [
+                {
+                  "id": 210,
+                  "position": {
+                    "x": 18.5,
+                    "y": 101,
+                    "z": 3.5
+                  }
+                }
+              ],
+              "interactions": [
+                {
+                  "id": 211,
+                  "position": {
+                    "x": 18.5,
+                    "y": 100.995,
+                    "z": 3.5
+                  },
+                  "width": 1.0049999952316284,
+                  "height": 1.0099999904632568
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "equipped elitefantasy:mob_fosil_sand_1",
+          "status": "PASS",
+          "details": {
+            "held": "elitefantasy:mob_fosil_sand_1"
+          }
+        },
+        {
+          "name": "server acknowledges equipped elitefantasy:mob_fosil_sand_1",
+          "status": "PASS",
+          "details": {
+            "selectedItem": [
+              "RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:mob_fosil_sand_1\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:mob_fosil_sand_1\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Mob Fosil Sand (1)\"}'}}"
+            ]
+          }
+        },
+        {
+          "name": "elitefantasy:mob_fosil_sand_1: test placement really uses a diagonal yaw",
+          "status": "PASS",
+          "details": {
+            "playerYaw": 225,
+            "unsnappedFurnitureYaw": 45
+          }
+        },
+        {
+          "name": "elitefantasy:mob_fosil_sand_1 diagonal placement: exactly one visual/base/collider set",
+          "status": "PASS",
+          "details": {
+            "displayCount": 2,
+            "shulkerCount": 1,
+            "interactionCount": 1,
+            "displays": [
+              {
+                "id": 218,
+                "position": {
+                  "x": 24.5,
+                  "y": 101.5,
+                  "z": 3.5
+                },
+                "yaw": 0,
+                "item": {
+                  "itemId": 957,
+                  "name": "paper",
+                  "count": 1,
+                  "customId": "elitefantasy:mob_fosil_sand_1",
+                  "components": [
+                    {
+                      "type": "item_model",
+                      "data": "elitefantasy:mob_fosil_sand_1"
+                    },
+                    {
+                      "type": "item_name",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "italic": {
+                            "type": "byte",
+                            "value": 0
+                          },
+                          "color": {
+                            "type": "string",
+                            "value": "white"
+                          },
+                          "text": {
+                            "type": "string",
+                            "value": "Mob Fosil Sand (1)"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "custom_data",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "craftengine:id": {
+                            "type": "string",
+                            "value": "elitefantasy:mob_fosil_sand_1"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              },
+              {
+                "id": 219,
+                "position": {
+                  "x": 24.5,
+                  "y": 101,
+                  "z": 3.5
+                },
+                "yaw": 0,
+                "item": null,
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              }
+            ],
+            "shulkers": [
+              {
+                "id": 220,
+                "position": {
+                  "x": 24.5,
+                  "y": 101,
+                  "z": 3.5
+                }
+              }
+            ],
+            "interactions": [
+              {
+                "id": 221,
+                "position": {
+                  "x": 24.5,
+                  "y": 100.995,
+                  "z": 3.5
+                },
+                "width": 1.0049999952316284,
+                "height": 1.0099999904632568
+              }
+            ]
+          }
+        },
+        {
+          "name": "elitefantasy:mob_fosil_sand_1: diagonal placement snaps to a 90-degree block axis",
+          "status": "PASS",
+          "details": {
+            "playerYaw": 225,
+            "unsnappedFurnitureYaw": 45,
+            "visual": {
+              "id": 218,
+              "position": {
+                "x": 24.5,
+                "y": 101.5,
+                "z": 3.5
+              },
+              "yaw": 0,
+              "item": {
+                "itemId": 957,
+                "name": "paper",
+                "count": 1,
+                "customId": "elitefantasy:mob_fosil_sand_1",
+                "components": [
+                  {
+                    "type": "item_model",
+                    "data": "elitefantasy:mob_fosil_sand_1"
+                  },
+                  {
+                    "type": "item_name",
+                    "data": {
+                      "type": "compound",
+                      "value": {
+                        "italic": {
+                          "type": "byte",
+                          "value": 0
+                        },
+                        "color": {
+                          "type": "string",
+                          "value": "white"
+                        },
+                        "text": {
+                          "type": "string",
+                          "value": "Mob Fosil Sand (1)"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "custom_data",
+                    "data": {
+                      "type": "compound",
+                      "value": {
+                        "craftengine:id": {
+                          "type": "string",
+                          "value": "elitefantasy:mob_fosil_sand_1"
+                        }
+                      }
+                    }
+                  }
+                ]
+              },
+              "translation": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              }
+            },
+            "snapshot": {
+              "displayCount": 2,
+              "shulkerCount": 1,
+              "interactionCount": 1,
+              "displays": [
+                {
+                  "id": 218,
+                  "position": {
+                    "x": 24.5,
+                    "y": 101.5,
+                    "z": 3.5
+                  },
+                  "yaw": 0,
+                  "item": {
+                    "itemId": 957,
+                    "name": "paper",
+                    "count": 1,
+                    "customId": "elitefantasy:mob_fosil_sand_1",
+                    "components": [
+                      {
+                        "type": "item_model",
+                        "data": "elitefantasy:mob_fosil_sand_1"
+                      },
+                      {
+                        "type": "item_name",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "italic": {
+                              "type": "byte",
+                              "value": 0
+                            },
+                            "color": {
+                              "type": "string",
+                              "value": "white"
+                            },
+                            "text": {
+                              "type": "string",
+                              "value": "Mob Fosil Sand (1)"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "type": "custom_data",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "craftengine:id": {
+                              "type": "string",
+                              "value": "elitefantasy:mob_fosil_sand_1"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                },
+                {
+                  "id": 219,
+                  "position": {
+                    "x": 24.5,
+                    "y": 101,
+                    "z": 3.5
+                  },
+                  "yaw": 0,
+                  "item": null,
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                }
+              ],
+              "shulkers": [
+                {
+                  "id": 220,
+                  "position": {
+                    "x": 24.5,
+                    "y": 101,
+                    "z": 3.5
+                  }
+                }
+              ],
+              "interactions": [
+                {
+                  "id": 221,
+                  "position": {
+                    "x": 24.5,
+                    "y": 100.995,
+                    "z": 3.5
+                  },
+                  "width": 1.0049999952316284,
+                  "height": 1.0099999904632568
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "equipped elitefantasy:fossil_shell_sand_0",
+          "status": "PASS",
+          "details": {
+            "held": "elitefantasy:fossil_shell_sand_0"
+          }
+        },
+        {
+          "name": "server acknowledges equipped elitefantasy:fossil_shell_sand_0",
+          "status": "PASS",
+          "details": {
+            "selectedItem": [
+              "RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fossil_shell_sand_0\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fossil_shell_sand_0\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fossil Shell Sand (0)\"}'}}"
+            ]
+          }
+        },
+        {
+          "name": "elitefantasy:fossil_shell_sand_0: test placement really uses a diagonal yaw",
+          "status": "PASS",
+          "details": {
+            "playerYaw": 225,
+            "unsnappedFurnitureYaw": 45
+          }
+        },
+        {
+          "name": "elitefantasy:fossil_shell_sand_0 diagonal placement: exactly one visual/base/collider set",
+          "status": "PASS",
+          "details": {
+            "displayCount": 2,
+            "shulkerCount": 1,
+            "interactionCount": 1,
+            "displays": [
+              {
+                "id": 226,
+                "position": {
+                  "x": 30.5,
+                  "y": 101.5,
+                  "z": 3.5
+                },
+                "yaw": 0,
+                "item": {
+                  "itemId": 957,
+                  "name": "paper",
+                  "count": 1,
+                  "customId": "elitefantasy:fossil_shell_sand_0",
+                  "components": [
+                    {
+                      "type": "item_model",
+                      "data": "elitefantasy:fossil_shell_sand_0"
+                    },
+                    {
+                      "type": "item_name",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "italic": {
+                            "type": "byte",
+                            "value": 0
+                          },
+                          "color": {
+                            "type": "string",
+                            "value": "white"
+                          },
+                          "text": {
+                            "type": "string",
+                            "value": "Fossil Shell Sand (0)"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "custom_data",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "craftengine:id": {
+                            "type": "string",
+                            "value": "elitefantasy:fossil_shell_sand_0"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              },
+              {
+                "id": 227,
+                "position": {
+                  "x": 30.5,
+                  "y": 101,
+                  "z": 3.5
+                },
+                "yaw": 0,
+                "item": null,
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              }
+            ],
+            "shulkers": [
+              {
+                "id": 228,
+                "position": {
+                  "x": 30.5,
+                  "y": 101,
+                  "z": 3.5
+                }
+              }
+            ],
+            "interactions": [
+              {
+                "id": 229,
+                "position": {
+                  "x": 30.5,
+                  "y": 100.995,
+                  "z": 3.5
+                },
+                "width": 1.0049999952316284,
+                "height": 1.0099999904632568
+              }
+            ]
+          }
+        },
+        {
+          "name": "elitefantasy:fossil_shell_sand_0: diagonal placement snaps to a 90-degree block axis",
+          "status": "PASS",
+          "details": {
+            "playerYaw": 225,
+            "unsnappedFurnitureYaw": 45,
+            "visual": {
+              "id": 226,
+              "position": {
+                "x": 30.5,
+                "y": 101.5,
+                "z": 3.5
+              },
+              "yaw": 0,
+              "item": {
+                "itemId": 957,
+                "name": "paper",
+                "count": 1,
+                "customId": "elitefantasy:fossil_shell_sand_0",
+                "components": [
+                  {
+                    "type": "item_model",
+                    "data": "elitefantasy:fossil_shell_sand_0"
+                  },
+                  {
+                    "type": "item_name",
+                    "data": {
+                      "type": "compound",
+                      "value": {
+                        "italic": {
+                          "type": "byte",
+                          "value": 0
+                        },
+                        "color": {
+                          "type": "string",
+                          "value": "white"
+                        },
+                        "text": {
+                          "type": "string",
+                          "value": "Fossil Shell Sand (0)"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "custom_data",
+                    "data": {
+                      "type": "compound",
+                      "value": {
+                        "craftengine:id": {
+                          "type": "string",
+                          "value": "elitefantasy:fossil_shell_sand_0"
+                        }
+                      }
+                    }
+                  }
+                ]
+              },
+              "translation": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              }
+            },
+            "snapshot": {
+              "displayCount": 2,
+              "shulkerCount": 1,
+              "interactionCount": 1,
+              "displays": [
+                {
+                  "id": 226,
+                  "position": {
+                    "x": 30.5,
+                    "y": 101.5,
+                    "z": 3.5
+                  },
+                  "yaw": 0,
+                  "item": {
+                    "itemId": 957,
+                    "name": "paper",
+                    "count": 1,
+                    "customId": "elitefantasy:fossil_shell_sand_0",
+                    "components": [
+                      {
+                        "type": "item_model",
+                        "data": "elitefantasy:fossil_shell_sand_0"
+                      },
+                      {
+                        "type": "item_name",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "italic": {
+                              "type": "byte",
+                              "value": 0
+                            },
+                            "color": {
+                              "type": "string",
+                              "value": "white"
+                            },
+                            "text": {
+                              "type": "string",
+                              "value": "Fossil Shell Sand (0)"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "type": "custom_data",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "craftengine:id": {
+                              "type": "string",
+                              "value": "elitefantasy:fossil_shell_sand_0"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                },
+                {
+                  "id": 227,
+                  "position": {
+                    "x": 30.5,
+                    "y": 101,
+                    "z": 3.5
+                  },
+                  "yaw": 0,
+                  "item": null,
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                }
+              ],
+              "shulkers": [
+                {
+                  "id": 228,
+                  "position": {
+                    "x": 30.5,
+                    "y": 101,
+                    "z": 3.5
+                  }
+                }
+              ],
+              "interactions": [
+                {
+                  "id": 229,
+                  "position": {
+                    "x": 30.5,
+                    "y": 100.995,
+                    "z": 3.5
+                  },
+                  "width": 1.0049999952316284,
+                  "height": 1.0099999904632568
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "equipped elitefantasy:fossil_shell_stone_0",
+          "status": "PASS",
+          "details": {
+            "held": "elitefantasy:fossil_shell_stone_0"
+          }
+        },
+        {
+          "name": "server acknowledges equipped elitefantasy:fossil_shell_stone_0",
+          "status": "PASS",
+          "details": {
+            "selectedItem": [
+              "RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fossil_shell_stone_0\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fossil_shell_stone_0\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fossil Shell Stone (0)\"}'}}"
+            ]
+          }
+        },
+        {
+          "name": "elitefantasy:fossil_shell_stone_0: test placement really uses a diagonal yaw",
+          "status": "PASS",
+          "details": {
+            "playerYaw": 225,
+            "unsnappedFurnitureYaw": 45
+          }
+        },
+        {
+          "name": "elitefantasy:fossil_shell_stone_0 diagonal placement: exactly one visual/base/collider set",
+          "status": "PASS",
+          "details": {
+            "displayCount": 2,
+            "shulkerCount": 1,
+            "interactionCount": 1,
+            "displays": [
+              {
+                "id": 235,
+                "position": {
+                  "x": 36.5,
+                  "y": 101.5,
+                  "z": 3.5
+                },
+                "yaw": 0,
+                "item": {
+                  "itemId": 957,
+                  "name": "paper",
+                  "count": 1,
+                  "customId": "elitefantasy:fossil_shell_stone_0",
+                  "components": [
+                    {
+                      "type": "item_model",
+                      "data": "elitefantasy:fossil_shell_stone_0"
+                    },
+                    {
+                      "type": "item_name",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "italic": {
+                            "type": "byte",
+                            "value": 0
+                          },
+                          "color": {
+                            "type": "string",
+                            "value": "white"
+                          },
+                          "text": {
+                            "type": "string",
+                            "value": "Fossil Shell Stone (0)"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "custom_data",
+                      "data": {
+                        "type": "compound",
+                        "value": {
+                          "craftengine:id": {
+                            "type": "string",
+                            "value": "elitefantasy:fossil_shell_stone_0"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              },
+              {
+                "id": 236,
+                "position": {
+                  "x": 36.5,
+                  "y": 101,
+                  "z": 3.5
+                },
+                "yaw": 0,
+                "item": null,
+                "translation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                }
+              }
+            ],
+            "shulkers": [
+              {
+                "id": 237,
+                "position": {
+                  "x": 36.5,
+                  "y": 101,
+                  "z": 3.5
+                }
+              }
+            ],
+            "interactions": [
+              {
+                "id": 238,
+                "position": {
+                  "x": 36.5,
+                  "y": 100.995,
+                  "z": 3.5
+                },
+                "width": 1.0049999952316284,
+                "height": 1.0099999904632568
+              }
+            ]
+          }
+        },
+        {
+          "name": "elitefantasy:fossil_shell_stone_0: diagonal placement snaps to a 90-degree block axis",
+          "status": "PASS",
+          "details": {
+            "playerYaw": 225,
+            "unsnappedFurnitureYaw": 45,
+            "visual": {
+              "id": 235,
+              "position": {
+                "x": 36.5,
+                "y": 101.5,
+                "z": 3.5
+              },
+              "yaw": 0,
+              "item": {
+                "itemId": 957,
+                "name": "paper",
+                "count": 1,
+                "customId": "elitefantasy:fossil_shell_stone_0",
+                "components": [
+                  {
+                    "type": "item_model",
+                    "data": "elitefantasy:fossil_shell_stone_0"
+                  },
+                  {
+                    "type": "item_name",
+                    "data": {
+                      "type": "compound",
+                      "value": {
+                        "italic": {
+                          "type": "byte",
+                          "value": 0
+                        },
+                        "color": {
+                          "type": "string",
+                          "value": "white"
+                        },
+                        "text": {
+                          "type": "string",
+                          "value": "Fossil Shell Stone (0)"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "custom_data",
+                    "data": {
+                      "type": "compound",
+                      "value": {
+                        "craftengine:id": {
+                          "type": "string",
+                          "value": "elitefantasy:fossil_shell_stone_0"
+                        }
+                      }
+                    }
+                  }
+                ]
+              },
+              "translation": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              }
+            },
+            "snapshot": {
+              "displayCount": 2,
+              "shulkerCount": 1,
+              "interactionCount": 1,
+              "displays": [
+                {
+                  "id": 235,
+                  "position": {
+                    "x": 36.5,
+                    "y": 101.5,
+                    "z": 3.5
+                  },
+                  "yaw": 0,
+                  "item": {
+                    "itemId": 957,
+                    "name": "paper",
+                    "count": 1,
+                    "customId": "elitefantasy:fossil_shell_stone_0",
+                    "components": [
+                      {
+                        "type": "item_model",
+                        "data": "elitefantasy:fossil_shell_stone_0"
+                      },
+                      {
+                        "type": "item_name",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "italic": {
+                              "type": "byte",
+                              "value": 0
+                            },
+                            "color": {
+                              "type": "string",
+                              "value": "white"
+                            },
+                            "text": {
+                              "type": "string",
+                              "value": "Fossil Shell Stone (0)"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "type": "custom_data",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "craftengine:id": {
+                              "type": "string",
+                              "value": "elitefantasy:fossil_shell_stone_0"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                },
+                {
+                  "id": 236,
+                  "position": {
+                    "x": 36.5,
+                    "y": 101,
+                    "z": 3.5
+                  },
+                  "yaw": 0,
+                  "item": null,
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                }
+              ],
+              "shulkers": [
+                {
+                  "id": 237,
+                  "position": {
+                    "x": 36.5,
+                    "y": 101,
+                    "z": 3.5
+                  }
+                }
+              ],
+              "interactions": [
+                {
+                  "id": 238,
+                  "position": {
+                    "x": 36.5,
+                    "y": 100.995,
+                    "z": 3.5
+                  },
+                  "width": 1.0049999952316284,
+                  "height": 1.0099999904632568
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "chat": [
+        {
+          "at": "2026-08-29T12:51:20.111Z",
+          "position": "system",
+          "message": "RookieE2E joined the game"
+        },
+        {
+          "at": "2026-08-29T12:51:21.260Z",
+          "position": "system",
+          "message": "No chunks were marked for force loading"
+        },
+        {
+          "at": "2026-08-29T12:51:22.514Z",
+          "position": "system",
+          "message": "No blocks were filled"
+        },
+        {
+          "at": "2026-08-29T12:51:23.654Z",
+          "position": "system",
+          "message": "Successfully filled  block(s)"
+        },
+        {
+          "at": "2026-08-29T12:51:25.454Z",
+          "position": "system",
+          "message": "ℹ Server Plugins (2):"
+        },
+        {
+          "at": "2026-08-29T12:51:25.456Z",
+          "position": "system",
+          "message": "Paper Plugins (1):"
+        },
+        {
+          "at": "2026-08-29T12:51:25.457Z",
+          "position": "system",
+          "message": " - CraftEngine"
+        },
+        {
+          "at": "2026-08-29T12:51:25.458Z",
+          "position": "system",
+          "message": "Bukkit Plugins (1):"
+        },
+        {
+          "at": "2026-08-29T12:51:25.461Z",
+          "position": "system",
+          "message": " - RookieArcheology"
+        },
+        {
+          "at": "2026-08-29T12:51:25.959Z",
+          "position": "system",
+          "message": "Furniture Debug Mode: OFF"
+        },
+        {
+          "at": "2026-08-29T12:51:26.309Z",
+          "position": "system",
+          "message": "Furniture Debug Mode: ON"
+        },
+        {
+          "at": "2026-08-29T12:51:26.672Z",
+          "position": "system",
+          "message": "Teleported RookieE2E to 0.500000, 101.000000, 1.500000"
+        },
+        {
+          "at": "2026-08-29T12:51:27.130Z",
+          "position": "system",
+          "message": "No entity was found"
+        },
+        {
+          "at": "2026-08-29T12:51:27.642Z",
+          "position": "system",
+          "message": "Removed 1 item(s) from player RookieE2E"
+        },
+        {
+          "at": "2026-08-29T12:51:28.103Z",
+          "position": "system",
+          "message": "Gave 1 [Stone] to RookieE2E"
+        },
+        {
+          "at": "2026-08-29T12:51:28.608Z",
+          "position": "system",
+          "message": "Teleported RookieE2E to -1.500000, 101.000000, 1.500000"
+        },
+        {
+          "at": "2026-08-29T12:51:29.279Z",
+          "position": "system",
+          "message": "Teleported RookieE2E to 6.500000, 101.000000, 1.500000"
+        },
+        {
+          "at": "2026-08-29T12:51:29.730Z",
+          "position": "system",
+          "message": "No entity was found"
+        },
+        {
+          "at": "2026-08-29T12:51:30.237Z",
+          "position": "system",
+          "message": "No items were found on player RookieE2E"
+        },
+        {
+          "at": "2026-08-29T12:51:30.704Z",
+          "position": "system",
+          "message": "Gave 1 elitefantasy:fish_destroyed_sand_1 to RookieE2E"
+        },
+        {
+          "at": "2026-08-29T12:51:31.388Z",
+          "position": "system",
+          "message": "RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fish_destroyed_sand_1\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fish_destroyed_sand_1\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fish Destroyed Sand (1)\"}'}}"
+        },
+        {
+          "at": "2026-08-29T12:51:31.878Z",
+          "position": "system",
+          "message": "Teleported RookieE2E to 4.500000, 101.000000, 1.500000"
+        },
+        {
+          "at": "2026-08-29T12:51:33.029Z",
+          "position": "system",
+          "message": "Teleported RookieE2E to 12.500000, 101.000000, 1.500000"
+        },
+        {
+          "at": "2026-08-29T12:51:33.474Z",
+          "position": "system",
+          "message": "No entity was found"
+        },
+        {
+          "at": "2026-08-29T12:51:33.982Z",
+          "position": "system",
+          "message": "No items were found on player RookieE2E"
+        },
+        {
+          "at": "2026-08-29T12:51:34.446Z",
+          "position": "system",
+          "message": "Gave 1 elitefantasy:fish_destroyed_sand_6 to RookieE2E"
+        },
+        {
+          "at": "2026-08-29T12:51:35.114Z",
+          "position": "system",
+          "message": "RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fish_destroyed_sand_6\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fish_destroyed_sand_6\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fish Destroyed Sand (6)\"}'}}"
+        },
+        {
+          "at": "2026-08-29T12:51:35.623Z",
+          "position": "system",
+          "message": "Teleported RookieE2E to 10.500000, 101.000000, 1.500000"
+        },
+        {
+          "at": "2026-08-29T12:51:36.654Z",
+          "position": "system",
+          "message": "Teleported RookieE2E to 18.500000, 101.000000, 1.500000"
+        },
+        {
+          "at": "2026-08-29T12:51:37.566Z",
+          "position": "system",
+          "message": "No entity was found"
+        },
+        {
+          "at": "2026-08-29T12:51:38.068Z",
+          "position": "system",
+          "message": "No items were found on player RookieE2E"
+        },
+        {
+          "at": "2026-08-29T12:51:38.540Z",
+          "position": "system",
+          "message": "Gave 1 elitefantasy:dinosaur_fosil_sand_0 to RookieE2E"
+        },
+        {
+          "at": "2026-08-29T12:51:39.618Z",
+          "position": "system",
+          "message": "RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:dinosaur_fosil_sand_0\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:dinosaur_fosil_sand_0\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Dinosaur Fosil Sand (0)\"}'}}"
+        },
+        {
+          "at": "2026-08-29T12:51:40.139Z",
+          "position": "system",
+          "message": "Teleported RookieE2E to 16.500000, 101.000000, 1.500000"
+        },
+        {
+          "at": "2026-08-29T12:51:41.216Z",
+          "position": "system",
+          "message": "Teleported RookieE2E to 24.500000, 101.000000, 1.500000"
+        },
+        {
+          "at": "2026-08-29T12:51:41.680Z",
+          "position": "system",
+          "message": "No entity was found"
+        },
+        {
+          "at": "2026-08-29T12:51:42.183Z",
+          "position": "system",
+          "message": "No items were found on player RookieE2E"
+        },
+        {
+          "at": "2026-08-29T12:51:42.634Z",
+          "position": "system",
+          "message": "Gave 1 elitefantasy:mob_fosil_sand_1 to RookieE2E"
+        },
+        {
+          "at": "2026-08-29T12:51:43.296Z",
+          "position": "system",
+          "message": "RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:mob_fosil_sand_1\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:mob_fosil_sand_1\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Mob Fosil Sand (1)\"}'}}"
+        },
+        {
+          "at": "2026-08-29T12:51:43.798Z",
+          "position": "system",
+          "message": "Teleported RookieE2E to 22.500000, 101.000000, 1.500000"
+        },
+        {
+          "at": "2026-08-29T12:51:44.837Z",
+          "position": "system",
+          "message": "Teleported RookieE2E to 30.500000, 101.000000, 1.500000"
+        },
+        {
+          "at": "2026-08-29T12:51:45.285Z",
+          "position": "system",
+          "message": "No entity was found"
+        },
+        {
+          "at": "2026-08-29T12:51:45.795Z",
+          "position": "system",
+          "message": "No items were found on player RookieE2E"
+        },
+        {
+          "at": "2026-08-29T12:51:46.262Z",
+          "position": "system",
+          "message": "Gave 1 elitefantasy:fossil_shell_sand_0 to RookieE2E"
+        },
+        {
+          "at": "2026-08-29T12:51:46.934Z",
+          "position": "system",
+          "message": "RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fossil_shell_sand_0\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fossil_shell_sand_0\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fossil Shell Sand (0)\"}'}}"
+        },
+        {
+          "at": "2026-08-29T12:51:47.434Z",
+          "position": "system",
+          "message": "Teleported RookieE2E to 28.500000, 101.000000, 1.500000"
+        },
+        {
+          "at": "2026-08-29T12:51:48.471Z",
+          "position": "system",
+          "message": "Teleported RookieE2E to 36.500000, 101.000000, 1.500000"
+        },
+        {
+          "at": "2026-08-29T12:51:49.187Z",
+          "position": "system",
+          "message": "No entity was found"
+        },
+        {
+          "at": "2026-08-29T12:51:49.703Z",
+          "position": "system",
+          "message": "No items were found on player RookieE2E"
+        },
+        {
+          "at": "2026-08-29T12:51:50.193Z",
+          "position": "system",
+          "message": "Gave 1 elitefantasy:fossil_shell_stone_0 to RookieE2E"
+        },
+        {
+          "at": "2026-08-29T12:51:50.834Z",
+          "position": "system",
+          "message": "RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fossil_shell_stone_0\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fossil_shell_stone_0\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fossil Shell Stone (0)\"}'}}"
+        },
+        {
+          "at": "2026-08-29T12:51:51.336Z",
+          "position": "system",
+          "message": "Teleported RookieE2E to 34.500000, 101.000000, 1.500000"
+        }
+      ],
+      "finishedAt": "2026-08-29T12:51:52.346Z"
+    }
+  },
+  "tests": [
+    {
+      "name": "all archaeology sand and stone items snap diagonal placement to 90-degree axes",
+      "phase": "rotation",
+      "status": "PASS",
+      "details": {
+        "observations": [
+          {
+            "furniture": "elitefantasy:fish_destroyed_sand_1",
+            "playerYaw": 225,
+            "unsnappedFurnitureYaw": 45,
+            "placedYaw": 0,
+            "entities": {
+              "displayCount": 2,
+              "shulkerCount": 1,
+              "interactionCount": 1,
+              "displays": [
+                {
+                  "id": 189,
+                  "position": {
+                    "x": 6.5,
+                    "y": 101.5,
+                    "z": 3.5
+                  },
+                  "yaw": 0,
+                  "item": {
+                    "itemId": 957,
+                    "name": "paper",
+                    "count": 1,
+                    "customId": "elitefantasy:fish_destroyed_sand_1",
+                    "components": [
+                      {
+                        "type": "item_model",
+                        "data": "elitefantasy:fish_destroyed_sand_1"
+                      },
+                      {
+                        "type": "item_name",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "italic": {
+                              "type": "byte",
+                              "value": 0
+                            },
+                            "color": {
+                              "type": "string",
+                              "value": "white"
+                            },
+                            "text": {
+                              "type": "string",
+                              "value": "Fish Destroyed Sand (1)"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "type": "custom_data",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "craftengine:id": {
+                              "type": "string",
+                              "value": "elitefantasy:fish_destroyed_sand_1"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                },
+                {
+                  "id": 190,
+                  "position": {
+                    "x": 6.5,
+                    "y": 101,
+                    "z": 3.5
+                  },
+                  "yaw": 0,
+                  "item": null,
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                }
+              ],
+              "shulkers": [
+                {
+                  "id": 191,
+                  "position": {
+                    "x": 6.5,
+                    "y": 101,
+                    "z": 3.5
+                  }
+                }
+              ],
+              "interactions": [
+                {
+                  "id": 192,
+                  "position": {
+                    "x": 6.5,
+                    "y": 100.995,
+                    "z": 3.5
+                  },
+                  "width": 1.0049999952316284,
+                  "height": 1.0099999904632568
+                }
+              ]
+            }
+          },
+          {
+            "furniture": "elitefantasy:fish_destroyed_sand_6",
+            "playerYaw": 225,
+            "unsnappedFurnitureYaw": 45,
+            "placedYaw": 0,
+            "entities": {
+              "displayCount": 2,
+              "shulkerCount": 1,
+              "interactionCount": 1,
+              "displays": [
+                {
+                  "id": 200,
+                  "position": {
+                    "x": 12.5,
+                    "y": 101.5,
+                    "z": 3.5
+                  },
+                  "yaw": 0,
+                  "item": {
+                    "itemId": 957,
+                    "name": "paper",
+                    "count": 1,
+                    "customId": "elitefantasy:fish_destroyed_sand_6",
+                    "components": [
+                      {
+                        "type": "item_model",
+                        "data": "elitefantasy:fish_destroyed_sand_6"
+                      },
+                      {
+                        "type": "item_name",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "italic": {
+                              "type": "byte",
+                              "value": 0
+                            },
+                            "color": {
+                              "type": "string",
+                              "value": "white"
+                            },
+                            "text": {
+                              "type": "string",
+                              "value": "Fish Destroyed Sand (6)"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "type": "custom_data",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "craftengine:id": {
+                              "type": "string",
+                              "value": "elitefantasy:fish_destroyed_sand_6"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                },
+                {
+                  "id": 201,
+                  "position": {
+                    "x": 12.5,
+                    "y": 101,
+                    "z": 3.5
+                  },
+                  "yaw": 0,
+                  "item": null,
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                }
+              ],
+              "shulkers": [
+                {
+                  "id": 202,
+                  "position": {
+                    "x": 12.5,
+                    "y": 101,
+                    "z": 3.5
+                  }
+                }
+              ],
+              "interactions": [
+                {
+                  "id": 203,
+                  "position": {
+                    "x": 12.5,
+                    "y": 100.995,
+                    "z": 3.5
+                  },
+                  "width": 1.0049999952316284,
+                  "height": 1.0099999904632568
+                }
+              ]
+            }
+          },
+          {
+            "furniture": "elitefantasy:dinosaur_fosil_sand_0",
+            "playerYaw": 225,
+            "unsnappedFurnitureYaw": 45,
+            "placedYaw": 0,
+            "entities": {
+              "displayCount": 2,
+              "shulkerCount": 1,
+              "interactionCount": 1,
+              "displays": [
+                {
+                  "id": 208,
+                  "position": {
+                    "x": 18.5,
+                    "y": 101.5,
+                    "z": 3.5
+                  },
+                  "yaw": 0,
+                  "item": {
+                    "itemId": 957,
+                    "name": "paper",
+                    "count": 1,
+                    "customId": "elitefantasy:dinosaur_fosil_sand_0",
+                    "components": [
+                      {
+                        "type": "item_model",
+                        "data": "elitefantasy:dinosaur_fosil_sand_0"
+                      },
+                      {
+                        "type": "item_name",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "italic": {
+                              "type": "byte",
+                              "value": 0
+                            },
+                            "color": {
+                              "type": "string",
+                              "value": "white"
+                            },
+                            "text": {
+                              "type": "string",
+                              "value": "Dinosaur Fosil Sand (0)"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "type": "custom_data",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "craftengine:id": {
+                              "type": "string",
+                              "value": "elitefantasy:dinosaur_fosil_sand_0"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                },
+                {
+                  "id": 209,
+                  "position": {
+                    "x": 18.5,
+                    "y": 101,
+                    "z": 3.5
+                  },
+                  "yaw": 0,
+                  "item": null,
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                }
+              ],
+              "shulkers": [
+                {
+                  "id": 210,
+                  "position": {
+                    "x": 18.5,
+                    "y": 101,
+                    "z": 3.5
+                  }
+                }
+              ],
+              "interactions": [
+                {
+                  "id": 211,
+                  "position": {
+                    "x": 18.5,
+                    "y": 100.995,
+                    "z": 3.5
+                  },
+                  "width": 1.0049999952316284,
+                  "height": 1.0099999904632568
+                }
+              ]
+            }
+          },
+          {
+            "furniture": "elitefantasy:mob_fosil_sand_1",
+            "playerYaw": 225,
+            "unsnappedFurnitureYaw": 45,
+            "placedYaw": 0,
+            "entities": {
+              "displayCount": 2,
+              "shulkerCount": 1,
+              "interactionCount": 1,
+              "displays": [
+                {
+                  "id": 218,
+                  "position": {
+                    "x": 24.5,
+                    "y": 101.5,
+                    "z": 3.5
+                  },
+                  "yaw": 0,
+                  "item": {
+                    "itemId": 957,
+                    "name": "paper",
+                    "count": 1,
+                    "customId": "elitefantasy:mob_fosil_sand_1",
+                    "components": [
+                      {
+                        "type": "item_model",
+                        "data": "elitefantasy:mob_fosil_sand_1"
+                      },
+                      {
+                        "type": "item_name",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "italic": {
+                              "type": "byte",
+                              "value": 0
+                            },
+                            "color": {
+                              "type": "string",
+                              "value": "white"
+                            },
+                            "text": {
+                              "type": "string",
+                              "value": "Mob Fosil Sand (1)"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "type": "custom_data",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "craftengine:id": {
+                              "type": "string",
+                              "value": "elitefantasy:mob_fosil_sand_1"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                },
+                {
+                  "id": 219,
+                  "position": {
+                    "x": 24.5,
+                    "y": 101,
+                    "z": 3.5
+                  },
+                  "yaw": 0,
+                  "item": null,
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                }
+              ],
+              "shulkers": [
+                {
+                  "id": 220,
+                  "position": {
+                    "x": 24.5,
+                    "y": 101,
+                    "z": 3.5
+                  }
+                }
+              ],
+              "interactions": [
+                {
+                  "id": 221,
+                  "position": {
+                    "x": 24.5,
+                    "y": 100.995,
+                    "z": 3.5
+                  },
+                  "width": 1.0049999952316284,
+                  "height": 1.0099999904632568
+                }
+              ]
+            }
+          },
+          {
+            "furniture": "elitefantasy:fossil_shell_sand_0",
+            "playerYaw": 225,
+            "unsnappedFurnitureYaw": 45,
+            "placedYaw": 0,
+            "entities": {
+              "displayCount": 2,
+              "shulkerCount": 1,
+              "interactionCount": 1,
+              "displays": [
+                {
+                  "id": 226,
+                  "position": {
+                    "x": 30.5,
+                    "y": 101.5,
+                    "z": 3.5
+                  },
+                  "yaw": 0,
+                  "item": {
+                    "itemId": 957,
+                    "name": "paper",
+                    "count": 1,
+                    "customId": "elitefantasy:fossil_shell_sand_0",
+                    "components": [
+                      {
+                        "type": "item_model",
+                        "data": "elitefantasy:fossil_shell_sand_0"
+                      },
+                      {
+                        "type": "item_name",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "italic": {
+                              "type": "byte",
+                              "value": 0
+                            },
+                            "color": {
+                              "type": "string",
+                              "value": "white"
+                            },
+                            "text": {
+                              "type": "string",
+                              "value": "Fossil Shell Sand (0)"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "type": "custom_data",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "craftengine:id": {
+                              "type": "string",
+                              "value": "elitefantasy:fossil_shell_sand_0"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                },
+                {
+                  "id": 227,
+                  "position": {
+                    "x": 30.5,
+                    "y": 101,
+                    "z": 3.5
+                  },
+                  "yaw": 0,
+                  "item": null,
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                }
+              ],
+              "shulkers": [
+                {
+                  "id": 228,
+                  "position": {
+                    "x": 30.5,
+                    "y": 101,
+                    "z": 3.5
+                  }
+                }
+              ],
+              "interactions": [
+                {
+                  "id": 229,
+                  "position": {
+                    "x": 30.5,
+                    "y": 100.995,
+                    "z": 3.5
+                  },
+                  "width": 1.0049999952316284,
+                  "height": 1.0099999904632568
+                }
+              ]
+            }
+          },
+          {
+            "furniture": "elitefantasy:fossil_shell_stone_0",
+            "playerYaw": 225,
+            "unsnappedFurnitureYaw": 45,
+            "placedYaw": 0,
+            "entities": {
+              "displayCount": 2,
+              "shulkerCount": 1,
+              "interactionCount": 1,
+              "displays": [
+                {
+                  "id": 235,
+                  "position": {
+                    "x": 36.5,
+                    "y": 101.5,
+                    "z": 3.5
+                  },
+                  "yaw": 0,
+                  "item": {
+                    "itemId": 957,
+                    "name": "paper",
+                    "count": 1,
+                    "customId": "elitefantasy:fossil_shell_stone_0",
+                    "components": [
+                      {
+                        "type": "item_model",
+                        "data": "elitefantasy:fossil_shell_stone_0"
+                      },
+                      {
+                        "type": "item_name",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "italic": {
+                              "type": "byte",
+                              "value": 0
+                            },
+                            "color": {
+                              "type": "string",
+                              "value": "white"
+                            },
+                            "text": {
+                              "type": "string",
+                              "value": "Fossil Shell Stone (0)"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "type": "custom_data",
+                        "data": {
+                          "type": "compound",
+                          "value": {
+                            "craftengine:id": {
+                              "type": "string",
+                              "value": "elitefantasy:fossil_shell_stone_0"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                },
+                {
+                  "id": 236,
+                  "position": {
+                    "x": 36.5,
+                    "y": 101,
+                    "z": 3.5
+                  },
+                  "yaw": 0,
+                  "item": null,
+                  "translation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                }
+              ],
+              "shulkers": [
+                {
+                  "id": 237,
+                  "position": {
+                    "x": 36.5,
+                    "y": 101,
+                    "z": 3.5
+                  }
+                }
+              ],
+              "interactions": [
+                {
+                  "id": 238,
+                  "position": {
+                    "x": 36.5,
+                    "y": 100.995,
+                    "z": 3.5
+                  },
+                  "width": 1.0049999952316284,
+                  "height": 1.0099999904632568
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "finishedAt": "2026-08-29T12:51:52.346Z"
+}

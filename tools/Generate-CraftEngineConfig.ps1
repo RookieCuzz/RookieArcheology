@@ -51,15 +51,19 @@ foreach ($entry in $toolOverrides.GetEnumerator()) {
 }
 
 $placeable = @(
-    'fish_destroyed_sand_1', 'fish_destroyed_sand_6', 'dinosaur_fosil_sand_0',
-    'mob_fosil_sand_1', 'fossil_shell_sand_0', 'fossil_shell_stone_0',
-    'fish_destroyed_2', 'fish_destroyed_3', 'big_lantern_off', 'small_flashlight_off',
+    'dinosaur_fosil_sand_0', 'mob_fosil_sand_1', 'fossil_shell_stone_0',
+    'big_lantern_off', 'small_flashlight_off',
     'candle_support', 'deepslate_fence', 'dinosaur_fosil_1', 'fish_clean_1',
     'fish_clean_2', 'fish_clean_3', 'fish_destroyed_1', 'flashlight',
     'fossil_shell_1', 'fossil_shell_2', 'gradine', 'magnifying_glass',
     'mob_fosil_1', 'sand_fence', 'stone_fence', 'wood_fence', 'acacia_fence',
     'bambo_fence', 'birch_fence', 'cherry_fence', 'crimson_fence', 'darkoak_fence',
     'mangrove_fence', 'spruce_fence', 'warped_fence'
+)
+$blockAlignedFurniture = @(
+    'dinosaur_fosil_sand_0',
+    'mob_fosil_sand_1',
+    'fossil_shell_stone_0'
 )
 foreach ($id in $placeable) {
     if (-not $items.Contains($id)) {
@@ -108,7 +112,8 @@ foreach ($entry in $items.GetEnumerator()) {
         [void]$itemYaml.AppendLine("      furniture: $($item.furniture)")
         [void]$itemYaml.AppendLine('      rules:')
         [void]$itemYaml.AppendLine('        ground:')
-        [void]$itemYaml.AppendLine('          rotation: sixteen')
+        $rotation = if ($blockAlignedFurniture -contains $id) { 'four' } else { 'sixteen' }
+        [void]$itemYaml.AppendLine("          rotation: $rotation")
         [void]$itemYaml.AppendLine('          alignment: center')
     }
 }
@@ -125,7 +130,8 @@ function Add-Furniture {
         [bool]$Solid,
         [string]$Surface,
         [string]$LootItem,
-        [string]$RawDrop
+        [string]$RawDrop,
+        [bool]$NoLoot = $false
     )
     $breakSound = if ($Surface -eq 'stone') { 'minecraft:block.stone.break' } elseif ($Surface -eq 'sand') { 'minecraft:block.sand.break' } else { 'minecraft:block.wood.break' }
     $placeSound = if ($Surface -eq 'stone') { 'minecraft:block.stone.place' } elseif ($Surface -eq 'sand') { 'minecraft:block.sand.place' } else { 'minecraft:block.wood.place' }
@@ -168,6 +174,11 @@ function Add-Furniture {
             [void]$furnitureYaml.AppendLine('            invisible: true')
         }
     }
+    if ($NoLoot) {
+        [void]$furnitureYaml.AppendLine('    loot:')
+        [void]$furnitureYaml.AppendLine('      pools: []')
+        return
+    }
     [void]$furnitureYaml.AppendLine('    loot:')
     [void]$furnitureYaml.AppendLine('      pools:')
     [void]$furnitureYaml.AppendLine('        - rolls: 1')
@@ -181,13 +192,8 @@ function Add-Furniture {
     }
 }
 
-Add-Furniture 'fish_destroyed_sand_1' ([ordered]@{ ground = 'fish_destroyed_sand_1'; stage_1 = 'fish_destroyed_sand_2'; stage_2 = 'fish_destroyed_sand_3' }) $true 'sand' 'fish_destroyed_sand_1' 'sand'
-Add-Furniture 'fish_destroyed_sand_6' ([ordered]@{ ground = 'fish_destroyed_sand_6'; stage_1 = 'fish_destroyed_sand_5'; stage_2 = 'fish_destroyed_sand_4' }) $true 'sand' 'fish_destroyed_sand_6' 'sand'
 Add-Furniture 'dinosaur_fosil_sand_0' ([ordered]@{ ground = 'dinosaur_fosil_sand_0'; stage_1 = 'dinosaur_fosil_sand_1'; stage_2 = 'dinosaur_fosil_sand_2' }) $true 'sand' 'dinosaur_fosil_sand_0' 'sand'
 Add-Furniture 'mob_fosil_sand_1' ([ordered]@{ ground = 'mob_fosil_sand_1'; stage_1 = 'mob_fosil_sand_2'; stage_2 = 'mob_fosil_sand_3' }) $true 'sand' 'mob_fosil_sand_1' 'sand'
-Add-Furniture 'fossil_shell_sand_0' ([ordered]@{ ground = 'fossil_shell_sand_0'; stage_1 = 'fossil_shell_sand_1'; stage_2 = 'fossil_shell_sand_2' }) $true 'sand' 'fossil_shell_sand_0' 'sand'
-Add-Furniture 'fish_destroyed_2' ([ordered]@{ ground = 'fish_destroyed_2' }) $false 'wood' 'fish_destroyed_2' 'bone'
-Add-Furniture 'fish_destroyed_3' ([ordered]@{ ground = 'fish_destroyed_3' }) $false 'wood' 'fish_destroyed_3' 'bone'
 
 $stoneVariants = [ordered]@{ ground = 'fossil_shell_stone_0' }
 for ($stage = 1; $stage -le 15; $stage++) {
@@ -209,6 +215,17 @@ $decorations = @(
 foreach ($id in $decorations) {
     $surface = if ($id -match 'stone|deepslate') { 'stone' } elseif ($id -match 'sand') { 'sand' } else { 'wood' }
     Add-Furniture $id ([ordered]@{ ground = $id }) $false $surface $id ''
+}
+
+$museumModels = [ordered]@{
+    fish = 'fish_clean_1'
+    dinosaur = 'dinosaur_fosil_1'
+    mob = 'mob_fosil_1'
+    shell_sand = 'fossil_shell_1'
+    shell_stone = 'fossil_shell_2'
+}
+foreach ($entry in $museumModels.GetEnumerator()) {
+    Add-Furniture ('museum_' + $entry.Key) ([ordered]@{ ground = $entry.Value }) $false 'wood' $entry.Value '' $true
 }
 
 [System.IO.File]::WriteAllText($furnitureOutput, $furnitureYaml.ToString(), [System.Text.UTF8Encoding]::new($false))

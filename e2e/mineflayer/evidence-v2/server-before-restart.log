@@ -1,0 +1,1032 @@
+[18:40:24] [ServerMain/INFO]: [bootstrap] Running Java 21 (Java HotSpot(TM) 64-Bit Server VM 21.0.8+12-LTS-250; Oracle Corporation null) on Windows 11 10.0 (amd64)
+[18:40:24] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.4-232-ver/1.21.4@12d8fe0 (2025-06-09T10:15:42Z) for Minecraft 1.21.4
+[18:40:26] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[18:40:26] [Paper Plugin Remapper Thread - 2/INFO]: [PluginRemapper] Remapping plugin 'plugins\RookieArcheology-0.2.0.jar'...
+[18:40:27] [Paper Plugin Remapper Thread - 2/INFO]: [PluginRemapper] Done remapping plugin 'plugins\RookieArcheology-0.2.0.jar' in 890ms.
+[18:40:28] [ServerMain/INFO]: [PluginInitializerManager] Initialized 2 plugins
+[18:40:28] [ServerMain/INFO]: [PluginInitializerManager] Paper plugins (1):
+ - CraftEngine (26.8.1)
+[18:40:28] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (1):
+ - RookieArcheology (0.2.0)
+[18:40:33] [ServerMain/INFO]: [CraftEngine] Patching the server...
+[18:40:43] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[18:40:43] [ServerMain/INFO]: [CraftEngine] Initializing registries...
+[18:40:48] [ServerMain/INFO]: Loaded 1370 recipes
+[18:40:48] [ServerMain/INFO]: Loaded 1481 advancements
+[18:40:48] [ServerMain/INFO]: [MCTypeRegistry] Initialising converters for DataConverter...
+[18:40:49] [ServerMain/INFO]: [MCTypeRegistry] Finished initialising converters for DataConverter in 432.5ms
+[18:40:49] [Server thread/INFO]: Starting minecraft server version 1.21.4
+[18:40:49] [Server thread/WARN]: ****************************
+[18:40:49] [Server thread/WARN]: YOU ARE RUNNING THIS SERVER AS AN ADMINISTRATIVE OR ROOT USER. THIS IS NOT ADVISED.
+[18:40:49] [Server thread/WARN]: YOU ARE OPENING YOURSELF UP TO POTENTIAL RISKS WHEN DOING THIS.
+[18:40:49] [Server thread/WARN]: FOR MORE INFORMATION, SEE https://madelinemiller.dev/blog/root-minecraft-server/
+[18:40:49] [Server thread/WARN]: ****************************
+[18:40:49] [Server thread/INFO]: Loading properties
+[18:40:49] [Server thread/INFO]: This server is running Paper version 1.21.4-232-ver/1.21.4@12d8fe0 (2025-06-09T10:15:42Z) (Implementing API version 1.21.4-R0.1-SNAPSHOT)
+[18:40:49] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[18:40:49] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[18:40:49] [Server thread/INFO]: Using 4 threads for Netty based IO
+[18:40:50] [Server thread/INFO]: [MoonriseCommon] Paper is using 2 worker threads, 1 I/O threads
+[18:40:50] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using population gen parallelism: true
+[18:40:50] [Server thread/INFO]: Default game type: SURVIVAL
+[18:40:50] [Server thread/INFO]: Generating keypair
+[18:40:50] [Server thread/INFO]: Starting Minecraft server on 127.0.0.1:25570
+[18:40:50] [Server thread/INFO]: Using default channel type
+[18:40:50] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[18:40:50] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[18:40:50] [Server thread/INFO]: [CraftEngine] Loading server plugin CraftEngine v26.8.1
+[18:40:53] [Server thread/INFO]: [RookieArcheology] Loading server plugin RookieArcheology v0.2.0
+[18:40:53] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[18:40:53] [Server thread/INFO]: [CraftEngine] Enabling CraftEngine v26.8.1
+[18:40:55] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[18:40:55] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[18:40:55] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[18:40:55] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[18:40:55] [Server thread/INFO]: Preparing level "world"
+[18:40:55] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[18:40:56] [Server thread/INFO]: Preparing spawn area: 0%
+[18:40:56] [Server thread/INFO]: Preparing spawn area: 0%
+[18:40:57] [Server thread/INFO]: Preparing spawn area: 6%
+[18:40:57] [Server thread/INFO]: Preparing spawn area: 6%
+[18:40:57] [Server thread/INFO]: Time elapsed: 1909 ms
+[18:40:57] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[18:40:57] [Server thread/INFO]: Preparing spawn area: 0%
+[18:40:58] [Server thread/INFO]: Time elapsed: 385 ms
+[18:40:58] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[18:40:58] [Server thread/INFO]: Preparing spawn area: 0%
+[18:40:58] [Server thread/INFO]: Time elapsed: 186 ms
+[18:40:58] [Server thread/INFO]: [RookieArcheology] Enabling RookieArcheology v0.2.0
+[18:41:00] [Server thread/INFO]: [RookieArcheology] RookieArcheology 0.2.0 enabled: native archaeology, 3 large fossil families, restoration, journal and public museums.
+[18:41:01] [Server thread/INFO]: [spark] Starting background profiler...
+[18:41:01] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
+[18:41:01] [Server thread/INFO]: Done preparing level "world" (6.237s)
+[18:41:01] [Server thread/INFO]: Running delayed init tasks
+[18:41:02] [Server thread/INFO]: [CraftEngine] 已加载的包：rookie_archeology。默认命名空间：elitefantasy
+[18:41:02] [craft-engine-common-worker-0/INFO]: [CraftEngine] 已加载attribute rules，耗时0.00毫秒（-1）
+[18:41:02] [craft-engine-common-worker-3/INFO]: [CraftEngine] 已加载items，耗时87.65毫秒（70）
+[18:41:02] [craft-engine-common-worker-1/INFO]: [CraftEngine] 已加载furniture，耗时522.46毫秒（35）
+[18:41:03] [Server thread/INFO]: [RookieArcheology] Validated CE content: 3 large sites, 5 artifacts.
+[18:41:03] [Server thread/INFO]: Done (41.482s)! For help, type "help"
+[18:41:03] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2501ms or 50 ticks behind
+[18:41:05] [Server thread/INFO]: [RookieArcheology] Validated CE content: 3 large sites, 5 artifacts.
+[18:41:19] [User Authenticator #0/INFO]: UUID of player RookieE2E is e118b01e-dd52-33f9-8d64-eecf4d1fb526
+[18:41:19] [Server thread/INFO]: RookieE2E joined the game
+[18:41:20] [Server thread/INFO]: RookieE2E[/127.0.0.1:59328] logged in with entity id 110 at ([world]1.5, 112.0, -6.5)
+[18:41:21] [User Authenticator #0/INFO]: UUID of player RA2Afoit6e is a4dbd9c6-c0a0-362f-8426-3b40d9662d1d
+[18:41:21] [Server thread/INFO]: RA2Afoit6e joined the game
+[18:41:21] [Server thread/INFO]: RA2Afoit6e[/127.0.0.1:59333] logged in with entity id 136 at ([world]-6.5, 112.0, -3.5)
+[18:41:22] [User Authenticator #0/INFO]: UUID of player RA2Bfoit6e is 94f5c9c3-6a5f-3901-b57e-f8f0a6e69625
+[18:41:23] [Server thread/INFO]: RA2Bfoit6e joined the game
+[18:41:23] [Server thread/INFO]: RA2Bfoit6e[/127.0.0.1:59335] logged in with entity id 153 at ([world]-3.5, 112.0, -1.5)
+[18:41:28] [Server thread/INFO]: RookieE2E issued server command: /op RA2Afoit6e
+[18:41:28] [Server thread/INFO]: [RookieE2E: Made RA2Afoit6e a server operator]
+[18:41:30] [Server thread/INFO]: RookieE2E issued server command: /op RA2Bfoit6e
+[18:41:30] [Server thread/INFO]: [RookieE2E: Made RA2Bfoit6e a server operator]
+[18:41:30] [Server thread/INFO]: RookieE2E issued server command: /gamerule keepInventory true
+[18:41:30] [Server thread/INFO]: [RookieE2E: Gamerule keepInventory is now set to: true]
+[18:41:30] [Server thread/INFO]: RookieE2E issued server command: /gamerule doImmediateRespawn true
+[18:41:30] [Server thread/INFO]: [RookieE2E: Gamerule doImmediateRespawn is now set to: true]
+[18:41:30] [Server thread/INFO]: RookieE2E issued server command: /gamerule doDaylightCycle false
+[18:41:30] [Server thread/INFO]: [RookieE2E: Gamerule doDaylightCycle is now set to: false]
+[18:41:31] [Server thread/INFO]: RookieE2E issued server command: /time set day
+[18:41:31] [Server thread/INFO]: [RookieE2E: Set the time to 1000]
+[18:41:31] [Server thread/INFO]: RookieE2E issued server command: /gamemode creative RookieE2E
+[18:41:31] [Server thread/INFO]: RookieE2E issued server command: /forceload add 891 24 1051 36
+[18:41:31] [Server thread/INFO]: [RookieE2E: Marked 22 chunks in minecraft:overworld from [55, 1] to [65, 2] to be force loaded]
+[18:41:32] [Server thread/INFO]: RookieE2E issued server command: /fill 891 199 24 1051 199 36 stone
+[18:41:32] [Server thread/INFO]: [RookieE2E: Successfully filled 2093 block(s)]
+[18:41:32] [Server thread/INFO]: RookieE2E issued server command: /fill 891 200 24 1051 207 36 air
+[18:41:33] [Server thread/INFO]: RookieE2E issued server command: /gamemode survival RA2Afoit6e
+[18:41:33] [Server thread/INFO]: RookieE2E issued server command: /gamemode survival RA2Bfoit6e
+[18:41:34] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 896.5 200 27.5 0 12
+[18:41:34] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 896.500000, 200.000000, 27.500000]
+[18:41:34] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Bfoit6e 899.5 200 27.5 0 12
+[18:41:34] [Server thread/INFO]: [RookieE2E: Teleported RA2Bfoit6e to 899.500000, 200.000000, 27.500000]
+[18:41:35] [Server thread/INFO]: RookieE2E issued server command: /clear RA2Afoit6e
+[18:41:35] [Server thread/INFO]: RookieE2E issued server command: /setblock 901 200 30 suspicious_sand
+[18:41:35] [Server thread/INFO]: [RookieE2E: Changed the block at 901, 200, 30]
+[18:41:35] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 901.5 200 27.5 0 12
+[18:41:35] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 901.500000, 200.000000, 27.500000]
+[18:41:41] [Server thread/INFO]: RA2Afoit6e issued server command: /ra site create foit6e_native_fish fish
+[18:41:42] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:41:42] [Server thread/INFO]: RookieE2E issued server command: /give RA2Afoit6e minecraft:brush 1
+[18:41:42] [Server thread/INFO]: [RookieE2E: Gave 1 [Brush] to RA2Afoit6e]
+[18:41:45] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:41:46] [Server thread/INFO]: RA2Afoit6e issued server command: /ra reload
+[18:41:47] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:41:54] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 901.5 200 30.5
+[18:41:54] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 901.500000, 200.000000, 30.500000]
+[18:41:55] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 901.5 200 27.5 0 12
+[18:41:55] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 901.500000, 200.000000, 27.500000]
+[18:41:56] [Server thread/INFO]: RookieE2E issued server command: /setblock 901 200 30 diamond_block
+[18:41:56] [Server thread/INFO]: [RookieE2E: Changed the block at 901, 200, 30]
+[18:41:56] [Server thread/INFO]: RA2Afoit6e issued server command: /ra site reset foit6e_native_fish
+[18:41:57] [Server thread/INFO]: RookieE2E issued server command: /setblock 901 200 30 air
+[18:41:57] [Server thread/INFO]: [RookieE2E: Changed the block at 901, 200, 30]
+[18:41:57] [Server thread/INFO]: RA2Afoit6e issued server command: /ra site reset foit6e_native_fish
+[18:41:57] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:41:57] [Server thread/INFO]: RookieE2E issued server command: /setblock 909 200 30 suspicious_gravel
+[18:41:57] [Server thread/INFO]: [RookieE2E: Changed the block at 909, 200, 30]
+[18:41:58] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 909.5 200 27.5 0 12
+[18:41:58] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 909.500000, 200.000000, 27.500000]
+[18:41:58] [Server thread/INFO]: RA2Afoit6e issued server command: /ra site create foit6e_native_shell shell
+[18:41:59] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:41:59] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Afoit6e elitefantasy:big_brush 1
+[18:42:07] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 909.5 200 30.5
+[18:42:07] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 909.500000, 200.000000, 30.500000]
+[18:42:08] [Server thread/INFO]: RookieE2E issued server command: /setblock 917 200 30 suspicious_sand
+[18:42:08] [Server thread/INFO]: [RookieE2E: Changed the block at 917, 200, 30]
+[18:42:08] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 917.5 200 27.5 0 12
+[18:42:08] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 917.500000, 200.000000, 27.500000]
+[18:42:09] [Server thread/INFO]: RA2Afoit6e issued server command: /ra site create foit6e_native_bone shell
+[18:42:09] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:42:10] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Afoit6e elitefantasy:brush_bone 1
+[18:42:17] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 917.5 200 30.5
+[18:42:17] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 917.500000, 200.000000, 30.500000]
+[18:42:18] [Server thread/INFO]: RookieE2E issued server command: /setblock 925 200 30 suspicious_sand{item:{id:"minecraft:diamond",count:1}}
+[18:42:18] [Server thread/INFO]: [RookieE2E: Changed the block at 925, 200, 30]
+[18:42:19] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 925.5 200 27.5 0 12
+[18:42:19] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 925.500000, 200.000000, 27.500000]
+[18:42:26] [Server thread/INFO]: RookieE2E issued server command: /setblock 933 200 30 suspicious_sand
+[18:42:26] [Server thread/INFO]: [RookieE2E: Changed the block at 933, 200, 30]
+[18:42:26] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 933.5 200 27.5 0 12
+[18:42:26] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 933.500000, 200.000000, 27.500000]
+[18:42:27] [Server thread/INFO]: RA2Afoit6e issued server command: /ra site create foit6e_native_broken fish
+[18:42:28] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:42:28] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Afoit6e elitefantasy:copper_shovel 1
+[18:42:29] [Server thread/INFO]: RookieE2E issued server command: /setblock 941 200 30 suspicious_sand
+[18:42:29] [Server thread/INFO]: [RookieE2E: Changed the block at 941, 200, 30]
+[18:42:29] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 941.5 200 27.5 0 12
+[18:42:29] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 941.500000, 200.000000, 27.500000]
+[18:42:30] [Server thread/INFO]: RA2Afoit6e issued server command: /ra site create foit6e_native_fall fish
+[18:42:30] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:42:31] [Server thread/INFO]: RookieE2E issued server command: /setblock 941 199 30 air
+[18:42:31] [Server thread/INFO]: [RookieE2E: Changed the block at 941, 199, 30]
+[18:42:33] [Server thread/INFO]: RookieE2E issued server command: /setblock 941 199 30 stone
+[18:42:33] [Server thread/INFO]: [RookieE2E: Changed the block at 941, 199, 30]
+[18:42:33] [Server thread/INFO]: RookieE2E issued server command: /setblock 945 200 30 suspicious_sand
+[18:42:33] [Server thread/INFO]: [RookieE2E: Changed the block at 945, 200, 30]
+[18:42:33] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 945.5 200 27.5 0 12
+[18:42:33] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 945.500000, 200.000000, 27.500000]
+[18:42:34] [Server thread/INFO]: RA2Afoit6e issued server command: /ra site create foit6e_native_explosion fish
+[18:42:34] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:42:35] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 933.5 200 27.5 0 12
+[18:42:35] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 933.500000, 200.000000, 27.500000]
+[18:42:35] [Server thread/INFO]: RookieE2E issued server command: /summon tnt 945.5 200 30.5 {Fuse:1s}
+[18:42:35] [Server thread/INFO]: [RookieE2E: Summoned new Primed TNT]
+[18:42:40] [Server thread/INFO]: RookieE2E issued server command: /fill 942 199 27 948 199 33 stone
+[18:42:40] [Server thread/INFO]: [RookieE2E: Successfully filled 9 block(s)]
+[18:42:41] [Server thread/INFO]: RA2Afoit6e issued server command: /ra reload
+[18:42:41] [Server thread/INFO]: RookieE2E issued server command: /clear RA2Afoit6e
+[18:42:41] [Server thread/INFO]: [RookieE2E: Removed 7 item(s) from player RA2Afoit6e]
+[18:42:42] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Afoit6e elitefantasy:copper_shovel 1
+[18:42:42] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Afoit6e elitefantasy:big_brush 1
+[18:42:42] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Afoit6e elitefantasy:brush_bone 1
+[18:42:43] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Afoit6e elitefantasy:archeology_pickaxe 1
+[18:42:43] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Afoit6e elitefantasy:dinosaur_fosil_sand_0 1
+[18:42:44] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 951.5 200 27.5 0 12
+[18:42:44] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 951.500000, 200.000000, 27.500000]
+[18:42:44] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 949.5 200 28.5
+[18:42:44] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 949.500000, 200.000000, 28.500000]
+[18:42:45] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 951.5 200 27.5 0 12
+[18:42:45] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 951.500000, 200.000000, 27.500000]
+[18:42:46] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:42:48] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:42:49] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:42:51] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:42:52] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:42:54] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 951.5 200 30.5
+[18:42:54] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 951.500000, 200.000000, 30.500000]
+[18:42:55] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Afoit6e elitefantasy:mob_fosil_sand_1 1
+[18:42:56] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 959.5 200 27.5 0 12
+[18:42:56] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 959.500000, 200.000000, 27.500000]
+[18:42:56] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 957.5 200 28.5
+[18:42:56] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 957.500000, 200.000000, 28.500000]
+[18:42:57] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 959.5 200 27.5 0 12
+[18:42:57] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 959.500000, 200.000000, 27.500000]
+[18:42:58] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:42:59] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:01] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:03] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:04] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 959.5 200 30.5
+[18:43:04] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 959.500000, 200.000000, 30.500000]
+[18:43:05] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Afoit6e elitefantasy:fossil_shell_stone_0 1
+[18:43:06] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 967.5 200 27.5 0 12
+[18:43:06] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 967.500000, 200.000000, 27.500000]
+[18:43:07] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 965.5 200 28.5
+[18:43:07] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 965.500000, 200.000000, 28.500000]
+[18:43:08] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 967.5 200 27.5 0 12
+[18:43:08] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 967.500000, 200.000000, 27.500000]
+[18:43:08] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:10] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:12] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:13] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:15] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:16] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:18] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:19] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:21] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:23] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:24] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:26] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:27] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:29] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:30] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:32] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:34] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:35] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 967.5 200 30.5
+[18:43:35] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 967.500000, 200.000000, 30.500000]
+[18:43:36] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Afoit6e elitefantasy:mob_fosil_sand_1 1
+[18:43:37] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 975.5 200 27.5 0 12
+[18:43:37] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 975.500000, 200.000000, 27.500000]
+[18:43:38] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 973.5 200 28.5
+[18:43:38] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 973.500000, 200.000000, 28.500000]
+[18:43:39] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 975.5 200 27.5 0 12
+[18:43:39] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 975.500000, 200.000000, 27.500000]
+[18:43:39] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:41] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Afoit6e elitefantasy:fossil_shell_stone_0 1
+[18:43:41] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 983.5 200 27.5 0 12
+[18:43:41] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 983.500000, 200.000000, 27.500000]
+[18:43:42] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 981.5 200 28.5
+[18:43:42] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 981.500000, 200.000000, 28.500000]
+[18:43:43] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 983.5 200 27.5 0 12
+[18:43:43] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 983.500000, 200.000000, 27.500000]
+[18:43:44] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:45] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Afoit6e elitefantasy:dinosaur_fosil_sand_0 1
+[18:43:46] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 991.5 200 27.5 0 12
+[18:43:46] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 991.500000, 200.000000, 27.500000]
+[18:43:46] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 989.5 200 28.5
+[18:43:46] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 989.500000, 200.000000, 28.500000]
+[18:43:47] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 991.5 200 27.5 0 12
+[18:43:47] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 991.500000, 200.000000, 27.500000]
+[18:43:48] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:50] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:51] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:51] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Bfoit6e elitefantasy:copper_shovel 1
+[18:43:52] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Bfoit6e 991.5 200 27.5 0 12
+[18:43:52] [Server thread/INFO]: [RookieE2E: Teleported RA2Bfoit6e to 991.500000, 200.000000, 27.500000]
+[18:43:56] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:43:56] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Afoit6e elitefantasy:dinosaur_fosil_sand_0 1
+[18:43:57] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1039.5 200 27.5 0 12
+[18:43:57] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1039.500000, 200.000000, 27.500000]
+[18:43:59] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1037.5 200 28.5
+[18:43:59] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1037.500000, 200.000000, 28.500000]
+[18:44:00] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1039.5 200 27.5 0 12
+[18:44:00] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1039.500000, 200.000000, 27.500000]
+[18:44:01] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:44:02] [Server thread/INFO]: RookieE2E issued server command: /setblock 1001 200 30 crafting_table
+[18:44:02] [Server thread/INFO]: [RookieE2E: Changed the block at 1001, 200, 30]
+[18:44:03] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1001.5 200 27.5 0 12
+[18:44:03] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1001.500000, 200.000000, 27.500000]
+[18:44:04] [Server thread/INFO]: RA2Afoit6e issued server command: /ra station add foit6e_station
+[18:44:05] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:44:05] [Server thread/INFO]: RookieE2E issued server command: /clear RA2Afoit6e
+[18:44:05] [Server thread/INFO]: [RookieE2E: Removed 7 item(s) from player RA2Afoit6e]
+[18:44:06] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Afoit6e elitefantasy:fish_destroyed_2 4
+[18:44:06] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Afoit6e elitefantasy:fish_destroyed_3 1
+[18:44:06] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Afoit6e elitefantasy:brush_bone 1
+[18:44:07] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1001.5 200 27.5 0 12
+[18:44:07] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1001.500000, 200.000000, 27.500000]
+[18:44:08] [Server thread/INFO]: RookieE2E issued server command: /give RA2Afoit6e minecraft:stick 1
+[18:44:08] [Server thread/INFO]: [RookieE2E: Gave 1 [Stick] to RA2Afoit6e]
+[18:44:13] [Server thread/INFO]: RookieE2E issued server command: /give RA2Afoit6e minecraft:cobblestone 2304
+[18:44:13] [Server thread/INFO]: RA2Afoit6e has made the advancement [Stone Age]
+[18:44:13] [Server thread/INFO]: [RookieE2E: Gave 2304 [Cobblestone] to RA2Afoit6e]
+[18:44:14] [Server thread/INFO]: RookieE2E issued server command: /clear RA2Afoit6e minecraft:cobblestone
+[18:44:14] [Server thread/INFO]: [RookieE2E: Removed 2112 item(s) from player RA2Afoit6e]
+[18:44:16] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1001.5 200 27.5 0 12
+[18:44:16] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1001.500000, 200.000000, 27.500000]
+[18:44:18] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1001.5 200 27.5 0 12
+[18:44:18] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1001.500000, 200.000000, 27.500000]
+[18:44:19] [Server thread/INFO]: RookieE2E issued server command: /kill RA2Afoit6e
+[18:44:19] [Server thread/INFO]: RA2Afoit6e was killed
+[18:44:19] [Server thread/INFO]: [RookieE2E: Killed RA2Afoit6e]
+[18:44:21] [Server thread/INFO]: RA2Afoit6e issued server command: /ra claim all
+[18:44:21] [Server thread/INFO]: RookieE2E issued server command: /clear RA2Bfoit6e
+[18:44:21] [Server thread/INFO]: [RookieE2E: Removed 1 item(s) from player RA2Bfoit6e]
+[18:44:21] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Bfoit6e elitefantasy:fish_clean_1 1
+[18:44:22] [Server thread/INFO]: RA2Bfoit6e issued server command: /ra journal
+[18:44:22] [Server thread/INFO]: RookieE2E issued server command: /gamemode creative RA2Bfoit6e
+[18:44:23] [Server thread/INFO]: [RookieE2E: Set RA2Bfoit6e's game mode to Creative Mode]
+[18:44:23] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Bfoit6e elitefantasy:fish_destroyed_2 1
+[18:44:23] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Bfoit6e elitefantasy:brush_bone 1
+[18:44:24] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Bfoit6e 1001.5 200 27.5 0 12
+[18:44:24] [Server thread/INFO]: [RookieE2E: Teleported RA2Bfoit6e to 1001.500000, 200.000000, 27.500000]
+[18:44:24] [Server thread/INFO]: RookieE2E issued server command: /give RA2Bfoit6e minecraft:stick 1
+[18:44:24] [Server thread/INFO]: [RookieE2E: Gave 1 [Stick] to RA2Bfoit6e]
+[18:44:26] [Server thread/INFO]: RookieE2E issued server command: /gamemode survival RA2Bfoit6e
+[18:44:26] [Server thread/INFO]: [RookieE2E: Set RA2Bfoit6e's game mode to Survival Mode]
+[18:44:26] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Bfoit6e elitefantasy:fish_destroyed_3 1
+[18:44:27] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Bfoit6e 1001.5 200 27.5 0 12
+[18:44:27] [Server thread/INFO]: [RookieE2E: Teleported RA2Bfoit6e to 1001.500000, 200.000000, 27.500000]
+[18:44:29] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1001.5 200 27.5 0 12
+[18:44:29] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1001.500000, 200.000000, 27.500000]
+[18:44:30] [Server thread/INFO]: RookieE2E issued server command: /give RA2Afoit6e minecraft:cobblestone 2304
+[18:44:30] [Server thread/INFO]: [RookieE2E: Gave 2304 [Cobblestone] to RA2Afoit6e]
+[18:44:30] [Server thread/INFO]: RA2Afoit6e lost connection: Disconnected
+[18:44:30] [Server thread/INFO]: RA2Afoit6e left the game
+[18:44:31] [User Authenticator #1/INFO]: UUID of player RA2Afoit6e is a4dbd9c6-c0a0-362f-8426-3b40d9662d1d
+[18:44:31] [Server thread/INFO]: RA2Afoit6e joined the game
+[18:44:31] [Server thread/INFO]: RA2Afoit6e[/127.0.0.1:50354] logged in with entity id 906 at ([world]1001.5, 200.0, 27.5)
+[18:44:32] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1001.5 200 27.5 0 12
+[18:44:32] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1001.500000, 200.000000, 27.500000]
+[18:44:33] [Server thread/INFO]: RA2Afoit6e issued server command: /ra claim all
+[18:44:33] [Server thread/INFO]: RookieE2E issued server command: /clear RA2Afoit6e minecraft:cobblestone
+[18:44:33] [Server thread/INFO]: [RookieE2E: Removed 2112 item(s) from player RA2Afoit6e]
+[18:44:33] [Server thread/INFO]: RA2Afoit6e issued server command: /ra rewards
+[18:44:37] [Server thread/INFO]: RA2Afoit6e issued server command: /ra reload
+[18:44:38] [Server thread/INFO]: RA2Afoit6e issued server command: /ra rewards
+[18:44:39] [Server thread/INFO]: RA2Bfoit6e issued server command: /ra rewards
+[18:44:39] [Server thread/INFO]: RookieE2E issued server command: /setblock 1011 200 30 lectern
+[18:44:39] [Server thread/INFO]: [RookieE2E: Changed the block at 1011, 200, 30]
+[18:44:40] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1011.5 200 27.5 0 12
+[18:44:40] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1011.500000, 200.000000, 27.500000]
+[18:44:40] [Server thread/INFO]: RA2Afoit6e issued server command: /ra museum create foit6e_museum 公共测试馆
+[18:44:41] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:44:41] [Server thread/INFO]: RookieE2E issued server command: /setblock 1019 200 30 quartz_block
+[18:44:41] [Server thread/INFO]: [RookieE2E: Changed the block at 1019, 200, 30]
+[18:44:41] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1019.5 200 27.5 0 12
+[18:44:41] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1019.500000, 200.000000, 27.500000]
+[18:44:42] [Server thread/INFO]: RA2Afoit6e issued server command: /ra museum exhibit set foit6e_museum fish
+[18:44:42] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:44:43] [Server thread/INFO]: RA2Afoit6e issued server command: /ra museum foit6e_museum
+[18:44:44] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1011.5 200 27.5 0 12
+[18:44:44] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1011.500000, 200.000000, 27.500000]
+[18:44:44] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Bfoit6e 1011.5 200 27.5 0 12
+[18:44:44] [Server thread/INFO]: [RookieE2E: Teleported RA2Bfoit6e to 1011.500000, 200.000000, 27.500000]
+[18:44:47] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1019.5 200 27.5 0 12
+[18:44:47] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1019.500000, 200.000000, 27.500000]
+[18:44:48] [Server thread/INFO]: RookieE2E issued server command: /give RA2Afoit6e minecraft:diamond_pickaxe 1
+[18:44:48] [Server thread/INFO]: [RookieE2E: Gave 1 [Diamond Pickaxe] to RA2Afoit6e]
+[18:44:49] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1011.5 200 27.5 0 12
+[18:44:49] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1011.500000, 200.000000, 27.500000]
+[18:44:54] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1001.5 200 27.5 0 12
+[18:44:54] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1001.500000, 200.000000, 27.500000]
+[18:44:59] [Server thread/INFO]: RA2Afoit6e issued server command: /ra museum disable foit6e_museum
+[18:45:00] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1019.5 200 27.5 0 12
+[18:45:00] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1019.500000, 200.000000, 27.500000]
+[18:45:00] [Server thread/INFO]: RA2Afoit6e issued server command: /ra museum enable foit6e_museum
+[18:45:01] [Server thread/INFO]: RookieE2E issued server command: /kill @e[type=minecraft:item_display,nbt={BukkitValues:{"rookiearcheology:museum_exhibit":"foit6e_museum:fish"}}]
+[18:45:01] [Server thread/INFO]: [RookieE2E: Killed Item Display]
+[18:45:09] [Server thread/INFO]: RookieE2E issued server command: /setblock 1027 200 30 lectern
+[18:45:09] [Server thread/INFO]: [RookieE2E: Changed the block at 1027, 200, 30]
+[18:45:09] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1027.5 200 27.5 0 12
+[18:45:09] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1027.500000, 200.000000, 27.500000]
+[18:45:10] [Server thread/INFO]: RA2Afoit6e issued server command: /ra museum create foit6e_museum_second 第二公共馆
+[18:45:10] [Server thread/INFO]: RookieE2E issued server command: /summon minecraft:item_display 1035.5 200 33.5 {"Tags":["ra2old_foit6e_0"],"BukkitValues":{"craftengine:furniture_id":"elitefantasy:fish_destroyed_sand_1","rookiearcheology:instance_version":0}}
+[18:45:10] [Server thread/INFO]: [RookieE2E: Summoned new Item Display]
+[18:45:10] [Server thread/INFO]: RookieE2E issued server command: /summon minecraft:item_display 1035.5 200 33.5 {"Tags":["ra2old_foit6e_1"],"BukkitValues":{"craftengine:furniture_id":"elitefantasy:fish_destroyed_sand_6","rookiearcheology:instance_version":0}}
+[18:45:10] [Server thread/INFO]: [RookieE2E: Summoned new Item Display]
+[18:45:11] [Server thread/INFO]: RookieE2E issued server command: /summon minecraft:item_display 1035.5 200 33.5 {"Tags":["ra2old_foit6e_2"],"BukkitValues":{"craftengine:furniture_id":"elitefantasy:fossil_shell_sand_0","rookiearcheology:instance_version":0}}
+[18:45:11] [Server thread/INFO]: [RookieE2E: Summoned new Item Display]
+[18:45:11] [Server thread/INFO]: RookieE2E issued server command: /summon minecraft:item_display 1035.5 200 33.5 {"Tags":["ra2old_foit6e_3"],"BukkitValues":{"craftengine:furniture_id":"elitefantasy:dinosaur_fosil_sand_0","rookiearcheology:instance_version":0}}
+[18:45:11] [Server thread/INFO]: [RookieE2E: Summoned new Item Display]
+[18:45:11] [Server thread/INFO]: RookieE2E issued server command: /summon minecraft:item_display 1035.5 200 33.5 {"Tags":["ra2old_foit6e_4"],"BukkitValues":{"craftengine:furniture_id":"elitefantasy:mob_fosil_sand_1","rookiearcheology:instance_version":0}}
+[18:45:11] [Server thread/INFO]: [RookieE2E: Summoned new Item Display]
+[18:45:11] [Server thread/INFO]: RookieE2E issued server command: /summon minecraft:item_display 1035.5 200 33.5 {"Tags":["ra2old_foit6e_5"],"BukkitValues":{"craftengine:furniture_id":"elitefantasy:fossil_shell_stone_0","rookiearcheology:instance_version":0}}
+[18:45:11] [Server thread/INFO]: [RookieE2E: Summoned new Item Display]
+[18:45:12] [Server thread/INFO]: RookieE2E issued server command: /summon minecraft:item_display 1035.5 200 33.5 {"Tags":["ra2old_foit6e_6"],"BukkitValues":{"craftengine:furniture_id":"elitefantasy:fish_destroyed_2","rookiearcheology:instance_version":0}}
+[18:45:12] [Server thread/INFO]: [RookieE2E: Summoned new Item Display]
+[18:45:12] [Server thread/INFO]: RookieE2E issued server command: /summon minecraft:item_display 1035.5 200 33.5 {"Tags":["ra2old_foit6e_7"],"BukkitValues":{"craftengine:furniture_id":"elitefantasy:fish_destroyed_3","rookiearcheology:instance_version":0}}
+[18:45:12] [Server thread/INFO]: [RookieE2E: Summoned new Item Display]
+[18:45:12] [Server thread/INFO]: RookieE2E issued server command: /setblock 1036 200 33 barrier
+[18:45:12] [Server thread/INFO]: [RookieE2E: Changed the block at 1036, 200, 33]
+[18:45:13] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Afoit6e elitefantasy:fish_clean_1 1
+[18:45:13] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1031.5 200 27.5 0 12
+[18:45:13] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1031.500000, 200.000000, 27.500000]
+[18:45:14] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1029.5 200 28.5
+[18:45:14] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1029.500000, 200.000000, 28.500000]
+[18:45:15] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1031.5 200 27.5 0 12
+[18:45:15] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1031.500000, 200.000000, 27.500000]
+[18:45:16] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:45:16] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Afoit6e elitefantasy:big_lantern_off 1
+[18:45:16] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1047.5 200 27.5 0 12
+[18:45:16] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1047.500000, 200.000000, 27.500000]
+[18:45:18] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1045.5 200 28.5
+[18:45:18] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1045.500000, 200.000000, 28.500000]
+[18:45:19] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1047.5 200 27.5 0 12
+[18:45:19] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1047.500000, 200.000000, 27.500000]
+[18:45:20] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:45:20] [Server thread/INFO]: RookieE2E issued server command: /forceload add 4992 30
+[18:45:25] [Server thread/INFO]: [RookieE2E: Marked chunk [312, 1] in minecraft:overworld to be force loaded]
+[18:45:25] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4811ms or 96 ticks behind
+[18:45:25] [Server thread/INFO]: RookieE2E issued server command: /summon minecraft:item_display 4992.5 200 30.5 {"Tags":["ra2far_foit6e"],"BukkitValues":{"craftengine:furniture_id":"elitefantasy:fish_destroyed_3","rookiearcheology:instance_version":0}}
+[18:45:25] [Server thread/INFO]: [RookieE2E: Summoned new Item Display]
+[18:45:26] [Server thread/INFO]: RookieE2E issued server command: /save-all flush
+[18:45:36] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH  - 1.21.4-232-12d8fe0 (MC: 1.21.4) ---
+[18:45:36] [Paper Watchdog Thread/ERROR]: The server has not responded for 10 seconds! Creating thread dump
+[18:45:36] [Paper Watchdog Thread/ERROR]: ------------------------------
+[18:45:36] [Paper Watchdog Thread/ERROR]: Server thread dump (Look for plugins here before reporting to Paper!):
+[18:45:36] [Paper Watchdog Thread/ERROR]: ------------------------------
+[18:45:36] [Paper Watchdog Thread/ERROR]: Current Thread: Server thread
+[18:45:36] [Paper Watchdog Thread/ERROR]: 	PID: 53 | Suspended: false | Native: false | State: RUNNABLE
+[18:45:36] [Paper Watchdog Thread/ERROR]: 	Stack:
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.8/java.lang.Thread.yield0(Native Method)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.8/java.lang.Thread.yield(Thread.java:445)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		ca.spottedleaf.moonrise.patches.chunk_system.io.MoonriseRegionFileIO.partialFlush(MoonriseRegionFileIO.java:199)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		ca.spottedleaf.moonrise.patches.chunk_system.scheduling.ChunkHolderManager.saveAllChunks(ChunkHolderManager.java:316)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.level.ChunkMap.saveAllChunks(ChunkMap.java:406)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.level.ServerChunkCache.save(ServerChunkCache.java:451)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.level.ServerLevel.save(ServerLevel.java:1361)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.saveAllChunks(MinecraftServer.java:936)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.saveAllChunks(MinecraftServer.java:925)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.saveEverything(MinecraftServer.java:964)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.commands.SaveAllCommand.saveAll(SaveAllCommand.java:26)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.commands.SaveAllCommand.lambda$register$2(SaveAllCommand.java:19)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.commands.SaveAllCommand$$Lambda/0x0000028a24048ca8.run(Unknown Source)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java:73)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:30)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:13)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.commands.execution.UnboundEntryAction.lambda$bind$0(UnboundEntryAction.java:8)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.commands.execution.UnboundEntryAction$$Lambda/0x0000028a24c70e70.execute(Unknown Source)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.commands.execution.CommandQueueEntry.execute(CommandQueueEntry.java:5)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.commands.execution.ExecutionContext.runCommandQueue(ExecutionContext.java:105)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.commands.Commands.executeCommandInContext(Commands.java:450)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.commands.Commands.performCommand(Commands.java:357)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.commands.Commands.performCommand(Commands.java:347)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.commands.Commands.performCommand(Commands.java:341)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.network.ServerGamePacketListenerImpl.performUnsignedChatCommand(ServerGamePacketListenerImpl.java:2215)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.network.ServerGamePacketListenerImpl.lambda$handleChatCommand$11(ServerGamePacketListenerImpl.java:2188)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.network.ServerGamePacketListenerImpl$$Lambda/0x0000028a24c6c048.run(Unknown Source)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.TickTask.run(TickTask.java:18)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:155)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:24)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:1448)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:176)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:129)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.pollTaskInternal(MinecraftServer.java:1428)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1422)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.util.thread.BlockableEventLoop.managedBlock(BlockableEventLoop.java:139)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.managedBlock(MinecraftServer.java:1379)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.waitUntilNextTick(MinecraftServer.java:1387)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1264)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:310)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer$$Lambda/0x0000028a240fcae8.run(Unknown Source)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.8/java.lang.Thread.runWith(Thread.java:1596)
+[18:45:36] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.8/java.lang.Thread.run(Thread.java:1583)
+[18:45:36] [Paper Watchdog Thread/ERROR]: ------------------------------
+[18:45:36] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH ---
+[18:45:36] [Paper Watchdog Thread/ERROR]: ------------------------------
+[18:45:41] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH  - 1.21.4-232-12d8fe0 (MC: 1.21.4) ---
+[18:45:41] [Paper Watchdog Thread/ERROR]: The server has not responded for 15 seconds! Creating thread dump
+[18:45:41] [Paper Watchdog Thread/ERROR]: ------------------------------
+[18:45:41] [Paper Watchdog Thread/ERROR]: Server thread dump (Look for plugins here before reporting to Paper!):
+[18:45:41] [Paper Watchdog Thread/ERROR]: ------------------------------
+[18:45:41] [Paper Watchdog Thread/ERROR]: Current Thread: Server thread
+[18:45:41] [Paper Watchdog Thread/ERROR]: 	PID: 53 | Suspended: false | Native: false | State: TIMED_WAITING
+[18:45:41] [Paper Watchdog Thread/ERROR]: 	Stack:
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.8/jdk.internal.misc.Unsafe.park(Native Method)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.8/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:410)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		ca.spottedleaf.concurrentutil.util.ConcurrentUtil.linearLongBackoff(ConcurrentUtil.java:110)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		ca.spottedleaf.moonrise.patches.chunk_system.io.MoonriseRegionFileIO.partialFlush(MoonriseRegionFileIO.java:200)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		ca.spottedleaf.moonrise.patches.chunk_system.scheduling.ChunkHolderManager.saveAllChunks(ChunkHolderManager.java:316)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.level.ChunkMap.saveAllChunks(ChunkMap.java:406)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.level.ServerChunkCache.save(ServerChunkCache.java:451)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.level.ServerLevel.save(ServerLevel.java:1361)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.saveAllChunks(MinecraftServer.java:936)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.saveAllChunks(MinecraftServer.java:925)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.saveEverything(MinecraftServer.java:964)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.commands.SaveAllCommand.saveAll(SaveAllCommand.java:26)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.commands.SaveAllCommand.lambda$register$2(SaveAllCommand.java:19)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.commands.SaveAllCommand$$Lambda/0x0000028a24048ca8.run(Unknown Source)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java:73)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:30)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:13)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.commands.execution.UnboundEntryAction.lambda$bind$0(UnboundEntryAction.java:8)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.commands.execution.UnboundEntryAction$$Lambda/0x0000028a24c70e70.execute(Unknown Source)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.commands.execution.CommandQueueEntry.execute(CommandQueueEntry.java:5)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.commands.execution.ExecutionContext.runCommandQueue(ExecutionContext.java:105)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.commands.Commands.executeCommandInContext(Commands.java:450)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.commands.Commands.performCommand(Commands.java:357)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.commands.Commands.performCommand(Commands.java:347)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.commands.Commands.performCommand(Commands.java:341)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.network.ServerGamePacketListenerImpl.performUnsignedChatCommand(ServerGamePacketListenerImpl.java:2215)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.network.ServerGamePacketListenerImpl.lambda$handleChatCommand$11(ServerGamePacketListenerImpl.java:2188)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.network.ServerGamePacketListenerImpl$$Lambda/0x0000028a24c6c048.run(Unknown Source)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.TickTask.run(TickTask.java:18)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:155)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:24)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:1448)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:176)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:129)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.pollTaskInternal(MinecraftServer.java:1428)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1422)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.util.thread.BlockableEventLoop.managedBlock(BlockableEventLoop.java:139)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.managedBlock(MinecraftServer.java:1379)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.waitUntilNextTick(MinecraftServer.java:1387)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1264)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:310)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer$$Lambda/0x0000028a240fcae8.run(Unknown Source)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.8/java.lang.Thread.runWith(Thread.java:1596)
+[18:45:41] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.8/java.lang.Thread.run(Thread.java:1583)
+[18:45:41] [Paper Watchdog Thread/ERROR]: ------------------------------
+[18:45:41] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH ---
+[18:45:41] [Paper Watchdog Thread/ERROR]: ------------------------------
+[18:45:45] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[18:45:45] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[18:45:45] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[18:45:45] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[18:45:45] [Server thread/INFO]: [RookieE2E: Saved the game]
+[18:45:45] [Server thread/INFO]: RookieE2E issued server command: /forceload remove 4992 30
+[18:45:45] [craft-engine-common-worker-5/INFO]: [CraftEngine] 正在生成资源包…
+[18:45:45] [Server thread/INFO]: [RookieE2E: Unmarked chunk [312, 1] in minecraft:overworld for force loading]
+[18:45:45] [Server thread/INFO]: RookieE2E issued server command: /execute unless loaded 4992 200 30 run say RA2_UNLOADED_foit6e
+[18:45:45] [Server thread/INFO]: RookieE2E issued server command: /execute unless loaded 4992 200 30 run say RA2_UNLOADED_foit6e
+[18:45:45] [Server thread/INFO]: RookieE2E issued server command: /execute unless loaded 4992 200 30 run say RA2_UNLOADED_foit6e
+[18:45:45] [Server thread/INFO]: RookieE2E issued server command: /execute unless loaded 4992 200 30 run say RA2_UNLOADED_foit6e
+[18:45:45] [Server thread/INFO]: RookieE2E issued server command: /execute unless loaded 4992 200 30 run say RA2_UNLOADED_foit6e
+[18:45:45] [Server thread/INFO]: RookieE2E issued server command: /execute unless loaded 4992 200 30 run say RA2_UNLOADED_foit6e
+[18:45:46] [Server thread/INFO]: RookieE2E issued server command: /execute unless loaded 4992 200 30 run say RA2_UNLOADED_foit6e
+[18:45:46] [Server thread/INFO]: RookieE2E issued server command: /execute unless loaded 4992 200 30 run say RA2_UNLOADED_foit6e
+[18:45:46] [Server thread/INFO]: RookieE2E issued server command: /execute unless loaded 4992 200 30 run say RA2_UNLOADED_foit6e
+[18:45:46] [Server thread/INFO]: RookieE2E issued server command: /execute unless loaded 4992 200 30 run say RA2_UNLOADED_foit6e
+[18:45:46] [Server thread/INFO]: RookieE2E issued server command: /execute unless loaded 4992 200 30 run say RA2_UNLOADED_foit6e
+[18:45:46] [Server thread/INFO]: RookieE2E issued server command: /execute unless loaded 4992 200 30 run say RA2_UNLOADED_foit6e
+[18:45:46] [Server thread/INFO]: RookieE2E issued server command: /execute unless loaded 4992 200 30 run say RA2_UNLOADED_foit6e
+[18:45:46] [Server thread/INFO]: RookieE2E issued server command: /execute unless loaded 4992 200 30 run say RA2_UNLOADED_foit6e
+[18:45:46] [Server thread/INFO]: RookieE2E issued server command: /execute unless loaded 4992 200 30 run say RA2_UNLOADED_foit6e
+[18:45:46] [Server thread/INFO]: RookieE2E issued server command: /execute unless loaded 4992 200 30 run say RA2_UNLOADED_foit6e
+[18:45:46] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_UNLOADED_foit6e
+[18:45:47] [Server thread/INFO]: RookieE2E issued server command: /execute unless loaded 4992 200 30 run say RA2_UNLOADED_foit6e
+[18:45:47] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_UNLOADED_foit6e
+[18:45:47] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_UNLOADED_foit6e
+[18:45:47] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_UNLOADED_foit6e
+[18:45:47] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_UNLOADED_foit6e
+[18:45:47] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_UNLOADED_foit6e
+[18:45:47] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_UNLOADED_foit6e
+[18:45:47] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_UNLOADED_foit6e
+[18:45:47] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_UNLOADED_foit6e
+[18:45:47] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_UNLOADED_foit6e
+[18:45:47] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_UNLOADED_foit6e
+[18:45:47] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_UNLOADED_foit6e
+[18:45:47] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_UNLOADED_foit6e
+[18:45:47] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_UNLOADED_foit6e
+[18:45:47] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_UNLOADED_foit6e
+[18:45:47] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_UNLOADED_foit6e
+[18:45:47] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_UNLOADED_foit6e
+[18:45:48] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy purge world
+[18:45:48] [craft-engine-common-worker-5/INFO]: [CraftEngine] 资源包生成完成，耗时3133毫秒
+[18:45:49] [craft-engine-common-worker-5/INFO]: [CraftEngine] 正在验证资源包…（进度：1/2 | 资源包格式：46~72 | 叠加资源包：[]）
+[18:45:49] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:45:49] [craft-engine-common-worker-5/INFO]: [CraftEngine] 正在验证资源包…（进度：2/2 | 资源包格式：73~88 | 叠加资源包：[]）
+[18:45:50] [craft-engine-common-worker-5/INFO]: [CraftEngine] 资源包验证完成，耗时1443毫秒
+[18:45:50] [craft-engine-common-worker-5/INFO]: [CraftEngine] 正在压缩资源包…（如果启用了混淆功能，此过程可能会比较慢）
+[18:45:53] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 12863ms or 257 ticks behind
+[18:45:53] [craft-engine-common-worker-5/INFO]: [CraftEngine] 资源包压缩完成，耗时3273毫秒
+[18:45:53] [craft-engine-common-worker-5/INFO]: [CraftEngine] 正在上传资源包…
+[18:45:53] [craft-engine-common-worker-2/INFO]: [CraftEngine] 资源包上传成功，耗时35毫秒
+[18:45:53] [craft-engine-common-worker-5/INFO]: » CraftEngine • 资源包生成完成（7854毫秒）
+[18:45:56] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:45:57] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:45:58] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:45:59] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:00] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:01] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:02] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:03] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:04] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:05] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:06] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:07] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:08] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:09] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:10] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:11] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:12] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:13] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:14] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:15] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:16] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:17] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:18] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:19] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:20] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:21] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:22] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:23] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:24] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:25] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:26] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:27] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:28] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:29] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:30] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:31] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:32] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:33] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:34] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:35] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:36] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:37] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:38] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:39] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:40] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:41] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:42] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:43] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:45] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:46] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:47] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:48] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:49] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:50] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:51] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:52] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:53] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:54] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:55] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:55] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fish_destroyed_sand_1 uuid=08afbda0-7b91-43ff-998d-4b43c87ce31c world=world xyz=1035.5,200.0,33.5
+[18:46:55] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fish_destroyed_sand_6 uuid=7a609b75-8d12-4ff3-abe6-1f8e344da8b6 world=world xyz=1035.5,200.0,33.5
+[18:46:55] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fossil_shell_sand_0 uuid=4a96d4dc-a451-4573-bd9e-cb61d3d6cbbe world=world xyz=1035.5,200.0,33.5
+[18:46:55] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:dinosaur_fosil_sand_0 uuid=e7b017b2-0845-4b43-b5f9-8ff48796fcd7 world=world xyz=1035.5,200.0,33.5
+[18:46:55] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:mob_fosil_sand_1 uuid=f68e3728-037e-483c-b3bf-32c0076dbab1 world=world xyz=1035.5,200.0,33.5
+[18:46:55] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fossil_shell_stone_0 uuid=96f7627c-8a09-4e80-9707-351ee33c3728 world=world xyz=1035.5,200.0,33.5
+[18:46:55] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fish_destroyed_2 uuid=78756dbe-1473-47f5-8350-02c1810c3590 world=world xyz=1035.5,200.0,33.5
+[18:46:55] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fish_destroyed_3 uuid=fa97b58d-61f0-405b-a079-851fc5925314 world=world xyz=1035.5,200.0,33.5
+[18:46:56] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:57] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:58] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:46:59] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:00] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:01] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:02] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:03] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:04] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:05] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:06] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:07] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:08] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:09] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:10] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:11] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:12] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:13] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:14] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:15] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:16] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:17] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:18] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:19] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:20] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:21] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:22] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:23] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:24] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:25] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:26] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:27] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:28] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:29] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:30] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:31] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:32] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:33] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:34] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:35] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:36] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:37] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:38] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:39] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:40] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:41] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:42] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:43] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:44] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:45] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:47] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:48] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:49] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:50] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:51] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:52] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:53] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:54] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:55] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:56] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:57] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:58] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:47:59] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:48:00] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:48:01] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:48:02] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:48:03] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:48:04] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:48:05] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:48:06] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:48:07] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:48:08] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:48:09] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:48:10] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:48:11] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:48:12] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:48:13] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:48:14] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:48:15] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:48:16] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:48:17] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:48:18] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:48:19] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fish_destroyed_3 uuid=3fea4a94-478e-42be-9a39-03d010814bca world=world xyz=4992.5,200.0,30.5
+[18:48:19] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:48:20] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:48:23] [Server thread/INFO]: RA2Afoit6e issued server command: /ra legacy status
+[18:48:24] [Server thread/INFO]: RookieE2E issued server command: /execute unless entity @e[tag=ra2old_foit6e_0] run say RA2_REMOVED_foit6e_0
+[18:48:25] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_REMOVED_foit6e_0
+[18:48:25] [Server thread/INFO]: RookieE2E issued server command: /execute unless entity @e[tag=ra2old_foit6e_1] run say RA2_REMOVED_foit6e_1
+[18:48:25] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_REMOVED_foit6e_1
+[18:48:25] [Server thread/INFO]: RookieE2E issued server command: /execute unless entity @e[tag=ra2old_foit6e_2] run say RA2_REMOVED_foit6e_2
+[18:48:25] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_REMOVED_foit6e_2
+[18:48:25] [Server thread/INFO]: RookieE2E issued server command: /execute unless entity @e[tag=ra2old_foit6e_3] run say RA2_REMOVED_foit6e_3
+[18:48:25] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_REMOVED_foit6e_3
+[18:48:26] [Server thread/INFO]: RookieE2E issued server command: /execute unless entity @e[tag=ra2old_foit6e_4] run say RA2_REMOVED_foit6e_4
+[18:48:26] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_REMOVED_foit6e_4
+[18:48:26] [Server thread/INFO]: RookieE2E issued server command: /execute unless entity @e[tag=ra2old_foit6e_5] run say RA2_REMOVED_foit6e_5
+[18:48:26] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_REMOVED_foit6e_5
+[18:48:26] [Server thread/INFO]: RookieE2E issued server command: /execute unless entity @e[tag=ra2old_foit6e_6] run say RA2_REMOVED_foit6e_6
+[18:48:26] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_REMOVED_foit6e_6
+[18:48:27] [Server thread/INFO]: RookieE2E issued server command: /execute unless entity @e[tag=ra2old_foit6e_7] run say RA2_REMOVED_foit6e_7
+[18:48:27] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_REMOVED_foit6e_7
+[18:48:27] [Server thread/INFO]: RookieE2E issued server command: /execute unless entity @e[tag=ra2far_foit6e] run say RA2_FAR_REMOVED_foit6e
+[18:48:27] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_FAR_REMOVED_foit6e
+[18:48:27] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1035.5 200 27.5 0 12
+[18:48:27] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1035.500000, 200.000000, 27.500000]
+[18:48:28] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1039.5 200 27.5 0 12
+[18:48:28] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1039.500000, 200.000000, 27.500000]
+[18:48:29] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:48:29] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1031.5 200 27.5 0 12
+[18:48:29] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1031.500000, 200.000000, 27.500000]
+[18:48:30] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:48:30] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1047.5 200 27.5 0 12
+[18:48:30] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1047.500000, 200.000000, 27.500000]
+[18:48:31] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:48:32] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:48:32] [Server thread/INFO]: RookieE2E lost connection: Disconnected
+[18:48:33] [Server thread/INFO]: RookieE2E left the game
+[18:48:33] [Server thread/INFO]: RA2Bfoit6e lost connection: Disconnected
+[18:48:33] [Server thread/INFO]: RA2Bfoit6e left the game
+[18:48:33] [Server thread/INFO]: RA2Afoit6e lost connection: Disconnected
+[18:48:33] [Server thread/INFO]: RA2Afoit6e left the game
+[18:49:30] [User Authenticator #2/INFO]: UUID of player RookieE2E is e118b01e-dd52-33f9-8d64-eecf4d1fb526
+[18:49:59] [Server thread/INFO]: com.mojang.authlib.GameProfile@73d0e90a[id=e118b01e-dd52-33f9-8d64-eecf4d1fb526,name=RookieE2E,properties={}] lost connection: Disconnected
+[18:51:32] [User Authenticator #3/INFO]: UUID of player RookieE2E is e118b01e-dd52-33f9-8d64-eecf4d1fb526
+[18:51:33] [Server thread/INFO]: RookieE2E joined the game
+[18:51:33] [Server thread/INFO]: RookieE2E[/127.0.0.1:57924] logged in with entity id 1410 at ([world]1.5, 112.0, -6.5)
+[18:51:34] [User Authenticator #3/INFO]: UUID of player RA2Afoit6e is a4dbd9c6-c0a0-362f-8426-3b40d9662d1d
+[18:51:35] [Server thread/INFO]: RA2Afoit6e joined the game
+[18:51:35] [Server thread/INFO]: RA2Afoit6e[/127.0.0.1:57937] logged in with entity id 1415 at ([world]1047.5, 200.0, 27.5)
+[18:51:43] [User Authenticator #3/INFO]: UUID of player RA2Bfoit6e is 94f5c9c3-6a5f-3901-b57e-f8f0a6e69625
+[18:51:43] [Server thread/INFO]: RA2Bfoit6e joined the game
+[18:51:43] [Server thread/INFO]: RA2Bfoit6e[/127.0.0.1:57945] logged in with entity id 1419 at ([world]1011.5, 200.0, 27.5)
+[18:51:44] [Server thread/INFO]: RookieE2E issued server command: /op RA2Afoit6e
+[18:51:44] [Server thread/INFO]: RookieE2E issued server command: /op RA2Bfoit6e
+[18:51:44] [Server thread/INFO]: RookieE2E issued server command: /gamerule keepInventory true
+[18:51:44] [Server thread/INFO]: [RookieE2E: Gamerule keepInventory is now set to: true]
+[18:51:45] [Server thread/INFO]: RookieE2E issued server command: /gamerule doImmediateRespawn true
+[18:51:45] [Server thread/INFO]: [RookieE2E: Gamerule doImmediateRespawn is now set to: true]
+[18:51:45] [Server thread/INFO]: RookieE2E issued server command: /gamerule doDaylightCycle false
+[18:51:45] [Server thread/INFO]: [RookieE2E: Gamerule doDaylightCycle is now set to: false]
+[18:51:45] [Server thread/INFO]: RookieE2E issued server command: /time set day
+[18:51:45] [Server thread/INFO]: [RookieE2E: Set the time to 1000]
+[18:51:45] [Server thread/INFO]: RookieE2E issued server command: /gamemode creative RookieE2E
+[18:51:46] [Server thread/INFO]: RookieE2E issued server command: /gamemode survival RA2Afoit6e
+[18:51:46] [Server thread/INFO]: RookieE2E issued server command: /gamemode survival RA2Bfoit6e
+[18:51:46] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 896.5 200 27.5 0 12
+[18:51:46] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 896.500000, 200.000000, 27.500000]
+[18:51:47] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Bfoit6e 899.5 200 27.5 0 12
+[18:51:47] [Server thread/INFO]: [RookieE2E: Teleported RA2Bfoit6e to 899.500000, 200.000000, 27.500000]
+[18:51:47] [Server thread/INFO]: RookieE2E issued server command: /deop RA2Bfoit6e
+[18:51:47] [Server thread/INFO]: [RookieE2E: Made RA2Bfoit6e no longer a server operator]
+[18:51:49] [Server thread/INFO]: RA2Bfoit6e issued server command: /ra reload
+[18:51:49] [Server thread/INFO]: RA2Bfoit6e issued server command: /ra journal
+[18:51:50] [Server thread/INFO]: RookieE2E issued server command: /op RA2Bfoit6e
+[18:51:50] [Server thread/INFO]: [RookieE2E: Made RA2Bfoit6e a server operator]
+[18:51:50] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Afoit6e elitefantasy:wood_fence 1
+[18:51:50] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 959.5 200 27.5 0 12
+[18:51:50] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 959.500000, 200.000000, 27.500000]
+[18:51:51] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 957.5 200 28.5
+[18:51:51] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 957.500000, 200.000000, 28.500000]
+[18:51:52] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 959.5 200 27.5 0 12
+[18:51:52] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 959.500000, 200.000000, 27.500000]
+[18:51:53] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:51:54] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 959.5 200 30.5
+[18:51:54] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 959.500000, 200.000000, 30.500000]
+[18:51:55] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Afoit6e elitefantasy:small_flashlight_off 1
+[18:51:56] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 967.5 200 27.5 0 12
+[18:51:56] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 967.500000, 200.000000, 27.500000]
+[18:51:57] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 965.5 200 28.5
+[18:51:57] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 965.500000, 200.000000, 28.500000]
+[18:51:58] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 967.5 200 27.5 0 12
+[18:51:58] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 967.500000, 200.000000, 27.500000]
+[18:51:58] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:51:59] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:52:01] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:52:01] [Server thread/INFO]: RookieE2E issued server command: /setblock 983 200 30 suspicious_sand
+[18:52:01] [Server thread/INFO]: [RookieE2E: Changed the block at 983, 200, 30]
+[18:52:01] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 983.5 200 27.5 0 12
+[18:52:01] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 983.500000, 200.000000, 27.500000]
+[18:52:02] [Server thread/INFO]: RA2Afoit6e issued server command: /ra site create foit6e_partial_reset shell
+[18:52:02] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:52:02] [Server thread/INFO]: RookieE2E issued server command: /give RA2Afoit6e minecraft:brush 1
+[18:52:02] [Server thread/INFO]: [RookieE2E: Gave 1 [Brush] to RA2Afoit6e]
+[18:52:07] [Server thread/INFO]: RA2Afoit6e issued server command: /ra site reset foit6e_partial_reset
+[18:52:10] [Server thread/INFO]: RA2Afoit6e issued server command: /ra site remove foit6e_partial_reset
+[18:52:11] [Server thread/INFO]: RookieE2E issued server command: /setblock 983 200 30 air
+[18:52:11] [Server thread/INFO]: [RookieE2E: Changed the block at 983, 200, 30]
+[18:52:11] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Afoit6e elitefantasy:dinosaur_fosil_sand_0 1
+[18:52:11] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 951.5 200 27.5 0 12
+[18:52:11] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 951.500000, 200.000000, 27.500000]
+[18:52:12] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 949.5 200 28.5
+[18:52:12] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 949.500000, 200.000000, 28.500000]
+[18:52:13] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 951.5 200 27.5 0 12
+[18:52:13] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 951.500000, 200.000000, 27.500000]
+[18:52:14] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:52:15] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Afoit6e elitefantasy:mob_fosil_sand_1 1
+[18:52:16] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 975.5 200 27.5 0 12
+[18:52:16] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 975.500000, 200.000000, 27.500000]
+[18:52:16] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 973.5 200 28.5
+[18:52:16] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 973.500000, 200.000000, 28.500000]
+[18:52:17] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 975.5 200 27.5 0 12
+[18:52:17] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 975.500000, 200.000000, 27.500000]
+[18:52:18] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:52:19] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Afoit6e elitefantasy:fossil_shell_stone_0 1
+[18:52:20] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 983.5 200 27.5 0 12
+[18:52:20] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 983.500000, 200.000000, 27.500000]
+[18:52:21] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 981.5 200 28.5
+[18:52:21] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 981.500000, 200.000000, 28.500000]
+[18:52:21] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 983.5 200 27.5 0 12
+[18:52:21] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 983.500000, 200.000000, 27.500000]
+[18:52:22] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:52:24] [Server thread/INFO]: RA2Afoit6e issued server command: /ra station remove foit6e_station
+[18:52:24] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1001.5 200 27.5 0 12
+[18:52:24] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1001.500000, 200.000000, 27.500000]
+[18:52:25] [Server thread/INFO]: RA2Afoit6e issued server command: /ra station add foit6e_station
+[18:52:25] [Server thread/INFO]: RookieE2E issued server command: /forceload add 5055 26 5057 31
+[18:52:28] [Server thread/INFO]: [RookieE2E: Marked 2 chunks in minecraft:overworld from [315, 1] to [316, 1] to be force loaded]
+[18:52:28] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3091ms or 61 ticks behind
+[18:52:28] [Server thread/INFO]: RookieE2E issued server command: /fill 5055 199 26 5057 199 31 stone
+[18:52:32] [Server thread/INFO]: [RookieE2E: Successfully filled 18 block(s)]
+[18:52:32] [Server thread/INFO]: RookieE2E issued server command: /setblock 5056 200 30 suspicious_sand
+[18:52:32] [Server thread/INFO]: [RookieE2E: Changed the block at 5056, 200, 30]
+[18:52:32] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 5056.5 200 27.5 0 12
+[18:52:32] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 5056.500000, 200.000000, 27.500000]
+[18:52:49] [Server thread/INFO]: RA2Afoit6e issued server command: /ra site create foit6e_unloaded_reset shell
+[18:52:49] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:52:49] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1001.5 200 27.5 0 12
+[18:52:50] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1001.500000, 200.000000, 27.500000]
+[18:53:02] [Server thread/INFO]: RookieE2E issued server command: /forceload remove 5055 26 5057 31
+[18:53:02] [Server thread/INFO]: [RookieE2E: Unmarked 2 chunks in minecraft:overworld from [315, 1] to [316, 1] for force loading]
+[18:53:03] [Server thread/INFO]: RookieE2E issued server command: /execute unless loaded 5056 200 30 run say RA2_SITE_UNLOADED_foit6e
+[18:53:03] [Server thread/INFO]: [Not Secure] [RookieE2E] RA2_SITE_UNLOADED_foit6e
+[18:53:03] [Server thread/INFO]: RA2Afoit6e issued server command: /ra site reset foit6e_unloaded_reset
+[18:53:04] [Server thread/INFO]: RA2Afoit6e issued server command: /ra site remove foit6e_unloaded_reset
+[18:53:04] [Server thread/INFO]: RookieE2E lost connection: Disconnected
+[18:53:04] [Server thread/INFO]: RookieE2E left the game
+[18:53:04] [Server thread/INFO]: RA2Afoit6e lost connection: Disconnected
+[18:53:04] [Server thread/INFO]: RA2Afoit6e left the game
+[18:53:04] [Server thread/INFO]: RA2Bfoit6e lost connection: Disconnected
+[18:53:04] [Server thread/INFO]: RA2Bfoit6e left the game
+[18:54:41] [User Authenticator #4/INFO]: UUID of player RookieE2E is e118b01e-dd52-33f9-8d64-eecf4d1fb526
+[18:54:41] [Server thread/INFO]: RookieE2E joined the game
+[18:54:41] [Server thread/INFO]: RookieE2E[/127.0.0.1:49773] logged in with entity id 1563 at ([world]1.5, 112.0, -6.5)
+[18:54:43] [User Authenticator #4/INFO]: UUID of player RA2Afoit6e is a4dbd9c6-c0a0-362f-8426-3b40d9662d1d
+[18:54:43] [Server thread/INFO]: RA2Afoit6e joined the game
+[18:54:43] [Server thread/INFO]: RA2Afoit6e[/127.0.0.1:49778] logged in with entity id 1565 at ([world]1001.5, 200.0, 27.5)
+[18:54:45] [User Authenticator #4/INFO]: UUID of player RA2Bfoit6e is 94f5c9c3-6a5f-3901-b57e-f8f0a6e69625
+[18:54:47] [Server thread/INFO]: RA2Bfoit6e joined the game
+[18:54:47] [Server thread/INFO]: RA2Bfoit6e[/127.0.0.1:52837] logged in with entity id 1566 at ([world]899.5, 200.0, 27.5)
+[18:54:47] [Server thread/INFO]: RookieE2E issued server command: /op RA2Afoit6e
+[18:54:51] [Server thread/INFO]: RookieE2E issued server command: /op RA2Bfoit6e
+[18:54:52] [Server thread/INFO]: RookieE2E issued server command: /gamerule keepInventory true
+[18:54:52] [Server thread/INFO]: [RookieE2E: Gamerule keepInventory is now set to: true]
+[18:54:52] [Server thread/INFO]: RookieE2E issued server command: /gamerule doImmediateRespawn true
+[18:54:52] [Server thread/INFO]: [RookieE2E: Gamerule doImmediateRespawn is now set to: true]
+[18:54:52] [Server thread/INFO]: RookieE2E issued server command: /gamerule doDaylightCycle false
+[18:54:52] [Server thread/INFO]: [RookieE2E: Gamerule doDaylightCycle is now set to: false]
+[18:54:52] [Server thread/INFO]: RookieE2E issued server command: /time set day
+[18:54:52] [Server thread/INFO]: [RookieE2E: Set the time to 1000]
+[18:54:53] [Server thread/INFO]: RookieE2E issued server command: /gamemode creative RookieE2E
+[18:54:53] [Server thread/INFO]: RookieE2E issued server command: /gamemode survival RA2Afoit6e
+[18:54:54] [Server thread/INFO]: RookieE2E issued server command: /gamemode survival RA2Bfoit6e
+[18:54:54] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 896.5 200 27.5 0 12
+[18:54:54] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 896.500000, 200.000000, 27.500000]
+[18:54:55] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Bfoit6e 899.5 200 27.5 0 12
+[18:54:55] [Server thread/INFO]: [RookieE2E: Teleported RA2Bfoit6e to 899.500000, 200.000000, 27.500000]
+[18:54:56] [Server thread/INFO]: RA2Afoit6e issued server command: /ra reload
+[18:54:56] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 901.5 200 27.5 0 12
+[18:54:56] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 901.500000, 200.000000, 27.500000]
+[18:54:57] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:54:57] [Server thread/INFO]: RA2Afoit6e issued server command: /ra journal
+[18:54:58] [Server thread/INFO]: RookieE2E lost connection: Disconnected
+[18:54:58] [Server thread/INFO]: RookieE2E left the game
+[18:54:58] [Server thread/INFO]: RA2Afoit6e lost connection: Disconnected
+[18:54:58] [Server thread/INFO]: RA2Afoit6e left the game
+[18:54:58] [Server thread/INFO]: RA2Bfoit6e lost connection: Disconnected
+[18:54:58] [Server thread/INFO]: RA2Bfoit6e left the game
+[18:56:08] [User Authenticator #5/INFO]: UUID of player RookieE2E is e118b01e-dd52-33f9-8d64-eecf4d1fb526
+[18:56:08] [Server thread/INFO]: RookieE2E joined the game
+[18:56:08] [Server thread/INFO]: RookieE2E[/127.0.0.1:53870] logged in with entity id 1572 at ([world]1.5, 112.0, -6.5)
+[18:56:10] [User Authenticator #5/INFO]: UUID of player RA2Afoit6e is a4dbd9c6-c0a0-362f-8426-3b40d9662d1d
+[18:56:10] [Server thread/INFO]: RA2Afoit6e joined the game
+[18:56:10] [Server thread/INFO]: RA2Afoit6e[/127.0.0.1:53875] logged in with entity id 1575 at ([world]901.5, 200.0, 27.5)
+[18:56:18] [User Authenticator #5/INFO]: UUID of player RA2Bfoit6e is 94f5c9c3-6a5f-3901-b57e-f8f0a6e69625
+[18:56:18] [Server thread/INFO]: RA2Bfoit6e joined the game
+[18:56:18] [Server thread/INFO]: RA2Bfoit6e[/127.0.0.1:53891] logged in with entity id 1578 at ([world]899.5, 200.0, 27.5)
+[18:56:19] [Server thread/INFO]: RookieE2E issued server command: /op RA2Afoit6e
+[18:56:19] [Server thread/INFO]: RookieE2E issued server command: /op RA2Bfoit6e
+[18:56:19] [Server thread/INFO]: RookieE2E issued server command: /gamerule keepInventory true
+[18:56:19] [Server thread/INFO]: [RookieE2E: Gamerule keepInventory is now set to: true]
+[18:56:20] [Server thread/INFO]: RookieE2E issued server command: /gamerule doImmediateRespawn true
+[18:56:20] [Server thread/INFO]: [RookieE2E: Gamerule doImmediateRespawn is now set to: true]
+[18:56:20] [Server thread/INFO]: RookieE2E issued server command: /gamerule doDaylightCycle false
+[18:56:20] [Server thread/INFO]: [RookieE2E: Gamerule doDaylightCycle is now set to: false]
+[18:56:20] [Server thread/INFO]: RookieE2E issued server command: /time set day
+[18:56:20] [Server thread/INFO]: [RookieE2E: Set the time to 1000]
+[18:56:20] [Server thread/INFO]: RookieE2E issued server command: /gamemode creative RookieE2E
+[18:56:21] [Server thread/INFO]: RookieE2E issued server command: /gamemode survival RA2Afoit6e
+[18:56:21] [Server thread/INFO]: RookieE2E issued server command: /gamemode survival RA2Bfoit6e
+[18:56:21] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 896.5 200 27.5 0 12
+[18:56:21] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 896.500000, 200.000000, 27.500000]
+[18:56:22] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Bfoit6e 899.5 200 27.5 0 12
+[18:56:22] [Server thread/INFO]: [RookieE2E: Teleported RA2Bfoit6e to 899.500000, 200.000000, 27.500000]
+[18:56:22] [Server thread/INFO]: RA2Afoit6e issued server command: /ra reload
+[18:56:23] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 901.5 200 27.5 0 12
+[18:56:23] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 901.500000, 200.000000, 27.500000]
+[18:56:26] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[18:56:27] [Server thread/INFO]: RA2Afoit6e issued server command: /ra journal
+[18:56:27] [Server thread/INFO]: RookieE2E lost connection: Disconnected
+[18:56:28] [Server thread/INFO]: RookieE2E left the game
+[18:56:28] [Server thread/INFO]: RA2Afoit6e lost connection: Disconnected
+[18:56:28] [Server thread/INFO]: RA2Afoit6e left the game
+[18:56:28] [Server thread/INFO]: RA2Bfoit6e lost connection: Disconnected
+[18:56:28] [Server thread/INFO]: RA2Bfoit6e left the game
+[18:56:35] [User Authenticator #5/INFO]: UUID of player RookieE2E is e118b01e-dd52-33f9-8d64-eecf4d1fb526
+[18:56:35] [Server thread/INFO]: RookieE2E joined the game
+[18:56:35] [Server thread/INFO]: RookieE2E[/127.0.0.1:53932] logged in with entity id 1583 at ([world]1.5, 112.0, -6.5)
+[18:56:39] [User Authenticator #5/INFO]: UUID of player RA2Afoit6e is a4dbd9c6-c0a0-362f-8426-3b40d9662d1d
+[18:56:40] [Server thread/INFO]: RA2Afoit6e joined the game
+[18:56:40] [Server thread/INFO]: RA2Afoit6e[/127.0.0.1:53939] logged in with entity id 1588 at ([world]901.5, 200.0, 27.5)
+[18:56:41] [User Authenticator #5/INFO]: UUID of player RA2Bfoit6e is 94f5c9c3-6a5f-3901-b57e-f8f0a6e69625
+[18:56:43] [Server thread/INFO]: RA2Bfoit6e joined the game
+[18:56:43] [Server thread/INFO]: RA2Bfoit6e[/127.0.0.1:53945] logged in with entity id 1589 at ([world]899.5, 200.0, 27.5)
+[18:56:45] [Server thread/INFO]: RookieE2E issued server command: /op RA2Afoit6e
+[18:56:51] [Server thread/INFO]: RookieE2E issued server command: /op RA2Bfoit6e
+[18:56:52] [Server thread/INFO]: RookieE2E issued server command: /gamerule keepInventory true
+[18:56:52] [Server thread/INFO]: [RookieE2E: Gamerule keepInventory is now set to: true]
+[18:56:52] [Server thread/INFO]: RookieE2E issued server command: /gamerule doImmediateRespawn true
+[18:56:52] [Server thread/INFO]: [RookieE2E: Gamerule doImmediateRespawn is now set to: true]
+[18:56:52] [Server thread/INFO]: RookieE2E issued server command: /gamerule doDaylightCycle false
+[18:56:52] [Server thread/INFO]: [RookieE2E: Gamerule doDaylightCycle is now set to: false]
+[18:56:52] [Server thread/INFO]: RookieE2E issued server command: /time set day
+[18:56:52] [Server thread/INFO]: [RookieE2E: Set the time to 1000]
+[18:56:53] [Server thread/INFO]: RookieE2E issued server command: /gamemode creative RookieE2E
+[18:56:53] [Server thread/INFO]: RookieE2E issued server command: /gamemode survival RA2Afoit6e
+[18:56:53] [Server thread/INFO]: RookieE2E issued server command: /gamemode survival RA2Bfoit6e
+[18:56:53] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 896.5 200 27.5 0 12
+[18:56:53] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 896.500000, 200.000000, 27.500000]
+[18:56:54] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Bfoit6e 899.5 200 27.5 0 12
+[18:56:54] [Server thread/INFO]: [RookieE2E: Teleported RA2Bfoit6e to 899.500000, 200.000000, 27.500000]
+[18:56:55] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Bfoit6e elitefantasy:fish_destroyed_2 1
+[18:56:55] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Bfoit6e 1001.5 200 27.5 0 12
+[18:56:55] [Server thread/INFO]: [RookieE2E: Teleported RA2Bfoit6e to 1001.500000, 200.000000, 27.500000]
+[18:56:56] [Server thread/INFO]: RookieE2E issued server command: /stop
+[18:56:56] [Server thread/INFO]: [RookieE2E: Stopping the server]
+[18:56:57] [Server thread/INFO]: Stopping server
+[18:56:57] [Server thread/INFO]: [RookieArcheology] Disabling RookieArcheology v0.2.0
+[18:56:57] [Server thread/INFO]: [CraftEngine] Disabling CraftEngine before other plugins are unloaded.
+[18:56:57] [Server thread/INFO]: [CraftEngine] Disabling CraftEngine v26.8.1
+[18:56:57] [Server thread/INFO]: Saving players
+[18:56:57] [Server thread/INFO]: RookieE2E lost connection: Server closed
+[18:56:57] [Server thread/INFO]: RookieE2E left the game
+[18:56:57] [Server thread/INFO]: RA2Afoit6e lost connection: Server closed
+[18:56:57] [Server thread/INFO]: RA2Afoit6e left the game
+[18:56:57] [Server thread/INFO]: RA2Bfoit6e lost connection: Server closed
+[18:56:57] [Server thread/INFO]: RA2Bfoit6e left the game
+[18:56:57] [Server thread/INFO]: Saving worlds
+[18:56:57] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[18:56:57] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world'
+[18:56:57] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world'
+[18:56:57] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world'
+[18:57:00] [Server thread/INFO]: [ChunkHolderManager] Saved 671 block chunks, 247 entity chunks, 0 poi chunks in world 'world' in 3.11s
+[18:57:00] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world'
+[18:57:00] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world'
+[18:57:01] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
+[18:57:01] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_nether'
+[18:57:01] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_nether'
+[18:57:01] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_nether'
+[18:57:01] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 1 entity chunks, 0 poi chunks in world 'world_nether' in 0.01s
+[18:57:01] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_nether'
+[18:57:01] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_nether'
+[18:57:01] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_the_end]'/minecraft:the_end
+[18:57:01] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_the_end'
+[18:57:01] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_the_end'
+[18:57:01] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_the_end'
+[18:57:01] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 10 entity chunks, 0 poi chunks in world 'world_the_end' in 0.02s
+[18:57:01] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_the_end'
+[18:57:01] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_the_end'
+[18:57:01] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[18:57:01] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[18:57:01] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[18:57:01] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[18:57:01] [Server thread/INFO]: Waiting for I/O tasks to complete...
+[18:57:01] [Server thread/INFO]: All I/O tasks to complete
+[18:57:01] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[18:57:01] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...

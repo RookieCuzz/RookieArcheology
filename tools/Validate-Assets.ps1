@@ -23,6 +23,18 @@ foreach ($modelFile in $modelFiles) {
         continue
     }
 
+    # Preserve the supplied models, but do not hide their original unresolved faces.
+    # CE 26.8.1 replaces #missing with an existing texture when validation is enabled.
+    $missingFaces = 0
+    foreach ($element in $model.elements) {
+        foreach ($face in $element.faces.PSObject.Properties) {
+            if ($face.Value.texture -eq '#missing') { $missingFaces++ }
+        }
+    }
+    if ($missingFaces -gt 0) {
+        $warnings.Add("$($modelFile.Name): $missingFaces original #missing face references; keep CraftEngine resource-pack.validation.enable and fix-missing-texture enabled. Verify the generated model visually; no new texture was fabricated.")
+    }
+
     if ($null -ne $model.parent -and $model.parent -is [string] -and $model.parent.StartsWith('elitefantasy:')) {
         $parentPath = $model.parent.Substring('elitefantasy:'.Length).Replace('/', [System.IO.Path]::DirectorySeparatorChar)
         $parentFile = Join-Path (Join-Path $assetRoot 'elitefantasy\models') ($parentPath + '.json')

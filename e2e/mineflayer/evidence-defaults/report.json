@@ -1,0 +1,320 @@
+{
+  "started": "2026-08-30T11:21:39.463Z",
+  "tag": "fpyow7",
+  "jarHash": "73e0ac1947ec2ad962b640dc37a5396008275c126f39d59a0d87e8a732adc700",
+  "configHash": "2f1454396b6d51c9038a843d642e728dce0d913765aa23dffbf585ade526ecd2",
+  "area": {
+    "x": 2048,
+    "y": 230,
+    "z": 100
+  },
+  "checks": [
+    {
+      "name": "fixture area is empty; existing structures are not overwritten",
+      "status": "PASS",
+      "details": {
+        "obstructions": []
+      }
+    },
+    {
+      "name": "complete annotated defaults load and validate against real CE",
+      "status": "PASS",
+      "details": {
+        "messages": [
+          "RookieArcheology reloaded: 3 large sites, 5 artifacts.",
+          "已埋入古物和奖励记录未重置。模型变更还需 /ce reload all。"
+        ]
+      }
+    },
+    {
+      "name": "fish registers using its default ID",
+      "status": "PASS",
+      "details": {
+        "created": [
+          "已创建原版考古点：defaults_fpyow7_fish"
+        ],
+        "before": "Native: defaults_fpyow7_fish\nPool: fish Generation: f462497a-cb0f-4df0-b466-ceb5c8fb7197 Exhausted: false\nItem: elitefantasy:fish_destroyed_2\nDusted: 0/3\nTool: minecraft:brush / CE brush; vanilla brushing cooldown"
+      }
+    },
+    {
+      "name": "fish buries one of its configured CE items",
+      "status": "PASS",
+      "details": {
+        "selected": "elitefantasy:fish_destroyed_2",
+        "generation": "f462497a-cb0f-4df0-b466-ceb5c8fb7197"
+      }
+    },
+    {
+      "name": "fish reload retains the exact buried item and generation",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "name": "fish real brushing leaves vanilla sand",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "name": "fish produces exactly the saved single CE drop",
+      "status": "PASS",
+      "details": {
+        "drops": [
+          {
+            "ce": "elitefantasy:fish_destroyed_2",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "fish successful vanilla brushing consumes one durability",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "name": "fish test registration is removed after verification",
+      "status": "PASS",
+      "details": {
+        "removed": [
+          "解除完成：1，跳过：0"
+        ]
+      }
+    },
+    {
+      "name": "shell registers using its default ID",
+      "status": "PASS",
+      "details": {
+        "created": [
+          "已创建原版考古点：defaults_fpyow7_shell"
+        ],
+        "before": "Native: defaults_fpyow7_shell\nPool: shell Generation: 5715b076-29e4-4a1a-98bb-b90ef00d7007 Exhausted: false\nItem: elitefantasy:fossil_shell_1\nDusted: 0/3\nTool: minecraft:brush / CE brush; vanilla brushing cooldown"
+      }
+    },
+    {
+      "name": "shell buries one of its configured CE items",
+      "status": "PASS",
+      "details": {
+        "selected": "elitefantasy:fossil_shell_1",
+        "generation": "5715b076-29e4-4a1a-98bb-b90ef00d7007"
+      }
+    },
+    {
+      "name": "shell reload retains the exact buried item and generation",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "name": "shell real brushing leaves vanilla gravel",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "name": "shell produces exactly the saved single CE drop",
+      "status": "PASS",
+      "details": {
+        "drops": [
+          {
+            "ce": "elitefantasy:fossil_shell_1",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "shell successful vanilla brushing consumes one durability",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "name": "shell test registration is removed after verification",
+      "status": "PASS",
+      "details": {
+        "removed": [
+          "解除完成：1，跳过：0"
+        ]
+      }
+    },
+    {
+      "name": "riverbank registers using its default ID",
+      "status": "PASS",
+      "details": {
+        "created": [
+          "已创建原版考古点：defaults_fpyow7_riverbank"
+        ],
+        "before": "Native: defaults_fpyow7_riverbank\nPool: riverbank Generation: 0603dcaf-aea1-47bd-a740-c79b3a5215de Exhausted: false\nItem: elitefantasy:fossil_shell_1\nDusted: 0/3\nTool: minecraft:brush / CE brush; vanilla brushing cooldown"
+      }
+    },
+    {
+      "name": "riverbank buries one of its configured CE items",
+      "status": "PASS",
+      "details": {
+        "selected": "elitefantasy:fossil_shell_1",
+        "generation": "0603dcaf-aea1-47bd-a740-c79b3a5215de"
+      }
+    },
+    {
+      "name": "riverbank reload retains the exact buried item and generation",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "name": "riverbank real brushing leaves vanilla sand",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "name": "riverbank produces exactly the saved single CE drop",
+      "status": "PASS",
+      "details": {
+        "drops": [
+          {
+            "ce": "elitefantasy:fossil_shell_1",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "riverbank successful vanilla brushing consumes one durability",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "name": "riverbank test registration is removed after verification",
+      "status": "PASS",
+      "details": {
+        "removed": [
+          "解除完成：1，跳过：0"
+        ]
+      }
+    },
+    {
+      "name": "beach registers using its default ID",
+      "status": "PASS",
+      "details": {
+        "created": [
+          "已创建原版考古点：defaults_fpyow7_beach"
+        ],
+        "before": "Native: defaults_fpyow7_beach\nPool: beach Generation: 5e51d86a-60c2-44b5-80ef-0ac7d2e46945 Exhausted: false\nItem: elitefantasy:fish_destroyed_2\nDusted: 0/3\nTool: minecraft:brush / CE brush; vanilla brushing cooldown"
+      }
+    },
+    {
+      "name": "beach buries one of its configured CE items",
+      "status": "PASS",
+      "details": {
+        "selected": "elitefantasy:fish_destroyed_2",
+        "generation": "5e51d86a-60c2-44b5-80ef-0ac7d2e46945"
+      }
+    },
+    {
+      "name": "beach reload retains the exact buried item and generation",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "name": "beach real brushing leaves vanilla gravel",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "name": "beach produces exactly the saved single CE drop",
+      "status": "PASS",
+      "details": {
+        "drops": [
+          {
+            "ce": "elitefantasy:fish_destroyed_2",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "beach successful vanilla brushing consumes one durability",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "name": "beach test registration is removed after verification",
+      "status": "PASS",
+      "details": {
+        "removed": [
+          "解除完成：1，跳过：0"
+        ]
+      }
+    },
+    {
+      "name": "mixed registers using its default ID",
+      "status": "PASS",
+      "details": {
+        "created": [
+          "已创建原版考古点：defaults_fpyow7_mixed"
+        ],
+        "before": "Native: defaults_fpyow7_mixed\nPool: mixed Generation: 63d1498a-5cfc-4dd8-bac4-889586d54c49 Exhausted: false\nItem: elitefantasy:fossil_shell_1\nDusted: 0/3\nTool: minecraft:brush / CE brush; vanilla brushing cooldown"
+      }
+    },
+    {
+      "name": "mixed buries one of its configured CE items",
+      "status": "PASS",
+      "details": {
+        "selected": "elitefantasy:fossil_shell_1",
+        "generation": "63d1498a-5cfc-4dd8-bac4-889586d54c49"
+      }
+    },
+    {
+      "name": "mixed reload retains the exact buried item and generation",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "name": "mixed real brushing leaves vanilla sand",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "name": "mixed produces exactly the saved single CE drop",
+      "status": "PASS",
+      "details": {
+        "drops": [
+          {
+            "ce": "elitefantasy:fossil_shell_1",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "mixed successful vanilla brushing consumes one durability",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "name": "mixed pool manual reset creates a fresh valid buried selection",
+      "status": "PASS",
+      "details": {
+        "reset": [
+          "重置完成：1，跳过：0"
+        ],
+        "resetInfo": "Native: defaults_fpyow7_mixed\nPool: mixed Generation: bcbaafd2-8115-45bf-b98d-494cd1d6fadf Exhausted: false\nItem: elitefantasy:fossil_shell_1\nDusted: 0/3\nTool: minecraft:brush / CE brush; vanilla brushing cooldown"
+      }
+    },
+    {
+      "name": "mixed test registration is removed after verification",
+      "status": "PASS",
+      "details": {
+        "removed": [
+          "解除完成：1，跳过：0"
+        ]
+      }
+    }
+  ],
+  "status": "PASS",
+  "environment": {
+    "paper": "1.21.4-232",
+    "craftengine": "26.8.1",
+    "node": "v22.17.0",
+    "mineflayer": "4.38.0"
+  },
+  "visual": "NOT TESTED: headless packets do not validate rendering",
+  "player": "RADeffpyow7",
+  "finished": "2026-08-30T11:23:08.860Z"
+}

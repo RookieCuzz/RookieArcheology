@@ -1,0 +1,348 @@
+# RookieArcheology 0.2.0 默认玩法配置（Paper 1.21.4 / CraftEngine 26.8.1）
+# 首次启动自动生成；已有 config.yml 不会被自动覆盖。
+# 修改后执行 /ra reload；校验失败时继续使用上一套有效配置。
+# 本文件只定义玩法，不自动生成、刷新或放置方块/家具。
+# 考古点、修复台、讲台和展位需在游戏内绑定；坐标及记录保存在 SQLite。
+# 快速布置示例见 DEFAULT_SETUP.md；完整参数说明见 CONFIGURATION.md。
+# 不要修改格式版本，也不要通过更改奖励 ID 重置领奖资格。
+config-version: 2
+
+settings:
+  # 大型化石的家具级冷却，默认 10 ticks ≈ 0.5 秒；原版刷洗不使用此设置。
+  # 可在某个 large-sites 条目内用 cooldown-ticks 单独覆盖。必须是正整数。
+  default-cooldown-ticks: 10
+  # 管理命令指向检测的最大距离，单位方块，范围 (0, 32]。
+  debug-ray-distance: 6.0
+  # 文案支持 MiniMessage；占位符分别为 {tools}、{ticks}、{current}/{total}。
+  # current/total 表示大型化石的模型工序，不是原版可疑方块的刷洗次数。
+  wrong-tool-message: "<!i><red>需要工具：<white>{tools}"
+  cooldown-message: "<!i><gray>请稍候 <white>{ticks}</white> tick"
+  progress-message: "<!i><gold>考古进度 <white>{current}/{total}"
+  complete-message: "<!i><green>考古完成！"
+  dismantle-message: "<!i><yellow>已拆除考古点"
+
+# 大型化石的音效/粒子模板，由 large-sites.<id>.feedback 引用。
+# 普通可疑方块仍使用原版刷洗效果，这些模板不会覆盖原版效果。
+# BLOCK 粒子需要 particle-material；particle-count 为 0 可关闭粒子，volume 为 0 可静音。
+# particle-count 范围 0..1000；volume/pitch/offset/extra 为 0..64 的有限数值。
+feedback:
+  sand:
+    sound: minecraft:block.sand.hit
+    volume: 1.0
+    pitch: 0.9
+    particle: BLOCK
+    particle-material: SAND
+    particle-count: 12
+    offset: 0.3
+    extra: 0.02
+  stone:
+    sound: minecraft:block.stone.hit
+    volume: 1.0
+    pitch: 1.0
+    particle: BLOCK
+    particle-material: STONE
+    particle-count: 10
+    offset: 0.25
+    extra: 0.02
+  brush:
+    sound: minecraft:item.brush.brushing.generic
+    volume: 0.8
+    pitch: 1.1
+    particle: BLOCK
+    particle-material: SAND
+    particle-count: 7
+    offset: 0.2
+    extra: 0.01
+
+# 普通考古掉落池：先放可疑沙子/沙砾，对准后 /ra site create <点ID> <池ID>。
+# 创建/手动重置时只抽取一次；每点固定一件 CE 物品。重载/重启不会重新抽取。
+# weight 是相对权重，必须为正数，不是物品数量；概率 = 该条权重 / 总权重。
+# 已登记点使用中的池不能直接删除。鱼部件还需清理和拼合才能解锁完整鱼。
+native-pools:
+  # 基础鱼池：两个未清理部件各 50%，适合教学鱼化石考古点。
+  fish:
+    entries:
+      - item: elitefantasy:fish_destroyed_2
+        weight: 1
+      - item: elitefantasy:fish_destroyed_3
+        weight: 1
+  # 基础贝壳池：100% 沙土贝壳，适合教学藏品/捐赠流程。
+  shell:
+    entries:
+      - item: elitefantasy:fossil_shell_1
+        weight: 1
+
+  # 河岸：鱼部件一 40%、鱼部件二 40%、沙土贝壳 20%。
+  # 示例：/ra site create river_01 riverbank
+  riverbank:
+    entries:
+      - item: elitefantasy:fish_destroyed_2
+        weight: 4
+      - item: elitefantasy:fish_destroyed_3
+        weight: 4
+      - item: elitefantasy:fossil_shell_1
+        weight: 2
+  # 海滩：鱼部件一 10%、鱼部件二 10%、沙土贝壳 80%。
+  # 示例：/ra site create beach_01 beach
+  beach:
+    entries:
+      - item: elitefantasy:fish_destroyed_2
+        weight: 1
+      - item: elitefantasy:fish_destroyed_3
+        weight: 1
+      - item: elitefantasy:fossil_shell_1
+        weight: 8
+  # 混合遗址：两种鱼部件和沙土贝壳各 1/3。
+  # 示例：/ra site create ruins_01 mixed
+  # 不直接产出完整鱼/恐龙/生物/岩石贝壳，保留修复与大型发掘的用途。
+  mixed:
+    entries:
+      - item: elitefantasy:fish_destroyed_2
+        weight: 1
+      - item: elitefantasy:fish_destroyed_3
+        weight: 1
+      - item: elitefantasy:fossil_shell_1
+        weight: 1
+
+# 大型化石：使用对应 CE 家具物品实际放置，自动取得新版实例标记。
+# stages 按顺序执行；variant 必须存在且不能重复；hits 是当前模型内所需的有效操作次数。
+# tools 可列多个允许的 CE 工具；每次有效操作扣一点耐久，错误工具和冷却中不扣。
+# final-drops 每条独立按 chance 判定（0..1），不是 native-pools 的相对权重。
+# 潜行并使用错误工具拆除，掉落 break-material；正确完成才产生 final-drops。
+large-sites:
+  # 恐龙：铜铲开土 → 大刷粗清 → 骨刷精清，共 3 次有效操作。
+  dinosaur-fossil:
+    furniture: elitefantasy:dinosaur_fosil_sand_0
+    stages:
+      - variant: ground
+        tools: [elitefantasy:copper_shovel]
+        hits: 1
+      - variant: stage_1
+        tools: [elitefantasy:big_brush]
+        hits: 1
+      - variant: stage_2
+        tools: [elitefantasy:brush_bone]
+        hits: 1
+    final-drops:
+      - item: elitefantasy:dinosaur_fosil_1
+        amount: 1
+        chance: 1.0
+    break-material: SAND
+    feedback: brush
+    # 可选：取消下一行注释，即可单独调整此类化石的冷却。
+    # cooldown-ticks: 10
+  # 生物：与恐龙相同的三道工序，成品为 mob_fosil_1。
+  mob-fossil:
+    furniture: elitefantasy:mob_fosil_sand_1
+    stages:
+      - variant: ground
+        tools: [elitefantasy:copper_shovel]
+        hits: 1
+      - variant: stage_1
+        tools: [elitefantasy:big_brush]
+        hits: 1
+      - variant: stage_2
+        tools: [elitefantasy:brush_bone]
+        hits: 1
+    final-drops:
+      - item: elitefantasy:mob_fosil_1
+        amount: 1
+        chance: 1.0
+    break-material: SAND
+    feedback: brush
+  # 岩石贝壳：ground~stage_11 用镐；stage_12~14 用大刷；stage_15 用骨刷。
+  # 共 16 个模型阶段，每阶段默认 1 次；修改 hits 不会新增模型。
+  shell-fossil-stone:
+    furniture: elitefantasy:fossil_shell_stone_0
+    stages:
+      - variant: ground
+        tools: [elitefantasy:archeology_pickaxe]
+        hits: 1
+      - variant: stage_1
+        tools: [elitefantasy:archeology_pickaxe]
+        hits: 1
+      - variant: stage_2
+        tools: [elitefantasy:archeology_pickaxe]
+        hits: 1
+      - variant: stage_3
+        tools: [elitefantasy:archeology_pickaxe]
+        hits: 1
+      - variant: stage_4
+        tools: [elitefantasy:archeology_pickaxe]
+        hits: 1
+      - variant: stage_5
+        tools: [elitefantasy:archeology_pickaxe]
+        hits: 1
+      - variant: stage_6
+        tools: [elitefantasy:archeology_pickaxe]
+        hits: 1
+      - variant: stage_7
+        tools: [elitefantasy:archeology_pickaxe]
+        hits: 1
+      - variant: stage_8
+        tools: [elitefantasy:archeology_pickaxe]
+        hits: 1
+      - variant: stage_9
+        tools: [elitefantasy:archeology_pickaxe]
+        hits: 1
+      - variant: stage_10
+        tools: [elitefantasy:archeology_pickaxe]
+        hits: 1
+      - variant: stage_11
+        tools: [elitefantasy:archeology_pickaxe]
+        hits: 1
+      - variant: stage_12
+        tools: [elitefantasy:big_brush]
+        hits: 1
+      - variant: stage_13
+        tools: [elitefantasy:big_brush]
+        hits: 1
+      - variant: stage_14
+        tools: [elitefantasy:big_brush]
+        hits: 1
+      - variant: stage_15
+        tools: [elitefantasy:brush_bone]
+        hits: 1
+    final-drops:
+      - item: elitefantasy:fossil_shell_2
+        amount: 1
+        chance: 1.0
+    break-material: STONE
+    feedback: stone
+
+# 实体修复台配方：对准原版工作台执行 /ra station add <台ID>。
+# 最多两种材料，左右顺序不限；amount/output.amount 为 1..64。
+# clean 记录清理，assemble 记录拼合；预览不可取，必须点击确认。
+# 清理消耗材料和 tool-damage 指定的耐久，不消耗整把刷子；无工具拼合使用 tools: []。
+# 不要添加材料种类相同且工具条件重叠的配方，否则重载会拒绝歧义配置。
+restoration-recipes:
+  clean-fish-one:
+    name: "清理鱼化石部件一"
+    action: clean
+    inputs:
+      - item: elitefantasy:fish_destroyed_2
+        amount: 1
+    tools: [elitefantasy:brush_bone]
+    tool-damage: 1
+    output:
+      item: elitefantasy:fish_clean_2
+      amount: 1
+  clean-fish-two:
+    name: "清理鱼化石部件二"
+    action: clean
+    inputs:
+      - item: elitefantasy:fish_destroyed_3
+        amount: 1
+    tools: [elitefantasy:brush_bone]
+    tool-damage: 1
+    output:
+      item: elitefantasy:fish_clean_3
+      amount: 1
+  assemble-fish:
+    name: "拼合完整鱼化石"
+    action: assemble
+    inputs:
+      - item: elitefantasy:fish_clean_2
+        amount: 1
+      - item: elitefantasy:fish_clean_3
+        amount: 1
+    tools: []
+    tool-damage: 0
+    output:
+      item: elitefantasy:fish_clean_1
+      amount: 1
+
+# 完整藏品及公共馆专用展品。这里的 ID 同时供奖励 requires 和展位绑定命令使用。
+# tracked-items 仅记录部件工序；取得/购买/拾取成品本身不解锁完整藏品。
+# exhibit-furniture 必须是专用无掉落家具，不能替换成可拆取的普通成品家具。
+# 鱼需要亲手拼合；其余四种由本人实际出土解锁。创造模式不推进资格。
+artifacts:
+  fish:
+    name: "完整鱼化石"
+    item: elitefantasy:fish_clean_1
+    exhibit-furniture: elitefantasy:museum_fish
+    tracked-items: [elitefantasy:fish_destroyed_2, elitefantasy:fish_destroyed_3, elitefantasy:fish_clean_2, elitefantasy:fish_clean_3]
+  dinosaur:
+    name: "恐龙化石"
+    item: elitefantasy:dinosaur_fosil_1
+    exhibit-furniture: elitefantasy:museum_dinosaur
+    tracked-items: []
+  mob:
+    name: "生物化石"
+    item: elitefantasy:mob_fosil_1
+    exhibit-furniture: elitefantasy:museum_mob
+    tracked-items: []
+  shell_sand:
+    name: "沙土贝壳"
+    item: elitefantasy:fossil_shell_1
+    exhibit-furniture: elitefantasy:museum_shell_sand
+    tracked-items: []
+  shell_stone:
+    name: "岩石贝壳"
+    item: elitefantasy:fossil_shell_2
+    exhibit-furniture: elitefantasy:museum_shell_stone
+    tracked-items: []
+
+# 手动奖励：/ra rewards 打开菜单领取；requires 中的藏品必须全部解锁。
+# ID 是永久领奖标识；不要为了调整显示顺序改名，否则等于新增一项可领取奖励。
+# 默认 5 种首次藏品各 4 颗绿宝石；全套额外 8 颗和 1 把考古镐，总计 28 颗。
+# 修改名称/数量不会让已领取者重新领取；捐赠不会额外触发这些奖励。
+rewards:
+  first_fish:
+    name: "完整鱼化石首次收藏"
+    requires: [fish]
+    items:
+      - item: minecraft:emerald
+        amount: 4
+  first_dinosaur:
+    name: "恐龙化石首次收藏"
+    requires: [dinosaur]
+    items:
+      - item: minecraft:emerald
+        amount: 4
+  first_mob:
+    name: "生物化石首次收藏"
+    requires: [mob]
+    items:
+      - item: minecraft:emerald
+        amount: 4
+  first_shell_sand:
+    name: "沙土贝壳首次收藏"
+    requires: [shell_sand]
+    items:
+      - item: minecraft:emerald
+        amount: 4
+  first_shell_stone:
+    name: "岩石贝壳首次收藏"
+    requires: [shell_stone]
+    items:
+      - item: minecraft:emerald
+        amount: 4
+  series_vol1:
+    name: "Unearth & Discover 第一卷完整收藏"
+    requires: [fish, dinosaur, mob, shell_sand, shell_stone]
+    items:
+      - item: minecraft:emerald
+        amount: 8
+      - item: elitefantasy:archeology_pickaxe
+        amount: 1
+
+# 普通灯具右键切换：ground 为关，lit 为开。保留现有 CE 变体名。
+# 切换不消耗考古工具，也不产生出土、图鉴或奖励记录。
+toggles:
+  big-lantern:
+    furniture: elitefantasy:big_lantern_off
+    transitions:
+      ground: lit
+      lit: ground
+    sound: minecraft:block.lantern.place
+    volume: 0.8
+    pitch: 1.2
+  small-flashlight:
+    furniture: elitefantasy:small_flashlight_off
+    transitions:
+      ground: lit
+      lit: ground
+    sound: minecraft:block.lever.click
+    volume: 0.7
+    pitch: 1.5

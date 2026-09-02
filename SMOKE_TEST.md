@@ -1,72 +1,82 @@
-# RookieArcheology 实机测试报告
+# 0.2.0 实机验收
 
-测试日期：2026-08-29
+环境固定为 Paper 1.21.4、Java 21、CraftEngine 26.8.1 和 RookieArcheology 0.2.0。不要同时安装 ItemsAdder/Oraxen，不要沿用 0.1.x 的测试通过数量。
 
-结论：问题已由真实 Minecraft 协议客户端复现并修复。最终测试为 **15/15 个场景、168/168 条断言通过**，两个阶段均为 `PASS`；采集完成后 Mineflayer 客户端看到的家具显示实体、Shulker 碰撞实体和 Interaction 交互实体均为 0。
+自动化证据及本次实际结论见 [TEST_EVIDENCE.md](TEST_EVIDENCE.md)。以下也可作为新服部署后的人工复核清单。
 
-## 测试环境
+## 最短体验流程
 
-- Windows 11、Java 21.0.8、Node.js v22.17.0
-- Paper 1.21.4 build 232，SHA-256：`5EE4F542F628A14C644410B08C94EA42E772EF4D29FE92973636B6813D4EAFFC`
-- CraftEngine 26.8.1，SHA-512：`80357BD3205C1050A69AA048013CBED2AB76AE2DE8EC2DA138FC536C6D8E913CCBCA64E68A8CFBFA10BE4961A9CC0824A84E33B8680CF2D8C88EB6C84FBA184A`
-- RookieArcheology 0.1.2，测试 JAR SHA-256：`177A3AA910DB4334CA3BDE25FFF019A952EEA03C2F5EDAB1A41B552AD1B1D005`
-- Mineflayer 4.38.0，依赖由 `package-lock.json` 锁定
-- 隔离服仅安装 CraftEngine 与 RookieArcheology，共 2 个插件；未安装 ItemsAdder、Oraxen 或测试驱动插件
-- 测试服仅监听 `127.0.0.1:25570`，`offline-mode` 只用于本机一次性测试
+1. /ce item give 发放铜铲、大刷、骨刷、考古镐。
+2. 放可疑沙子，对准执行 /ra site create demo_fish fish；用原版刷子持续右键，确认露出 CE 鱼部件、掉一件、留下原版沙子。
+3. 放可疑沙砾，执行 /ra site create demo_shell shell；用 CE 大刷/骨刷完成，确认得到沙土贝壳。
+4. 放恐龙或生物 CE 考古家具，依次铜铲、大刷、骨刷左键。岩石贝壳完整走过 ground..stage_15。
+5. 放工作台并执行 /ra station add demo_station；右键菜单清理两种鱼部件，再拼合完整鱼。
+6. 使用 /ra journal 看记录，/ra rewards 手动领取。再次点击应拒绝，不多发。
+7. 放讲台执行 /ra museum create demo_museum 演示馆；对准石英台执行 /ra museum exhibit set demo_museum fish，在讲台菜单捐赠。
+8. 完整重启服务器后检查原版埋藏物、家具阶段、图鉴、领奖和展品状态。
 
-CraftEngine 实际启动加载了 `rookie_archeology` 内容包、70 个 items 和 35 个 furniture；RookieArcheology 随后成功校验 8 个考古站点和 2 个开关家具。
+## 原版考古
 
-## 首次实机失败与修复
+- 创建时 /ra debug 显示 native ID、pool、generation、埋藏 item。用 /data get block 检查 LootTable 已清空，ItemStack 带 craftengine:id。
+- 先刷一部分再停手，原版 dusted 应回退；重载和重启不更换 generation 或埋藏物。
+- 原版刷子、big_brush、brush_bone 都能持续右键。错误工具不能模拟刷洗；真实刷洗完成只损耗一次原版刷子耐久。
+- 完成只出现一件 CE 物品，插件不额外补掉落；只有一次出土记录。
+- 未登记的可疑方块保留原有内藏物与原版行为，不计入 RA 图鉴。
+- 打碎、坠落、TNT、取消掉落/清空掉落列表不计成功出土。取消掉落的判定还有专门单元测试；不需要给生产服增加测试插件。
+- 重置只处理空气、对应沙/砾和自己的可疑块。用钻石块/其他家具占据旧位置，必须拒绝覆盖；未加载登记点可载入已有区块处理。
 
-第一次 Mineflayer 完整采集 16 阶段石头化石时，化石模型虽然消失，客户端仍保留了：
+## 大型化石
 
-```text
-displayCount = 1   # CE 虚拟家具基座
-shulkerCount = 1   # 实体碰撞箱
-interactionCount = 1
-```
+- 三种土石家具故意以 45° 视角放置，必须吸附四方向。完成化石和装饰不强制方块式朝向。
+- 恐龙/生物工具顺序为铜铲、大刷、骨刷。石贝壳前 12 工序考古镐、中间 3 工序大刷、最后骨刷。
+- 临时把一个阶段 hits 改为 2：一次操作保持原模型并显示 1/2；第二次才换模型。重启后仍保留 1/2。
+- 错工具不消耗耐久、不改阶段；潜行配错工具拆除只掉沙/石。
+- 连续快速点击、两个玩家同时点击只接受一次有效操作；攻击后立即切槽不得免费推进。
+- 最后操作只出一个成品，附近没有残留 interaction/shulker/item_display 或本家具的屏障。绝不能为通过检查而杀掉附近所有实体。
 
-三者都位于已采集家具的原锚点。这正面复现了“采集后屏障/碰撞仍留在地上”，不是仅靠 API 推测。原始失败现场保存在 `e2e/mineflayer/evidence/mineflayer-e2e-initial-failure.json` 和同名 `.log`。
+## 修复、拼合与待领取
 
-修复包含两部分：
+- 真实右键打开登记工作台；工具/材料不匹配无消耗。
+- 预览不可取走。测试普通点击、Shift、数字键、拖拽、双击、丢弃键；菜单中的装饰按钮不能进入背包。
+- 两种清理各扣一个部件、一点骨刷耐久。拼合扣两件干净部件，不另扣工具或材料。
+- 背包塞满时确认不能消耗材料；快速点确认不会重复产出。
+- 关闭菜单退回全部未消耗材料。断线、死亡、关闭服务器后，总量应保留且不复制。
+- 背包满导致无法返还时 /ra claim 可见 PENDING，重启后可领取；再次点击不重复给。
+- 故意中断且交付状态不明的操作冻结 REVIEW，不自动补发。数据库写锁/事务回滚由独立 SQLite 测试覆盖。
 
-1. CE 家具模型与碰撞箱统一使用同一个锚点。模型位置为 `0,0.5,0`，碰撞位置为 `0,0,0`，移除了会额外改变模型显示空间的旧 Oraxen `display_transform: fixed`。
-2. 阶段切换和移除延迟到事件后的下一 tick。最终移除前先对 CraftEngine 当前跟踪玩家执行 `hide`，显式发送虚拟实体销毁；随后调用 CE 移除，并在第 1、5 tick 复查。复查只清理属于目标家具 UUID 或已没有 CE owner 的碰撞实体，避免误删附近正常家具。
+## 图鉴与奖励
 
-## 最终 Mineflayer 结果
+- 买/捡/借成品不解锁，捐赠本身不解锁。
+- 买来的原始或干净部件可以继续亲手清理/拼合。
+- 鱼部件只记部件进度，拼合完整鱼后解锁 fish。
+- 创造模式清理/发掘只用于测试，不积累解锁资格。
+- 五项首次奖励合计 20 颗绿宝石；全套额外 8 颗和一把 CE 考古镐。无须经济插件。
+- 重复点击、/ra reload、重启不能重置同一玩家的稳定奖励 ID。
 
-Mineflayer 以 1.21.4 客户端身份登录，实际发送 `use_entity` 数据包；每次换工具同时从机器人背包和服务端 `SelectedItem` 的 `craftengine:id` 两侧确认，而不是伪造 Bukkit 事件。
+## 博物馆与保护
 
-| 场景 | 实测结果 |
-|---|---|
-| `/ra reload` | 玩家真实执行；返回 8 sites、2 toggles、0 errors |
-| 模型/碰撞几何 | 模型立方体与 Shulker 占同一方块；虚拟基座、Shulker、Interaction 共用 X/Z 锚点；模型 translation 为 0、scale 为 1 |
-| 错误工具 | 阶段保持 1/16，工具损耗保持 0 |
-| 同 tick 连击 | 连续发送两次 `ATTACK`，只推进一次且只扣 1 耐久 |
-| 石头化石 16 阶段 | `ground → stage_1 … stage_15` 全顺序逐击验证；完成后累计损耗 16，掉落 `elitefantasy:fossil_shell_2` |
-| 其他 7 个考古流程 | 两组鱼化石沙、恐龙沙、生物沙、贝壳沙、两组鱼骨清理均按正确工具、阶段、耐久和最终掉落通过 |
-| 灯具切换 | 大灯笼和小手电均由真实右键 `INTERACT_AT` 完成 `ground → lit → ground`，每次只保留一套实体 |
-| 潜行拆除 | 空手潜行左键石头考古点；家具与碰撞全消失并掉落 `minecraft:stone` |
-| 普通家具 | `elitefantasy:candle_support` 由 CE 正常破坏，实体全消失并掉落自身 |
-| 跨重启持久化 | 第一阶段推进到 4/16（`stage_3`、工具损耗 3），完整 `stop` 后重启；状态和耐久保持，再继续到完成 |
-| 最终残留检查 | 每个考古终点、潜行拆除和普通家具破坏后均为 display 0、Shulker 0、Interaction 0 |
+- 远程 /ra museum 只能查看；必须从登记讲台打开的菜单捐赠。
+- 两名玩家同时捐相同藏品，只一人扣一件，只产生一条贡献记录。
+- 展品显示贡献者姓名；重复捐赠不扣第二件。
+- 生存/创造拆取和右键展品不能获得古物；登记讲台、工作台、展位不能直接破坏。
+- 精确移除一个展品锚点后，由馆藏记录恢复一套展示；区块重载/整服重启不叠加。
+- disable 撤下模型和署名，保留历史；enable 恢复；unset 撤下该展位但不退古物。
+- 周围未登记的建筑没有领地保护，仍按原版/其他保护插件处理。
 
-最终结构化报告：`e2e/mineflayer/evidence/mineflayer-e2e-report.json`。最终数据为：
+## 旧实例清理
 
-```text
-phase1: PASS, 138 assertions
-phase2: PASS,  30 assertions
-total:  PASS, 168/168 assertions, 15/15 scenarios
-```
+先停服备份再测试。分别准备八种白名单旧锚点，其中至少一个位于已经保存且确实未加载的实体区块。旁边放新版有标记的大型化石、成品、普通装饰和归属不明屏障。
 
-协议转录位于 `e2e/mineflayer/evidence/mineflayer-e2e-transcript.log`，记录了目标实体 ID、位置、手持 CE ID 和发出的 `use_entity` 包。两次最终服务器启动及正常关闭日志中，`ERROR`、`SEVERE`、`Exception`、`Invalid furniture` 和 `missing template` 命中均为 0。
+运行 /ra legacy purge world，记录开始到完成的状态。只删无新版标记的旧实例，不掉落，所有不在范围内的对象保留。日志必须包含每个删除 ID、UUID、世界/坐标及失败信息；扫描不生成新区块、不直接写区域文件。
 
-## 构建与资源校验
+## 必须用真实图形客户端的部分
 
-- Gradle/JUnit：9 项测试全部通过，覆盖内容数量、工具耐久、站点引用、16 阶段顺序、显示/碰撞锚点、资源引用、旧字段隔离和冷却逻辑。
-- 资源静态校验：65 个模型、33 张纹理、0 个错误、0 个警告、0 个缺失引用、0 个 Oraxen/ItemsAdder 资源差异。
-- 4 个有意复用其他模型的 ID 仍按原有效路径保留，详见 `craftengine-pack/ASSET_VALIDATION.md`，没有伪造模型。
+以下不能由 Mineflayer、实体坐标或 JSON 引用检查替代：
 
-## 仍需真人客户端确认
+- 接受本次生成的资源包，没有紫黑贴图/缺失模型。
+- 可疑沙子刷洗时古物逐渐露出的实际外观。
+- 三类土石模型与可见/碰撞边界的视觉对齐。
+- 博物馆成品大小、展台位置、署名高度与可读性。
+- 灯笼和小手电开关视觉效果。
 
-Mineflayer 不渲染 Minecraft 资源包，因此还需真人客户端确认 PNG 没有紫黑贴图、模型的美术比例/朝向符合预期，以及 ActionBar、声音和粒子的实际观感。考古阶段、工具判断、耐久、掉落、切换、持久化和残留实体清理已经由真实协议交互自动验证，不再属于未测试项。
+没有图形客户端验收时，必须把这些明确标为“待人工验收”，不能写“全部视觉通过”。

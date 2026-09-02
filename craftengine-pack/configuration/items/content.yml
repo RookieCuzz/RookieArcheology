@@ -108,7 +108,7 @@ items:
       furniture: elitefantasy:dinosaur_fosil_sand_0
       rules:
         ground:
-          rotation: sixteen
+          rotation: four
           alignment: center
   elitefantasy:dinosaur_fosil_sand_1:
     material: paper
@@ -187,13 +187,6 @@ items:
     model:
       type: minecraft:model
       path: elitefantasy:custom/items/fish_destroyed_2
-    behavior:
-      type: furniture_item
-      furniture: elitefantasy:fish_destroyed_2
-      rules:
-        ground:
-          rotation: sixteen
-          alignment: center
   elitefantasy:fish_destroyed_3:
     material: paper
     data:
@@ -201,13 +194,6 @@ items:
     model:
       type: minecraft:model
       path: elitefantasy:custom/items/fish_destroyed_3
-    behavior:
-      type: furniture_item
-      furniture: elitefantasy:fish_destroyed_3
-      rules:
-        ground:
-          rotation: sixteen
-          alignment: center
   elitefantasy:fish_destroyed_sand_1:
     material: paper
     data:
@@ -215,13 +201,6 @@ items:
     model:
       type: minecraft:model
       path: elitefantasy:custom/items/fish_destroyed_sand_1
-    behavior:
-      type: furniture_item
-      furniture: elitefantasy:fish_destroyed_sand_1
-      rules:
-        ground:
-          rotation: sixteen
-          alignment: center
   elitefantasy:fish_destroyed_sand_2:
     material: paper
     data:
@@ -257,13 +236,6 @@ items:
     model:
       type: minecraft:model
       path: elitefantasy:custom/items/fish_destroyed_sand_1
-    behavior:
-      type: furniture_item
-      furniture: elitefantasy:fish_destroyed_sand_6
-      rules:
-        ground:
-          rotation: sixteen
-          alignment: center
   elitefantasy:flashlight:
     material: paper
     data:
@@ -299,13 +271,6 @@ items:
     model:
       type: minecraft:model
       path: elitefantasy:custom/items/fish_destroyed_sand_1
-    behavior:
-      type: furniture_item
-      furniture: elitefantasy:fossil_shell_sand_0
-      rules:
-        ground:
-          rotation: sixteen
-          alignment: center
   elitefantasy:fossil_shell_sand_1:
     material: paper
     data:
@@ -374,7 +339,7 @@ items:
       furniture: elitefantasy:mob_fosil_sand_1
       rules:
         ground:
-          rotation: sixteen
+          rotation: four
           alignment: center
   elitefantasy:mob_fosil_sand_2:
     material: paper
@@ -479,7 +444,7 @@ items:
       furniture: elitefantasy:fossil_shell_stone_0
       rules:
         ground:
-          rotation: sixteen
+          rotation: four
           alignment: center
   elitefantasy:fossil_shell_stone_1:
     material: paper

@@ -1,98 +1,49 @@
 package com.cuzz.rookiearcheology.service;
 
+import net.momirealms.craftengine.bukkit.api.BukkitAdaptor;
 import net.momirealms.craftengine.bukkit.api.CraftEngineFurniture;
 import net.momirealms.craftengine.bukkit.entity.furniture.BukkitFurniture;
-import org.bukkit.Location;
-import org.bukkit.World;
+import net.momirealms.craftengine.core.entity.furniture.Collider;
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.Player;
 import org.bukkit.plugin.java.JavaPlugin;
-
-import java.util.UUID;
+import java.util.*;
 
 public final class FurnitureOperationService {
-    private static final double CLEANUP_RADIUS_XZ = 1.25D;
-    private static final double CLEANUP_RADIUS_Y = 1.5D;
-
     private final JavaPlugin plugin;
-
-    public FurnitureOperationService(JavaPlugin plugin) {
-        this.plugin = plugin;
-    }
-
-    public void runNextTick(Runnable operation) {
-        plugin.getServer().getScheduler().runTask(plugin, operation);
-    }
-
-    public void cleanupOrphanColliders(Location anchor) {
-        Location snapshot = anchor.clone();
-        plugin.getServer().getScheduler().runTaskLater(plugin, () -> cleanup(snapshot, null), 1L);
-    }
-
-    public void removeFurniture(BukkitFurniture furniture, Player player, boolean playSound) {
-        Location anchor = furniture.location().clone();
-        UUID furnitureId = furniture.uuid();
-
-        hideFromTrackedPlayers(furniture);
-        CraftEngineFurniture.remove(furniture, player, false, playSound);
-
-        scheduleRemovalVerification(furniture, anchor, furnitureId, 1L);
-        scheduleRemovalVerification(furniture, anchor, furnitureId, 5L);
-    }
-
-    private void scheduleRemovalVerification(
-            BukkitFurniture furniture,
-            Location anchor,
-            UUID furnitureId,
-            long delay
-    ) {
+    public FurnitureOperationService(JavaPlugin plugin) { this.plugin = plugin; }
+    public void runNextTick(Runnable operation) { plugin.getServer().getScheduler().runTask(plugin, operation); }
+    public boolean setVariant(BukkitFurniture furniture, String variant) {
+        List<Collider> old = List.copyOf(furniture.colliders());
+        if (!furniture.setVariant(variant, true)) return false;
+        furniture.saveIfDirty();
+        // Only retained references known to belong to this furniture may be destroyed.
         plugin.getServer().getScheduler().runTaskLater(plugin, () -> {
-            hideFromTrackedPlayers(furniture);
-            if (furniture.isValid()) {
-                CraftEngineFurniture.remove(furniture, false, false);
-            }
-
-            Entity baseEntity = furniture.getBukkitEntity();
-            if (baseEntity != null && baseEntity.isValid()) {
-                baseEntity.remove();
-            }
-            cleanup(anchor, furnitureId);
-        }, delay);
+            Set<Integer> current = new HashSet<>();
+            furniture.colliders().forEach(c -> current.add(c.entityId()));
+            for (Collider collider : old) if (!current.contains(collider.entityId())) collider.destroy();
+        }, 1);
+        return true;
     }
-
-    private void hideFromTrackedPlayers(BukkitFurniture furniture) {
-        for (net.momirealms.craftengine.core.entity.player.Player trackedPlayer : furniture.trackedBy()) {
-            furniture.hide(trackedPlayer);
+    public boolean removeFurniture(BukkitFurniture furniture, Player player, boolean sound) {
+        if (!furniture.isValid()) return false;
+        List<Collider> owned = List.copyOf(furniture.colliders());
+        Entity anchor = furniture.getBukkitEntity();
+        hide(furniture);
+        boolean removed = CraftEngineFurniture.remove(furniture,
+                player == null ? null : BukkitAdaptor.adapt(player), false, sound);
+        if (!removed) return false;
+        for (long delay : new long[]{1, 5}) {
+            plugin.getServer().getScheduler().runTaskLater(plugin, () -> {
+                hide(furniture);
+                if (furniture.isValid()) CraftEngineFurniture.remove(furniture, false, false);
+                if (anchor != null && anchor.isValid()) anchor.remove();
+                owned.forEach(Collider::destroy);
+            }, delay);
         }
+        return true;
     }
-
-    private void cleanup(Location anchor, UUID removedFurnitureId) {
-        World world = anchor.getWorld();
-        if (world == null || !world.isChunkLoaded(anchor.getBlockX() >> 4, anchor.getBlockZ() >> 4)) {
-            return;
-        }
-
-        int removed = 0;
-        for (Entity entity : world.getNearbyEntities(
-                anchor,
-                CLEANUP_RADIUS_XZ,
-                CLEANUP_RADIUS_Y,
-                CLEANUP_RADIUS_XZ
-        )) {
-            if (!CraftEngineFurniture.isCollisionEntity(entity)) {
-                continue;
-            }
-            BukkitFurniture owner = CraftEngineFurniture.getLoadedFurnitureByCollider(entity);
-            if (owner != null && (removedFurnitureId == null || !removedFurnitureId.equals(owner.uuid()))) {
-                continue;
-            }
-            entity.remove();
-            removed++;
-        }
-
-        if (removed > 0) {
-            plugin.getLogger().warning("Removed " + removed + " orphan CraftEngine furniture collider(s) near "
-                    + world.getName() + " " + anchor.getBlockX() + "," + anchor.getBlockY() + "," + anchor.getBlockZ());
-        }
+    private void hide(BukkitFurniture furniture) {
+        for (var player : furniture.trackedBy()) furniture.hide(player);
     }
 }

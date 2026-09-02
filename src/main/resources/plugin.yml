@@ -1,17 +1,19 @@
 name: RookieArcheology
 version: '${version}'
 main: com.cuzz.rookiearcheology.RookieArcheologyPlugin
-description: CraftEngine-native archaeology progression for Unearth and Discover Vol.1
+description: Native archaeology, fossil restoration and public museums powered by CraftEngine
 api-version: '1.21'
 author: Rookie
 depend:
   - CraftEngine
 commands:
   ra:
-    description: RookieArcheology administration command
-    usage: /ra <reload|debug>
-    permission: rookiearcheology.admin
+    description: Archaeology, restoration, collections and museum management
+    usage: /ra <journal|rewards|claim|museum|site|station|legacy|reload|debug>
 permissions:
   rookiearcheology.admin:
-    description: Allows RookieArcheology reload and debug commands
+    description: Manage archaeology sites, stations, museums and legacy cleanup
     default: op
+  rookiearcheology.use:
+    description: Use archaeology, restoration, collection and museum features
+    default: true

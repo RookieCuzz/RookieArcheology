@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.cuzz.rookiearcheology.storage.EntityRegionIndexTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-08-30T10:39:00.303Z" hostname="XXL" time="0.22">
+  <properties/>
+  <testcase name="emptyEntityHeadersNeverRequestNewChunks()" classname="com.cuzz.rookiearcheology.storage.EntityRegionIndexTest" time="0.087"/>
+  <testcase name="readsOnlyAllocatedEntityChunksIncludingNegativeRegions()" classname="com.cuzz.rookiearcheology.storage.EntityRegionIndexTest" time="0.096"/>
+  <testcase name="truncatedHeadersFailWithoutWritingRegionData()" classname="com.cuzz.rookiearcheology.storage.EntityRegionIndexTest" time="0.033"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,90 @@
+{
+  "tag": "fnpr68",
+  "base": 704,
+  "y": 200,
+  "z": 30,
+  "names": [
+    "RA2Afnpr68",
+    "RA2Bfnpr68"
+  ],
+  "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+  "uuids": [
+    "8d951dc5-33f1-3a5c-b790-5dc136b95e0d",
+    "d195bf96-b21c-309f-8ca1-588e49d76253"
+  ],
+  "sceneReady": true,
+  "nativeRestart": {
+    "p": [
+      709,
+      200,
+      30
+    ],
+    "name": "fnpr68_native_fish",
+    "item": "elitefantasy:fish_destroyed_2",
+    "generation": "e5f640ed-816f-48e6-aab4-38a3024f3073",
+    "material": "suspicious_sand"
+  },
+  "nativeCompleteEvents": 3,
+  "largeRestart": [
+    799,
+    200,
+    30
+  ],
+  "partialRestart": [
+    847,
+    200,
+    30
+  ],
+  "largeEvents": 6,
+  "station": "fnpr68_station",
+  "pendingBeforeRestart": [
+    "b0a1fad0-23c5-464f-9115-d32522b9c37a"
+  ],
+  "rewardEmeralds": 28,
+  "museum": "fnpr68_museum",
+  "museumSnapshot": {
+    "displays": 1,
+    "interactions": 1,
+    "labels": 1
+  },
+  "donation": {
+    "museum": "fnpr68_museum",
+    "artifact": "fish",
+    "player": "8d951dc5-33f1-3a5c-b790-5dc136b95e0d",
+    "name": "RA2Afnpr68",
+    "created": 1788085705298,
+    "tx": "38f780f3-4837-45bd-a04f-5e7eb5d7cc69",
+    "status": "COMMITTED"
+  },
+  "legacyStatus": "running=false chunks=1530/1530 removed=17 failures=0",
+  "legacyAudit": [
+    "[18:07:42] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fish_destroyed_sand_6 uuid=2a43ad67-9441-4b15-8350-ab1ff1bc4a0f world=world xyz=12.5,101.0,3.5",
+    "[18:07:42] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fish_destroyed_sand_1 uuid=1af18b2f-a50f-48d1-9e3c-b59997a661e3 world=world xyz=6.5,101.0,3.5",
+    "[18:07:42] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fossil_shell_stone_0 uuid=42371801-fc53-4405-b77f-336cf844f89c world=world xyz=36.5,101.0,3.5",
+    "[18:07:42] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fossil_shell_sand_0 uuid=5b1e0bba-a10f-4bc7-919a-666700a6c7ac world=world xyz=30.5,101.0,3.5",
+    "[18:07:42] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:dinosaur_fosil_sand_0 uuid=b4a07efe-a72e-4cc3-a55c-4eb1cff43c17 world=world xyz=18.5,101.0,3.5",
+    "[18:07:42] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:mob_fosil_sand_1 uuid=3bfadff3-5600-4346-8275-78a2e7424829 world=world xyz=24.5,101.0,3.5",
+    "[18:33:48] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fish_destroyed_sand_1 uuid=09c5a2fe-f9ed-4ecc-9b24-5b41627f2803 world=world xyz=843.5,200.0,33.5",
+    "[18:33:48] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fish_destroyed_sand_6 uuid=add45dbd-fedd-4ed0-93bf-e82157058f54 world=world xyz=843.5,200.0,33.5",
+    "[18:33:48] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fossil_shell_sand_0 uuid=dd1f1128-7a97-457f-b4a1-eed3d42b65ef world=world xyz=843.5,200.0,33.5",
+    "[18:33:48] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:dinosaur_fosil_sand_0 uuid=7c869b98-3cee-4b59-a0f5-cb115a852bb6 world=world xyz=843.5,200.0,33.5",
+    "[18:33:48] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:mob_fosil_sand_1 uuid=bffa17ae-8cc0-4d8c-b9a3-d3c9301e7a98 world=world xyz=843.5,200.0,33.5",
+    "[18:33:48] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fossil_shell_stone_0 uuid=b14c1f44-1d91-4b39-ade6-e5c04010a3e8 world=world xyz=843.5,200.0,33.5",
+    "[18:33:48] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fish_destroyed_2 uuid=c4eab720-c5ee-4020-bae6-03cd72dbf2b1 world=world xyz=843.5,200.0,33.5",
+    "[18:33:48] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fish_destroyed_3 uuid=65b97add-abb3-448d-b96b-65798e3cfb4f world=world xyz=843.5,200.0,33.5",
+    "[18:33:48] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fish_destroyed_sand_1 uuid=58040dcc-8c11-4923-98b4-c4365c7e2dac world=world xyz=843.5,200.0,33.5",
+    "[18:33:48] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fish_destroyed_sand_6 uuid=72ca1f31-22f7-46fc-a832-1efd7fad72c4 world=world xyz=843.5,200.0,33.5",
+    "[18:33:48] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fossil_shell_sand_0 uuid=7cbff836-b8f2-4500-b4b6-a95417429416 world=world xyz=843.5,200.0,33.5",
+    "[18:33:48] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:dinosaur_fosil_sand_0 uuid=a1f81012-d4bc-4085-aac4-8ccfb32e8a6f world=world xyz=843.5,200.0,33.5",
+    "[18:33:48] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:mob_fosil_sand_1 uuid=a8cb9ae4-8654-4e08-b4bc-87e56cb26e42 world=world xyz=843.5,200.0,33.5",
+    "[18:33:48] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fossil_shell_stone_0 uuid=199c7514-1276-45c2-841c-56d4ffe23d18 world=world xyz=843.5,200.0,33.5",
+    "[18:33:48] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fish_destroyed_2 uuid=413cbb76-fef4-4c5a-90a3-4844f9f122c2 world=world xyz=843.5,200.0,33.5",
+    "[18:33:48] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fish_destroyed_3 uuid=3ca383c6-4b78-4fdc-ab22-fe8525778c71 world=world xyz=843.5,200.0,33.5",
+    "[18:33:50] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fish_destroyed_3 uuid=93abc6b7-1f3d-4977-bc03-3fd00e467dae world=world xyz=4800.5,200.0,30.5"
+  ],
+  "preservedDecor": [
+    855,
+    200,
+    30
+  ]
+}

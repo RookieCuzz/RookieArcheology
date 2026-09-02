@@ -1,10 +1,16 @@
 {
   "name": "rookie-archeology-mineflayer-e2e",
-  "version": "1.0.0",
+  "version": "0.2.0",
   "private": true,
   "description": "Mineflayer end-to-end tests for RookieArcheology",
   "license": "UNLICENSED",
   "scripts": {
+    "test:defaults": "node default-config.js",
+    "test:v2": "node v2.js all --new",
+    "test:v2:extra": "node v2.js extra",
+    "test:v2:stop": "node v2.js stop",
+    "test:v2:restart": "node v2.js restart",
+    "test:rotation": "node e2e.js rotation",
     "test:phase1": "node e2e.js phase1",
     "test:phase2": "node e2e.js phase2"
   },

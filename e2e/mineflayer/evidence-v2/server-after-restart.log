@@ -1,0 +1,174 @@
+[18:57:51] [ServerMain/INFO]: [bootstrap] Running Java 21 (Java HotSpot(TM) 64-Bit Server VM 21.0.8+12-LTS-250; Oracle Corporation null) on Windows 11 10.0 (amd64)
+[18:57:51] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.4-232-ver/1.21.4@12d8fe0 (2025-06-09T10:15:42Z) for Minecraft 1.21.4
+[18:57:59] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[18:58:02] [ServerMain/INFO]: [PluginInitializerManager] Initialized 2 plugins
+[18:58:02] [ServerMain/INFO]: [PluginInitializerManager] Paper plugins (1):
+ - CraftEngine (26.8.1)
+[18:58:02] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (1):
+ - RookieArcheology (0.2.0)
+[18:58:27] [ServerMain/INFO]: [CraftEngine] Patching the server...
+[18:59:05] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[18:59:06] [ServerMain/INFO]: [CraftEngine] Initializing registries...
+[18:59:40] [ServerMain/INFO]: Loaded 1370 recipes
+[18:59:40] [ServerMain/INFO]: Loaded 1481 advancements
+[18:59:40] [ServerMain/INFO]: [MCTypeRegistry] Initialising converters for DataConverter...
+[18:59:42] [ServerMain/INFO]: [MCTypeRegistry] Finished initialising converters for DataConverter in 1,590.8ms
+[18:59:42] [Server thread/INFO]: Starting minecraft server version 1.21.4
+[18:59:42] [Server thread/WARN]: ****************************
+[18:59:42] [Server thread/WARN]: YOU ARE RUNNING THIS SERVER AS AN ADMINISTRATIVE OR ROOT USER. THIS IS NOT ADVISED.
+[18:59:42] [Server thread/WARN]: YOU ARE OPENING YOURSELF UP TO POTENTIAL RISKS WHEN DOING THIS.
+[18:59:42] [Server thread/WARN]: FOR MORE INFORMATION, SEE https://madelinemiller.dev/blog/root-minecraft-server/
+[18:59:42] [Server thread/WARN]: ****************************
+[18:59:42] [Server thread/INFO]: Loading properties
+[18:59:43] [Server thread/INFO]: This server is running Paper version 1.21.4-232-ver/1.21.4@12d8fe0 (2025-06-09T10:15:42Z) (Implementing API version 1.21.4-R0.1-SNAPSHOT)
+[18:59:43] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[18:59:43] [Server thread/INFO]: Using 4 threads for Netty based IO
+[18:59:43] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[18:59:44] [Server thread/INFO]: [MoonriseCommon] Paper is using 2 worker threads, 1 I/O threads
+[18:59:44] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using population gen parallelism: true
+[18:59:45] [Server thread/INFO]: Default game type: SURVIVAL
+[18:59:45] [Server thread/INFO]: Generating keypair
+[18:59:45] [Server thread/INFO]: Starting Minecraft server on 127.0.0.1:25570
+[18:59:45] [Server thread/INFO]: Using default channel type
+[18:59:45] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[18:59:45] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[18:59:45] [Server thread/INFO]: [CraftEngine] Loading server plugin CraftEngine v26.8.1
+[18:59:52] [Server thread/INFO]: [RookieArcheology] Loading server plugin RookieArcheology v0.2.0
+[18:59:52] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[18:59:52] [Server thread/INFO]: [CraftEngine] Enabling CraftEngine v26.8.1
+[18:59:55] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[18:59:55] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[18:59:55] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[18:59:55] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[18:59:55] [Server thread/INFO]: Preparing level "world"
+[18:59:57] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[18:59:58] [Server thread/INFO]: Preparing spawn area: 0%
+[18:59:58] [Server thread/INFO]: Preparing spawn area: 0%
+[18:59:58] [Server thread/INFO]: Preparing spawn area: 0%
+[18:59:58] [Server thread/INFO]: Preparing spawn area: 0%
+[18:59:59] [Server thread/INFO]: Preparing spawn area: 4%
+[19:00:01] [Server thread/INFO]: Preparing spawn area: 4%
+[19:00:01] [Server thread/INFO]: Preparing spawn area: 4%
+[19:00:01] [Server thread/INFO]: Preparing spawn area: 4%
+[19:00:01] [Server thread/INFO]: Preparing spawn area: 4%
+[19:00:01] [Server thread/INFO]: Time elapsed: 4452 ms
+[19:00:01] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[19:00:01] [Server thread/INFO]: Preparing spawn area: 0%
+[19:00:02] [Server thread/INFO]: Preparing spawn area: 18%
+[19:00:02] [Server thread/INFO]: Time elapsed: 982 ms
+[19:00:02] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[19:00:02] [Server thread/INFO]: Preparing spawn area: 0%
+[19:00:03] [Server thread/INFO]: Preparing spawn area: 69%
+[19:00:03] [Server thread/INFO]: Time elapsed: 559 ms
+[19:00:03] [Server thread/INFO]: [RookieArcheology] Enabling RookieArcheology v0.2.0
+[19:00:09] [Server thread/INFO]: [RookieArcheology] RookieArcheology 0.2.0 enabled: native archaeology, 3 large fossil families, restoration, journal and public museums.
+[19:00:09] [Server thread/INFO]: [spark] Starting background profiler...
+[19:00:09] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
+[19:00:10] [Server thread/INFO]: Done preparing level "world" (14.902s)
+[19:00:10] [Server thread/INFO]: Running delayed init tasks
+[19:00:13] [Server thread/INFO]: [CraftEngine] 已加载的包：rookie_archeology。默认命名空间：elitefantasy
+[19:00:14] [craft-engine-common-worker-0/INFO]: [CraftEngine] 已加载attribute rules，耗时0.01毫秒（-1）
+[19:00:14] [craft-engine-common-worker-2/INFO]: [CraftEngine] 已加载items，耗时641.80毫秒（70）
+[19:00:16] [craft-engine-common-worker-2/INFO]: [CraftEngine] 已加载furniture，耗时1612.99毫秒（35）
+[19:00:19] [Server thread/INFO]: [RookieArcheology] Validated CE content: 3 large sites, 5 artifacts.
+[19:00:19] [Server thread/INFO]: Done (152.285s)! For help, type "help"
+[19:00:19] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 8615ms or 172 ticks behind
+[19:00:20] [Server thread/INFO]: [RookieArcheology] Validated CE content: 3 large sites, 5 artifacts.
+[19:02:57] [User Authenticator #0/INFO]: UUID of player RookieE2E is e118b01e-dd52-33f9-8d64-eecf4d1fb526
+[19:02:59] [Server thread/INFO]: RookieE2E joined the game
+[19:03:00] [Server thread/INFO]: RookieE2E[/127.0.0.1:62774] logged in with entity id 158 at ([world]1.5, 112.0, -6.5)
+[19:03:03] [User Authenticator #0/INFO]: UUID of player RA2Afoit6e is a4dbd9c6-c0a0-362f-8426-3b40d9662d1d
+[19:03:05] [Server thread/INFO]: RA2Afoit6e joined the game
+[19:03:06] [Server thread/INFO]: RA2Afoit6e[/127.0.0.1:62790] logged in with entity id 239 at ([world]896.5, 200.0, 27.5)
+[19:03:06] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2823ms or 56 ticks behind
+[19:03:22] [User Authenticator #0/INFO]: UUID of player RA2Bfoit6e is 94f5c9c3-6a5f-3901-b57e-f8f0a6e69625
+[19:03:28] [Server thread/INFO]: RA2Bfoit6e joined the game
+[19:03:28] [Server thread/INFO]: RA2Bfoit6e[/127.0.0.1:62826] logged in with entity id 635 at ([world]1001.5, 200.0, 27.5)
+[19:03:40] [Server thread/INFO]: RookieE2E issued server command: /op RA2Afoit6e
+[19:03:40] [Server thread/INFO]: RookieE2E issued server command: /op RA2Bfoit6e
+[19:03:40] [Server thread/INFO]: RookieE2E issued server command: /gamerule keepInventory true
+[19:03:40] [Server thread/INFO]: [RookieE2E: Gamerule keepInventory is now set to: true]
+[19:03:41] [Server thread/INFO]: RookieE2E issued server command: /gamerule doImmediateRespawn true
+[19:03:41] [Server thread/INFO]: [RookieE2E: Gamerule doImmediateRespawn is now set to: true]
+[19:03:41] [Server thread/INFO]: RookieE2E issued server command: /gamerule doDaylightCycle false
+[19:03:41] [Server thread/INFO]: [RookieE2E: Gamerule doDaylightCycle is now set to: false]
+[19:03:41] [Server thread/INFO]: RookieE2E issued server command: /time set day
+[19:03:41] [Server thread/INFO]: [RookieE2E: Set the time to 1000]
+[19:03:41] [Server thread/INFO]: RookieE2E issued server command: /gamemode creative RookieE2E
+[19:03:42] [Server thread/INFO]: RookieE2E issued server command: /gamemode survival RA2Afoit6e
+[19:03:42] [Server thread/INFO]: RookieE2E issued server command: /gamemode survival RA2Bfoit6e
+[19:03:42] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 896.5 200 27.5 0 12
+[19:03:42] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 896.500000, 200.000000, 27.500000]
+[19:03:43] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Bfoit6e 899.5 200 27.5 0 12
+[19:03:43] [Server thread/INFO]: [RookieE2E: Teleported RA2Bfoit6e to 899.500000, 200.000000, 27.500000]
+[19:03:44] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 901.5 200 27.5 0 12
+[19:03:44] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 901.500000, 200.000000, 27.500000]
+[19:03:45] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[19:03:45] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1039.5 200 27.5 0 12
+[19:03:45] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1039.500000, 200.000000, 27.500000]
+[19:03:46] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[19:03:47] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 991.5 200 27.5 0 12
+[19:03:47] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 991.500000, 200.000000, 27.500000]
+[19:03:48] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[19:03:49] [Server thread/INFO]: RA2Afoit6e issued server command: /ra claim all
+[19:03:49] [Server thread/INFO]: RA2Afoit6e issued server command: /ra claim all
+[19:03:50] [Server thread/INFO]: RA2Afoit6e issued server command: /ra rewards
+[19:03:52] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1019.5 200 27.5 0 12
+[19:03:52] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1019.500000, 200.000000, 27.500000]
+[19:03:54] [Server thread/INFO]: RA2Bfoit6e issued server command: /ra claim all
+[19:03:54] [Server thread/INFO]: RookieE2E issued server command: /tp RA2Afoit6e 1039.5 200 27.5 0 12
+[19:03:54] [Server thread/INFO]: [RookieE2E: Teleported RA2Afoit6e to 1039.500000, 200.000000, 27.500000]
+[19:03:55] [Server thread/INFO]: RookieE2E issued server command: /ce item give RA2Afoit6e elitefantasy:copper_shovel 1
+[19:03:57] [Server thread/INFO]: RA2Afoit6e issued server command: /ra debug
+[19:03:57] [Server thread/INFO]: RookieE2E issued server command: /ce reload pack
+[19:03:57] [craft-engine-common-worker-8/INFO]: [CraftEngine] 正在生成资源包…
+[19:03:58] [craft-engine-common-worker-8/INFO]: [CraftEngine] 资源包生成完成，耗时893毫秒
+[19:03:58] [craft-engine-common-worker-8/INFO]: [CraftEngine] 正在验证资源包…（进度：1/2 | 资源包格式：46~72 | 叠加资源包：[]）
+[19:03:58] [craft-engine-common-worker-8/INFO]: [CraftEngine] 正在验证资源包…（进度：2/2 | 资源包格式：73~88 | 叠加资源包：[]）
+[19:03:59] [craft-engine-common-worker-8/INFO]: [CraftEngine] 资源包验证完成，耗时635毫秒
+[19:03:59] [craft-engine-common-worker-8/INFO]: [CraftEngine] 正在压缩资源包…（如果启用了混淆功能，此过程可能会比较慢）
+[19:03:59] [Server thread/INFO]: RookieE2E lost connection: Disconnected
+[19:03:59] [Server thread/INFO]: RookieE2E left the game
+[19:03:59] [Server thread/INFO]: RA2Afoit6e lost connection: Disconnected
+[19:03:59] [Server thread/INFO]: RA2Afoit6e left the game
+[19:03:59] [Server thread/INFO]: RA2Bfoit6e lost connection: Disconnected
+[19:03:59] [Server thread/INFO]: RA2Bfoit6e left the game
+[19:04:00] [craft-engine-common-worker-8/INFO]: [CraftEngine] 资源包压缩完成，耗时1469毫秒
+[19:04:00] [craft-engine-common-worker-8/INFO]: [CraftEngine] 正在上传资源包…
+[19:04:00] [craft-engine-common-worker-5/INFO]: [CraftEngine] 资源包上传成功，耗时63毫秒
+[19:06:09] [Server thread/INFO]: Stopping the server
+[19:06:09] [Server thread/INFO]: Stopping server
+[19:06:09] [Server thread/INFO]: [RookieArcheology] Disabling RookieArcheology v0.2.0
+[19:06:09] [Server thread/INFO]: [CraftEngine] Disabling CraftEngine before other plugins are unloaded.
+[19:06:10] [Server thread/INFO]: [CraftEngine] Disabling CraftEngine v26.8.1
+[19:06:10] [Server thread/INFO]: Saving players
+[19:06:10] [Server thread/INFO]: Saving worlds
+[19:06:10] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[19:06:10] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world'
+[19:06:10] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world'
+[19:06:10] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world'
+[19:06:16] [Server thread/INFO]: [ChunkHolderManager] Saved 1255 block chunks, 1307 entity chunks, 0 poi chunks in world 'world' in 5.86s
+[19:06:16] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world'
+[19:06:16] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world'
+[19:06:16] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
+[19:06:16] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_nether'
+[19:06:16] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_nether'
+[19:06:16] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_nether'
+[19:06:16] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 1 entity chunks, 0 poi chunks in world 'world_nether' in 0.02s
+[19:06:16] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_nether'
+[19:06:16] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_nether'
+[19:06:16] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_the_end]'/minecraft:the_end
+[19:06:16] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_the_end'
+[19:06:16] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_the_end'
+[19:06:16] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_the_end'
+[19:06:16] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 10 entity chunks, 0 poi chunks in world 'world_the_end' in 0.03s
+[19:06:16] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_the_end'
+[19:06:16] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_the_end'
+[19:06:16] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[19:06:16] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[19:06:16] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[19:06:16] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[19:06:16] [Server thread/INFO]: Waiting for I/O tasks to complete...
+[19:06:16] [Server thread/INFO]: All I/O tasks to complete
+[19:06:16] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[19:06:16] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...

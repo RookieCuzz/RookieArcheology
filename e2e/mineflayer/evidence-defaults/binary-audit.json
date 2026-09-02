@@ -1,0 +1,55 @@
+{
+  "currentJarSha256": "73e0ac1947ec2ad962b640dc37a5396008275c126f39d59a0d87e8a732adc700",
+  "baselineJarSha256": "d9a1e71052dbb248a0503a9d1117984106df3c9ac7f38303ffb03cc093b6439a",
+  "changedEntries": [
+    "config.yml"
+  ],
+  "removedEntries": [],
+  "classFiles": 52,
+  "unitSuites": [
+    {
+      "name": "com.cuzz.rookiearcheology.ContentDefinitionsTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.cuzz.rookiearcheology.NativeCompletionGateTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.cuzz.rookiearcheology.PackConsistencyTest",
+      "tests": 15,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.cuzz.rookiearcheology.service.CooldownServiceTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.cuzz.rookiearcheology.storage.EntityRegionIndexTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.cuzz.rookiearcheology.storage.RookieStorageTest",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "totalTests": 38.0,
+  "sourceConfigSha256": "2f1454396b6d51c9038a843d642e728dce0d913765aa23dffbf585ade526ecd2"
+}

@@ -1,0 +1,83 @@
+{
+  "tag": "foit6e",
+  "base": 896,
+  "y": 200,
+  "z": 30,
+  "names": [
+    "RA2Afoit6e",
+    "RA2Bfoit6e"
+  ],
+  "jarHash": "d9a1e71052dbb248a0503a9d1117984106df3c9ac7f38303ffb03cc093b6439a",
+  "uuids": [
+    "a4dbd9c6-c0a0-362f-8426-3b40d9662d1d",
+    "94f5c9c3-6a5f-3901-b57e-f8f0a6e69625"
+  ],
+  "sceneReady": true,
+  "nativeRestart": {
+    "p": [
+      901,
+      200,
+      30
+    ],
+    "name": "foit6e_native_fish",
+    "item": "elitefantasy:fish_destroyed_3",
+    "generation": "eed8c2e6-3c8c-4922-ad7e-2a31d251a3c3",
+    "material": "suspicious_sand"
+  },
+  "nativeCompleteEvents": 3,
+  "largeRestart": [
+    991,
+    200,
+    30
+  ],
+  "partialRestart": [
+    1039,
+    200,
+    30
+  ],
+  "largeEvents": 6,
+  "station": "foit6e_station",
+  "pendingBeforeRestart": [
+    "352d7327-d774-4ae3-969a-ba5c28fceedb"
+  ],
+  "progressBeforeRestart": 9,
+  "rewardEmeralds": 28,
+  "museum": "foit6e_museum",
+  "museumSnapshot": {
+    "displays": 1,
+    "interactions": 1,
+    "labels": 1
+  },
+  "donation": {
+    "museum": "foit6e_museum",
+    "artifact": "fish",
+    "player": "a4dbd9c6-c0a0-362f-8426-3b40d9662d1d",
+    "name": "RA2Afoit6e",
+    "created": 1788086685801,
+    "tx": "39709338-2f88-400f-834d-cd82048fdf06",
+    "status": "COMMITTED"
+  },
+  "legacyStatus": "running=true chunks=1530/1539 removed=9 failures=0\n旧实例清理完成：running=false chunks=1539/1539 removed=9 failures=0",
+  "legacyAudit": [
+    "[18:46:55] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fish_destroyed_sand_1 uuid=08afbda0-7b91-43ff-998d-4b43c87ce31c world=world xyz=1035.5,200.0,33.5",
+    "[18:46:55] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fish_destroyed_sand_6 uuid=7a609b75-8d12-4ff3-abe6-1f8e344da8b6 world=world xyz=1035.5,200.0,33.5",
+    "[18:46:55] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fossil_shell_sand_0 uuid=4a96d4dc-a451-4573-bd9e-cb61d3d6cbbe world=world xyz=1035.5,200.0,33.5",
+    "[18:46:55] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:dinosaur_fosil_sand_0 uuid=e7b017b2-0845-4b43-b5f9-8ff48796fcd7 world=world xyz=1035.5,200.0,33.5",
+    "[18:46:55] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:mob_fosil_sand_1 uuid=f68e3728-037e-483c-b3bf-32c0076dbab1 world=world xyz=1035.5,200.0,33.5",
+    "[18:46:55] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fossil_shell_stone_0 uuid=96f7627c-8a09-4e80-9707-351ee33c3728 world=world xyz=1035.5,200.0,33.5",
+    "[18:46:55] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fish_destroyed_2 uuid=78756dbe-1473-47f5-8350-02c1810c3590 world=world xyz=1035.5,200.0,33.5",
+    "[18:46:55] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fish_destroyed_3 uuid=fa97b58d-61f0-405b-a079-851fc5925314 world=world xyz=1035.5,200.0,33.5",
+    "[18:48:19] [Server thread/INFO]: [RookieArcheology] LEGACY_PURGE removed id=elitefantasy:fish_destroyed_3 uuid=3fea4a94-478e-42be-9a39-03d010814bca world=world xyz=4992.5,200.0,30.5"
+  ],
+  "preservedDecor": [
+    1047,
+    200,
+    30
+  ],
+  "shutdownEscrow": {
+    "parts": 1,
+    "brushes": 1,
+    "session": "4619c6b5-71e9-495a-b813-437e6c61fb03"
+  },
+  "restartVerifiedAt": "2026-08-30T11:03:59.374Z"
+}

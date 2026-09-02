@@ -1,0 +1,2348 @@
+{
+  "version": "0.2.0",
+  "started": "2026-08-30T10:18:43.280Z",
+  "environment": {
+    "paper": "1.21.4-232",
+    "craftengine": "26.8.1",
+    "mineflayer": "4.38.0",
+    "node": "v22.17.0"
+  },
+  "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+  "checks": [
+    {
+      "phase": "native",
+      "name": "bounded test platform chunks loaded",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "messages": [
+          "Successfully filled  block(s)"
+        ]
+      }
+    },
+    {
+      "phase": "native",
+      "name": "register native native_fish",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "messages": [
+          "已创建原版考古点：fnpr68_native_fish"
+        ],
+        "info": "Native: fnpr68_native_fish\nPool: fish Generation: 06e45232-ba2b-4f9a-afc3-3ff60e23aed1 Exhausted: false\nItem: elitefantasy:fish_destroyed_3\nDusted: 0/3\nTool: minecraft:brush / CE brush; vanilla brushing cooldown"
+      }
+    },
+    {
+      "phase": "native",
+      "name": "preburied native CE item native_fish",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "item": "elitefantasy:fish_destroyed_3",
+        "generation": "06e45232-ba2b-4f9a-afc3-3ff60e23aed1"
+      }
+    },
+    {
+      "phase": "native",
+      "name": "held item RA2Afnpr68 minecraft:brush",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "native",
+      "name": "real continuous vanilla brush advances dusted",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "dusted": "2"
+      }
+    },
+    {
+      "phase": "native",
+      "name": "vanilla partial brushing decays after release",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "properties": {
+          "dusted": "0"
+        }
+      }
+    },
+    {
+      "phase": "native",
+      "name": "partial brush/reload never rerolls buried item",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "pausedInfo": "Native: fnpr68_native_fish\nPool: fish Generation: 06e45232-ba2b-4f9a-afc3-3ff60e23aed1 Exhausted: false\nItem: elitefantasy:fish_destroyed_3\nDusted: 2/3\nTool: minecraft:brush / CE brush; vanilla brushing cooldown",
+        "reloadInfo": "Native: fnpr68_native_fish\nPool: fish Generation: 06e45232-ba2b-4f9a-afc3-3ff60e23aed1 Exhausted: false\nItem: elitefantasy:fish_destroyed_3\nDusted: 0/3\nTool: minecraft:brush / CE brush; vanilla brushing cooldown"
+      }
+    },
+    {
+      "phase": "native",
+      "name": "native fish excavation leaves real sand",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "native",
+      "name": "vanilla excavation emits exactly one CE item",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "found": [
+          {
+            "entityId": 671,
+            "ce": "elitefantasy:fish_destroyed_3",
+            "count": 1,
+            "type": "paper"
+          }
+        ]
+      }
+    },
+    {
+      "phase": "native",
+      "name": "vanilla brush pays one durability on completion",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "native",
+      "name": "native completion recorded once",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "events": [
+          {
+            "item": "elitefantasy:fish_destroyed_3",
+            "action": "excavate"
+          }
+        ]
+      }
+    },
+    {
+      "phase": "native",
+      "name": "reset refuses overwriting another building",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "refused": [
+          "原位置被其他方块或家具占用，拒绝覆盖：fnpr68_native_fish"
+        ]
+      }
+    },
+    {
+      "phase": "native",
+      "name": "reset accepts air and chooses a new saved generation",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "native",
+      "name": "register native native_shell",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "messages": [
+          "已创建原版考古点：fnpr68_native_shell"
+        ],
+        "info": "Native: fnpr68_native_shell\nPool: shell Generation: ad2c7af3-2aaf-4f90-97c0-bbee44bd3d44 Exhausted: false\nItem: elitefantasy:fossil_shell_1\nDusted: 0/3\nTool: minecraft:brush / CE brush; vanilla brushing cooldown"
+      }
+    },
+    {
+      "phase": "native",
+      "name": "preburied native CE item native_shell",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "item": "elitefantasy:fossil_shell_1",
+        "generation": "ad2c7af3-2aaf-4f90-97c0-bbee44bd3d44"
+      }
+    },
+    {
+      "phase": "native",
+      "name": "held item RA2Afnpr68 big_brush",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "native",
+      "name": "CE big brush uses vanilla suspicious gravel",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "native",
+      "name": "CE big brush native durability once",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "native",
+      "name": "shell pool has exactly one correct item",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "native",
+      "name": "native full shell unlocks personal journal",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "native",
+      "name": "register native native_bone",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "messages": [
+          "已创建原版考古点：fnpr68_native_bone"
+        ],
+        "info": "Native: fnpr68_native_bone\nPool: shell Generation: 9d077e8e-f152-45a2-b4b9-708073bed8d8 Exhausted: false\nItem: elitefantasy:fossil_shell_1\nDusted: 0/3\nTool: minecraft:brush / CE brush; vanilla brushing cooldown"
+      }
+    },
+    {
+      "phase": "native",
+      "name": "preburied native CE item native_bone",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "item": "elitefantasy:fossil_shell_1",
+        "generation": "9d077e8e-f152-45a2-b4b9-708073bed8d8"
+      }
+    },
+    {
+      "phase": "native",
+      "name": "held item RA2Afnpr68 brush_bone",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "native",
+      "name": "CE bone brush uses native brushing and durability",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "native",
+      "name": "unregistered vanilla archaeology unchanged and unrecorded",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "native",
+      "name": "register native native_broken",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "messages": [
+          "已创建原版考古点：fnpr68_native_broken"
+        ],
+        "info": "Native: fnpr68_native_broken\nPool: fish Generation: ccac98eb-f9fe-41f0-a3da-77131053a5f3 Exhausted: false\nItem: elitefantasy:fish_destroyed_2\nDusted: 0/3\nTool: minecraft:brush / CE brush; vanilla brushing cooldown"
+      }
+    },
+    {
+      "phase": "native",
+      "name": "preburied native CE item native_broken",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "item": "elitefantasy:fish_destroyed_2",
+        "generation": "ccac98eb-f9fe-41f0-a3da-77131053a5f3"
+      }
+    },
+    {
+      "phase": "native",
+      "name": "held item RA2Afnpr68 copper_shovel",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "native",
+      "name": "breaking suspicious block is not successful archaeology",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "native",
+      "name": "register native native_fall",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "messages": [
+          "已创建原版考古点：fnpr68_native_fall"
+        ],
+        "info": "Native: fnpr68_native_fall\nPool: fish Generation: ddbb9919-d16c-47f7-89d3-dc0b76ca0375 Exhausted: false\nItem: elitefantasy:fish_destroyed_3\nDusted: 0/3\nTool: minecraft:brush / CE brush; vanilla brushing cooldown"
+      }
+    },
+    {
+      "phase": "native",
+      "name": "preburied native CE item native_fall",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "item": "elitefantasy:fish_destroyed_3",
+        "generation": "ddbb9919-d16c-47f7-89d3-dc0b76ca0375"
+      }
+    },
+    {
+      "phase": "native",
+      "name": "falling suspicious block is not successful archaeology",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 dinosaur_fosil_sand_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "four-direction furniture dinosaur_fosil_sand_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "inputYaw": 225.00000000004198,
+        "visuals": [
+          {
+            "ce": "elitefantasy:dinosaur_fosil_sand_0",
+            "yaw": 0,
+            "position": {
+              "x": 759.5,
+              "y": 200.5,
+              "z": 30.5
+            }
+          },
+          {
+            "ce": null,
+            "yaw": 0,
+            "position": {
+              "x": 759.5,
+              "y": 200,
+              "z": 30.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "phase": "large",
+      "name": "new persistent version mark dinosaur_fosil_sand_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:dinosaur_fosil_sand_0\nVariant: ground\nInstance-v2: true\nStage: 1/3\nHits: 0/2\nTools: [elitefantasy:copper_shovel]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 brush_bone",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "wrong tool neither advances nor damages dinosaur_fosil_sand_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 copper_shovel",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "dinosaur_fosil_sand_0 operation 1 costs exactly one durability despite double packet",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "dinosaur_fosil_sand_0 operation 1 expected stage",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:dinosaur_fosil_sand_0\nVariant: ground\nInstance-v2: true\nStage: 1/3\nHits: 1/2\nTools: [elitefantasy:copper_shovel]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "configured per-model operation count is independent of visual stages",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 copper_shovel",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "dinosaur_fosil_sand_0 operation 2 costs exactly one durability despite double packet",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "dinosaur_fosil_sand_0 operation 2 expected stage",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:dinosaur_fosil_sand_0\nVariant: stage_1\nInstance-v2: true\nStage: 2/3\nHits: 0/1\nTools: [elitefantasy:big_brush]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 big_brush",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "dinosaur_fosil_sand_0 operation 3 costs exactly one durability despite double packet",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "dinosaur_fosil_sand_0 operation 3 expected stage",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:dinosaur_fosil_sand_0\nVariant: stage_2\nInstance-v2: true\nStage: 3/3\nHits: 0/1\nTools: [elitefantasy:brush_bone]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 brush_bone",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "dinosaur_fosil_sand_0 operation 4 costs exactly one durability despite double packet",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "complete removal has no collider/display/barrier dinosaur_fosil_sand_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "one final large-fossil drop dinosaur_fosil_sand_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "drops": [
+          {
+            "entityId": 941,
+            "ce": "elitefantasy:dinosaur_fosil_1",
+            "count": 1,
+            "type": "paper"
+          }
+        ]
+      }
+    },
+    {
+      "phase": "large",
+      "name": "large fossil final player credited once dinosaur_fosil_sand_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 mob_fosil_sand_1",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "four-direction furniture mob_fosil_sand_1",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "inputYaw": 225.00000000004198,
+        "visuals": [
+          {
+            "ce": "elitefantasy:mob_fosil_sand_1",
+            "yaw": 0,
+            "position": {
+              "x": 767.5,
+              "y": 200.5,
+              "z": 30.5
+            }
+          },
+          {
+            "ce": null,
+            "yaw": 0,
+            "position": {
+              "x": 767.5,
+              "y": 200,
+              "z": 30.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "phase": "large",
+      "name": "new persistent version mark mob_fosil_sand_1",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:mob_fosil_sand_1\nVariant: ground\nInstance-v2: true\nStage: 1/3\nHits: 0/1\nTools: [elitefantasy:copper_shovel]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 brush_bone",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "wrong tool neither advances nor damages mob_fosil_sand_1",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 copper_shovel",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "mob_fosil_sand_1 operation 1 costs exactly one durability despite double packet",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "mob_fosil_sand_1 operation 1 expected stage",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:mob_fosil_sand_1\nVariant: stage_1\nInstance-v2: true\nStage: 2/3\nHits: 0/1\nTools: [elitefantasy:big_brush]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 big_brush",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "mob_fosil_sand_1 operation 2 costs exactly one durability despite double packet",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "mob_fosil_sand_1 operation 2 expected stage",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:mob_fosil_sand_1\nVariant: stage_2\nInstance-v2: true\nStage: 3/3\nHits: 0/1\nTools: [elitefantasy:brush_bone]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 brush_bone",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "mob_fosil_sand_1 operation 3 costs exactly one durability despite double packet",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "complete removal has no collider/display/barrier mob_fosil_sand_1",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "one final large-fossil drop mob_fosil_sand_1",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "drops": [
+          {
+            "entityId": 963,
+            "ce": "elitefantasy:mob_fosil_1",
+            "count": 1,
+            "type": "paper"
+          }
+        ]
+      }
+    },
+    {
+      "phase": "large",
+      "name": "large fossil final player credited once mob_fosil_sand_1",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 fossil_shell_stone_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "four-direction furniture fossil_shell_stone_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "inputYaw": 225.00000000004198,
+        "visuals": [
+          {
+            "ce": "elitefantasy:fossil_shell_stone_0",
+            "yaw": 0,
+            "position": {
+              "x": 775.5,
+              "y": 200.5,
+              "z": 30.5
+            }
+          },
+          {
+            "ce": null,
+            "yaw": 0,
+            "position": {
+              "x": 775.5,
+              "y": 200,
+              "z": 30.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "phase": "large",
+      "name": "new persistent version mark fossil_shell_stone_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:fossil_shell_stone_0\nVariant: ground\nInstance-v2: true\nStage: 1/16\nHits: 0/1\nTools: [elitefantasy:archeology_pickaxe]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 brush_bone",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "wrong tool neither advances nor damages fossil_shell_stone_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 archeology_pickaxe",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 1 costs exactly one durability despite double packet",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 1 expected stage",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:fossil_shell_stone_0\nVariant: stage_1\nInstance-v2: true\nStage: 2/16\nHits: 0/1\nTools: [elitefantasy:archeology_pickaxe]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 archeology_pickaxe",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 2 costs exactly one durability despite double packet",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 2 expected stage",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:fossil_shell_stone_0\nVariant: stage_2\nInstance-v2: true\nStage: 3/16\nHits: 0/1\nTools: [elitefantasy:archeology_pickaxe]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 archeology_pickaxe",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 3 costs exactly one durability despite double packet",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 3 expected stage",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:fossil_shell_stone_0\nVariant: stage_3\nInstance-v2: true\nStage: 4/16\nHits: 0/1\nTools: [elitefantasy:archeology_pickaxe]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 archeology_pickaxe",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 4 costs exactly one durability despite double packet",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 4 expected stage",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:fossil_shell_stone_0\nVariant: stage_4\nInstance-v2: true\nStage: 5/16\nHits: 0/1\nTools: [elitefantasy:archeology_pickaxe]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 archeology_pickaxe",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 5 costs exactly one durability despite double packet",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 5 expected stage",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:fossil_shell_stone_0\nVariant: stage_5\nInstance-v2: true\nStage: 6/16\nHits: 0/1\nTools: [elitefantasy:archeology_pickaxe]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 archeology_pickaxe",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 6 costs exactly one durability despite double packet",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 6 expected stage",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:fossil_shell_stone_0\nVariant: stage_6\nInstance-v2: true\nStage: 7/16\nHits: 0/1\nTools: [elitefantasy:archeology_pickaxe]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 archeology_pickaxe",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 7 costs exactly one durability despite double packet",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 7 expected stage",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:fossil_shell_stone_0\nVariant: stage_7\nInstance-v2: true\nStage: 8/16\nHits: 0/1\nTools: [elitefantasy:archeology_pickaxe]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 archeology_pickaxe",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 8 costs exactly one durability despite double packet",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 8 expected stage",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:fossil_shell_stone_0\nVariant: stage_8\nInstance-v2: true\nStage: 9/16\nHits: 0/1\nTools: [elitefantasy:archeology_pickaxe]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 archeology_pickaxe",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 9 costs exactly one durability despite double packet",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 9 expected stage",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:fossil_shell_stone_0\nVariant: stage_9\nInstance-v2: true\nStage: 10/16\nHits: 0/1\nTools: [elitefantasy:archeology_pickaxe]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 archeology_pickaxe",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 10 costs exactly one durability despite double packet",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 10 expected stage",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:fossil_shell_stone_0\nVariant: stage_10\nInstance-v2: true\nStage: 11/16\nHits: 0/1\nTools: [elitefantasy:archeology_pickaxe]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 archeology_pickaxe",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 11 costs exactly one durability despite double packet",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 11 expected stage",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:fossil_shell_stone_0\nVariant: stage_11\nInstance-v2: true\nStage: 12/16\nHits: 0/1\nTools: [elitefantasy:archeology_pickaxe]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 archeology_pickaxe",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 12 costs exactly one durability despite double packet",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 12 expected stage",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:fossil_shell_stone_0\nVariant: stage_12\nInstance-v2: true\nStage: 13/16\nHits: 0/1\nTools: [elitefantasy:big_brush]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 big_brush",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 13 costs exactly one durability despite double packet",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 13 expected stage",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:fossil_shell_stone_0\nVariant: stage_13\nInstance-v2: true\nStage: 14/16\nHits: 0/1\nTools: [elitefantasy:big_brush]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 big_brush",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 14 costs exactly one durability despite double packet",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 14 expected stage",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:fossil_shell_stone_0\nVariant: stage_14\nInstance-v2: true\nStage: 15/16\nHits: 0/1\nTools: [elitefantasy:big_brush]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 big_brush",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 15 costs exactly one durability despite double packet",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 15 expected stage",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:fossil_shell_stone_0\nVariant: stage_15\nInstance-v2: true\nStage: 16/16\nHits: 0/1\nTools: [elitefantasy:brush_bone]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 brush_bone",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "fossil_shell_stone_0 operation 16 costs exactly one durability despite double packet",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "complete removal has no collider/display/barrier fossil_shell_stone_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "one final large-fossil drop fossil_shell_stone_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "drops": [
+          {
+            "entityId": 1103,
+            "ce": "elitefantasy:fossil_shell_2",
+            "count": 1,
+            "type": "paper"
+          }
+        ]
+      }
+    },
+    {
+      "phase": "large",
+      "name": "large fossil final player credited once fossil_shell_stone_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 mob_fosil_sand_1",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "four-direction furniture mob_fosil_sand_1",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "inputYaw": 225.00000000004198,
+        "visuals": [
+          {
+            "ce": "elitefantasy:mob_fosil_sand_1",
+            "yaw": 0,
+            "position": {
+              "x": 783.5,
+              "y": 200.5,
+              "z": 30.5
+            }
+          },
+          {
+            "ce": null,
+            "yaw": 0,
+            "position": {
+              "x": 783.5,
+              "y": 200,
+              "z": 30.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "phase": "large",
+      "name": "new persistent version mark mob_fosil_sand_1",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:mob_fosil_sand_1\nVariant: ground\nInstance-v2: true\nStage: 1/3\nHits: 0/1\nTools: [elitefantasy:copper_shovel]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 archeology_pickaxe",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "sneak wrong tool dismantles to sand without damage",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 fossil_shell_stone_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "four-direction furniture fossil_shell_stone_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "inputYaw": 225.00000000004198,
+        "visuals": [
+          {
+            "ce": "elitefantasy:fossil_shell_stone_0",
+            "yaw": 0,
+            "position": {
+              "x": 791.5,
+              "y": 200.5,
+              "z": 30.5
+            }
+          },
+          {
+            "ce": null,
+            "yaw": 0,
+            "position": {
+              "x": 791.5,
+              "y": 200,
+              "z": 30.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "phase": "large",
+      "name": "new persistent version mark fossil_shell_stone_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:fossil_shell_stone_0\nVariant: ground\nInstance-v2: true\nStage: 1/16\nHits: 0/1\nTools: [elitefantasy:archeology_pickaxe]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 brush_bone",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "unfinished stone dismantles to stone with colliders removed",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 dinosaur_fosil_sand_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "four-direction furniture dinosaur_fosil_sand_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "inputYaw": 225.00000000004198,
+        "visuals": [
+          {
+            "ce": "elitefantasy:dinosaur_fosil_sand_0",
+            "yaw": 0,
+            "position": {
+              "x": 799.5,
+              "y": 200.5,
+              "z": 30.5
+            }
+          },
+          {
+            "ce": null,
+            "yaw": 0,
+            "position": {
+              "x": 799.5,
+              "y": 200,
+              "z": 30.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "phase": "large",
+      "name": "new persistent version mark dinosaur_fosil_sand_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:dinosaur_fosil_sand_0\nVariant: ground\nInstance-v2: true\nStage: 1/3\nHits: 0/2\nTools: [elitefantasy:copper_shovel]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 copper_shovel",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "switching held slot before deferred action cannot advance for free",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:dinosaur_fosil_sand_0\nVariant: ground\nInstance-v2: true\nStage: 1/3\nHits: 0/2\nTools: [elitefantasy:copper_shovel]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 copper_shovel",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "large fossil partial phase prepared for restart",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "saved": "Furniture: elitefantasy:dinosaur_fosil_sand_0\nVariant: ground\nInstance-v2: true\nStage: 1/3\nHits: 1/2\nTools: [elitefantasy:copper_shovel]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Bfnpr68 copper_shovel",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "furniture-level cooldown serializes two players",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 dinosaur_fosil_sand_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "large",
+      "name": "four-direction furniture dinosaur_fosil_sand_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "inputYaw": 225.00000000004198,
+        "visuals": [
+          {
+            "ce": "elitefantasy:dinosaur_fosil_sand_0",
+            "yaw": 0,
+            "position": {
+              "x": 847.5,
+              "y": 200.5,
+              "z": 30.5
+            }
+          },
+          {
+            "ce": null,
+            "yaw": 0,
+            "position": {
+              "x": 847.5,
+              "y": 200,
+              "z": 30.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "phase": "large",
+      "name": "new persistent version mark dinosaur_fosil_sand_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "info": "Furniture: elitefantasy:dinosaur_fosil_sand_0\nVariant: ground\nInstance-v2: true\nStage: 1/3\nHits: 0/2\nTools: [elitefantasy:copper_shovel]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "large",
+      "name": "held item RA2Afnpr68 copper_shovel",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "register physical restoration table",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "held item RA2Afnpr68 minecraft:stick",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "real bottom-inventory click deposits a component into escrow",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "missing brush cannot consume material or produce output",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "CE cleaned component appears only as output preview",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "menu protection preview-left",
+      "status": "FAIL",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "register physical restoration table",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "held item RA2Afnpr68 minecraft:stick",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "real bottom-inventory click deposits a component into escrow",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "missing brush cannot consume material or produce output",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "CE cleaned component appears only as output preview",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "menu protection preview-left",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "menu protection shift-preview",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "menu protection number-key",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "register physical restoration table",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "held item RA2Afnpr68 minecraft:stick",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "real bottom-inventory click deposits a component into escrow",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "missing brush cannot consume material or produce output",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "CE cleaned component appears only as output preview",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "menu protection preview-left",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "menu protection shift-preview",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "menu protection number-key",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "menu protection double-click",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "menu protection shift-input",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "menu protection drop-input",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "drag packets cannot take or duplicate output preview",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "cleaning one consumes one part and one bone-brush durability",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "cleaned fish part alone does not unlock complete fish",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "full backpack refuses crafting without consuming inputs or durability",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "rapid confirm clicks produce one second component",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "two cleaned parts preview complete fish",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "assembly consumes each part once with no tool or adhesive cost",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "actual two cleanings and assembly advance journal and full fish",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "closing menu returns unconsumed brush exactly once",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "held item RA2Afnpr68 minecraft:stick",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "closing unconfirmed menu refunds exactly the held inputs",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "held item RA2Afnpr68 minecraft:stick",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "death stores menu contents for manual claim, not death drops",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "death pending items can be claimed exactly once",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "acquiring or viewing a traded finished fossil does not unlock rewards",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "held item RA2Bfnpr68 minecraft:stick",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "creative restoration operates for testing without journal or durability",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "held item RA2Bfnpr68 minecraft:stick",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "bought raw parts permit personally performed downstream cleaning",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "held item RA2Afnpr68 minecraft:stick",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "restore",
+      "name": "disconnect closes escrow to one pending delivery with no inventory duplicate",
+      "status": "FAIL",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "pending",
+      "name": "held item RA2Afnpr68 minecraft:stick",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "pending",
+      "name": "full-backpack disconnect stores one pending refund with no inventory duplicate",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "pending": 1,
+        "brushes": 0
+      }
+    },
+    {
+      "phase": "pending",
+      "name": "pending claim with full inventory delivers nothing and stays claimable",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "rewards",
+      "name": "all five complete collections unlocked by actual excavation/assembly",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "unlocks": [
+          "dinosaur",
+          "fish",
+          "mob",
+          "shell_sand",
+          "shell_stone"
+        ]
+      }
+    },
+    {
+      "phase": "rewards",
+      "name": "five first rewards plus collection reward delivered exactly",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "claims": [
+          "first_dinosaur",
+          "first_fish",
+          "first_mob",
+          "first_shell_sand",
+          "first_shell_stone",
+          "series_vol1"
+        ]
+      }
+    },
+    {
+      "phase": "rewards",
+      "name": "repeat reward clicks cannot duplicate rewards",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "rewards",
+      "name": "config reload does not reset stable reward claims",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "rewards",
+      "name": "traded finished fish and part cleaning do not qualify for full-fish reward",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "museum",
+      "name": "register physical public-museum lectern",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "museum",
+      "name": "register collection-specific museum pedestal",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "museum",
+      "name": "remote museum view cannot donate or consume item",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "museum",
+      "name": "held item RA2Afnpr68 minecraft:stick",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "museum",
+      "name": "held item RA2Bfnpr68 minecraft:stick",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "museum",
+      "name": "two simultaneous donors consume exactly one fossil",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "donations": [
+          {
+            "museum": "fnpr68_museum",
+            "artifact": "fish",
+            "player": "8d951dc5-33f1-3a5c-b790-5dc136b95e0d",
+            "name": "RA2Afnpr68",
+            "created": 1788085705298,
+            "tx": "38f780f3-4837-45bd-a04f-5e7eb5d7cc69",
+            "status": "COMMITTED"
+          }
+        ]
+      }
+    },
+    {
+      "phase": "museum",
+      "name": "museum stores permanent real contributor and donation timestamp",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "museum",
+      "name": "duplicate donation does not consume a second item",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "museum",
+      "name": "donation itself never advances personal gameplay rewards",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "museum",
+      "name": "display label contains the saved donor name",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "metadata": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          3,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "type": "string",
+            "value": "完整鱼化石\n捐赠者：RA2Afnpr68"
+          },
+          null,
+          null,
+          null,
+          1
+        ]
+      }
+    },
+    {
+      "phase": "museum",
+      "name": "museum fossil cannot be dismantled or taken as loot",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "museum",
+      "name": "held item RA2Afnpr68 minecraft:diamond_pickaxe",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "museum",
+      "name": "registered pedestal resists player breaking",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "museum",
+      "name": "registered entrance resists player breaking",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "museum",
+      "name": "registered restoration table resists player breaking",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "museum",
+      "name": "disable removes only displays and keeps donation history",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "museum",
+      "name": "re-enable restores one exhibit without duplication",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "museum",
+      "name": "missing display is repaired once with no duplicate labels or furniture",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "museum",
+      "name": "multiple independent public museums can be registered",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy fixture ra2old_fnpr68_0 summoned",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "reply": [
+          "Summoned new Item Display"
+        ]
+      }
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy fixture ra2old_fnpr68_1 summoned",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "reply": [
+          "Summoned new Item Display"
+        ]
+      }
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy fixture ra2old_fnpr68_2 summoned",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "reply": [
+          "Summoned new Item Display"
+        ]
+      }
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy fixture ra2old_fnpr68_3 summoned",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "reply": [
+          "Summoned new Item Display"
+        ]
+      }
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy fixture ra2old_fnpr68_4 summoned",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "reply": [
+          "Summoned new Item Display"
+        ]
+      }
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy fixture ra2old_fnpr68_5 summoned",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "reply": [
+          "Summoned new Item Display"
+        ]
+      }
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy fixture ra2old_fnpr68_6 summoned",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "reply": [
+          "Summoned new Item Display"
+        ]
+      }
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy fixture ra2old_fnpr68_7 summoned",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "reply": [
+          "Summoned new Item Display"
+        ]
+      }
+    },
+    {
+      "phase": "legacy",
+      "name": "held item RA2Afnpr68 fish_clean_1",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "legacy",
+      "name": "four-direction furniture fish_clean_1",
+      "status": "FAIL",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "inputYaw": 225.00000000004198,
+        "visuals": [
+          {
+            "ce": "elitefantasy:fish_clean_1",
+            "yaw": 45,
+            "position": {
+              "x": 839.5,
+              "y": 200.5,
+              "z": 30.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy fixture ra2old_fnpr68_0 summoned",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "reply": [
+          "Summoned new Item Display"
+        ]
+      }
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy fixture ra2old_fnpr68_1 summoned",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "reply": [
+          "Summoned new Item Display"
+        ]
+      }
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy fixture ra2old_fnpr68_2 summoned",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "reply": [
+          "Summoned new Item Display"
+        ]
+      }
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy fixture ra2old_fnpr68_3 summoned",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "reply": [
+          "Summoned new Item Display"
+        ]
+      }
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy fixture ra2old_fnpr68_4 summoned",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "reply": [
+          "Summoned new Item Display"
+        ]
+      }
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy fixture ra2old_fnpr68_5 summoned",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "reply": [
+          "Summoned new Item Display"
+        ]
+      }
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy fixture ra2old_fnpr68_6 summoned",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "reply": [
+          "Summoned new Item Display"
+        ]
+      }
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy fixture ra2old_fnpr68_7 summoned",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "reply": [
+          "Summoned new Item Display"
+        ]
+      }
+    },
+    {
+      "phase": "legacy",
+      "name": "held item RA2Afnpr68 fish_clean_1",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "legacy",
+      "name": "finished/decorative furniture model fish_clean_1",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "inputYaw": 225.00000000004198,
+        "visuals": [
+          {
+            "ce": "elitefantasy:fish_clean_1",
+            "yaw": 45,
+            "position": {
+              "x": 839.5,
+              "y": 200.5,
+              "z": 30.5
+            }
+          },
+          {
+            "ce": "elitefantasy:fish_clean_1",
+            "yaw": 45,
+            "position": {
+              "x": 839.5,
+              "y": 200.5,
+              "z": 30.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "phase": "legacy",
+      "name": "held item RA2Afnpr68 big_lantern_off",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "legacy",
+      "name": "finished/decorative furniture model big_lantern_off",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "inputYaw": 225.00000000004198,
+        "visuals": [
+          {
+            "ce": "elitefantasy:big_lantern_off",
+            "yaw": 45,
+            "position": {
+              "x": 855.5,
+              "y": 200.5,
+              "z": 30.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy fixture ra2far_fnpr68 summoned",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "reply": [
+          "Summoned new Item Display"
+        ]
+      }
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy fixture is actually in an unloaded saved entity chunk before purge",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "legacy",
+      "name": "full legacy purge completes loaded and unloaded fixtures without failure",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "last": "running=false chunks=1530/1530 removed=17 failures=0"
+      }
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy whitelist audit contains fish_destroyed_sand_1",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy whitelist audit contains fish_destroyed_sand_6",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy whitelist audit contains fossil_shell_sand_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy whitelist audit contains dinosaur_fosil_sand_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy whitelist audit contains mob_fosil_sand_1",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy whitelist audit contains fossil_shell_stone_0",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy whitelist audit contains fish_destroyed_2",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "legacy",
+      "name": "legacy whitelist audit contains fish_destroyed_3",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "legacy",
+      "name": "previously unloaded legacy anchor is removed after indexed purge",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "legacy",
+      "name": "new same-ID v2 instance and in-stage progress survive legacy purge",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {
+        "partial": "Furniture: elitefantasy:dinosaur_fosil_sand_0\nVariant: ground\nInstance-v2: true\nStage: 1/3\nHits: 1/2\nTools: [elitefantasy:copper_shovel]\nCooldown: 0 ticks"
+      }
+    },
+    {
+      "phase": "legacy",
+      "name": "completed fossil furniture is not in legacy cleanup scope",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "legacy",
+      "name": "neighboring decoration is not deleted by legacy cleanup",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    },
+    {
+      "phase": "legacy",
+      "name": "existing lantern right-click toggle remains functional",
+      "status": "PASS",
+      "jarHash": "4f9309aea0adcebbe6b866dfacf754d9db538b6174bd575c5e2db773997bfb7b",
+      "details": {}
+    }
+  ],
+  "phases": {
+    "native": {
+      "started": "2026-08-30T10:18:43.282Z",
+      "status": "PASS",
+      "finished": "2026-08-30T10:19:50.958Z"
+    },
+    "large": {
+      "started": "2026-08-30T10:20:41.014Z",
+      "status": "PASS",
+      "finished": "2026-08-30T10:22:04.735Z"
+    },
+    "restore": {
+      "started": "2026-08-30T10:24:59.961Z",
+      "status": "FAIL",
+      "error": "Error: disconnect closes escrow to one pending delivery with no inventory duplicate: {}\n    at check (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\v2.js:47:197)\n    at restoreTests (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\v2.js:344:3)\n    at async main (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\v2.js:462:47)"
+    },
+    "pending": {
+      "started": "2026-08-30T10:27:05.968Z",
+      "status": "PASS",
+      "finished": "2026-08-30T10:27:17.330Z"
+    },
+    "rewards": {
+      "started": "2026-08-30T10:27:59.304Z",
+      "status": "PASS",
+      "finished": "2026-08-30T10:28:11.551Z"
+    },
+    "museum": {
+      "started": "2026-08-30T10:28:13.027Z",
+      "status": "PASS",
+      "finished": "2026-08-30T10:28:51.448Z"
+    },
+    "legacy": {
+      "started": "2026-08-30T10:30:59.853Z",
+      "status": "PASS",
+      "finished": "2026-08-30T10:33:59.363Z"
+    }
+  },
+  "visual": "PENDING: real graphical Minecraft client required"
+}

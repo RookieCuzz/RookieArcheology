@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.cuzz.rookiearcheology.PackConsistencyTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-08-30T10:38:59.460Z" hostname="XXL" time="0.828">
+  <properties/>
+  <testcase name="archaeologySandAndStoneSnapToVanillaBlockRotations()" classname="com.cuzz.rookiearcheology.PackConsistencyTest" time="0.193"/>
+  <testcase name="everyConfiguredModelAndEliteFantasyTextureExists()" classname="com.cuzz.rookiearcheology.PackConsistencyTest" time="0.184"/>
+  <testcase name="everyFurnitureElementAndPlacementBehaviorReferencesAnItem()" classname="com.cuzz.rookiearcheology.PackConsistencyTest" time="0.082"/>
+  <testcase name="furnitureDisplaysAndHitboxesShareTheSameUntransformedAnchor()" classname="com.cuzz.rookiearcheology.PackConsistencyTest" time="0.05"/>
+  <testcase name="retiredSitesCannotBePlacedButTheirModelItemsRemain()" classname="com.cuzz.rookiearcheology.PackConsistencyTest" time="0.05"/>
+  <testcase name="toolsUseDurableVanillaCarriersAndExpectedDurability()" classname="com.cuzz.rookiearcheology.PackConsistencyTest" time="0.023"/>
+  <testcase name="packIsCraftEngineOnlyAndPluginDeclaresHardDependency()" classname="com.cuzz.rookiearcheology.PackConsistencyTest" time="0.012"/>
+  <testcase name="stoneShellUsesAllSixteenStagesInOrder()" classname="com.cuzz.rookiearcheology.PackConsistencyTest" time="0.068"/>
+  <testcase name="museumFurnitureHasNoLootOrPlaceableItem()" classname="com.cuzz.rookiearcheology.PackConsistencyTest" time="0.064"/>
+  <testcase name="gameplayReferencesOnlyExistingCraftEngineContent()" classname="com.cuzz.rookiearcheology.PackConsistencyTest" time="0.083"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

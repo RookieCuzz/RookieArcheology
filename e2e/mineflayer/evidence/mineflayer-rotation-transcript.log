@@ -1,0 +1,1118 @@
+{"at":"2026-08-29T12:36:32.224Z","phase":"rotation","event":"chat","position":"system","message":"RookieE2E joined the game"}
+{"at":"2026-08-29T12:36:32.287Z","phase":"rotation","event":"chat","position":"system","message":"RookieE2E suffocated in a wall"}
+{"at":"2026-08-29T12:36:33.258Z","phase":"rotation","event":"spawn","version":"1.21.4","position":{"x":-3.5,"y":112,"z":-4.5}}
+{"at":"2026-08-29T12:36:33.260Z","phase":"rotation","event":"chat","position":"system","message":"No chunks were marked for force loading"}
+{"at":"2026-08-29T12:36:34.480Z","phase":"rotation","event":"chat","position":"system","message":"No blocks were filled"}
+{"at":"2026-08-29T12:36:35.283Z","phase":"rotation","event":"assertion","name":"rotation test platform chunks are loaded before player placement","status":"PASS","details":{"forceloadMessages":["No chunks were marked for force loading"],"fillMessages":["No blocks were filled"]}}
+{"at":"2026-08-29T12:36:35.652Z","phase":"rotation","event":"chat","position":"system","message":"ℹ Server Plugins (2):"}
+{"at":"2026-08-29T12:36:35.653Z","phase":"rotation","event":"chat","position":"system","message":"Paper Plugins (1):"}
+{"at":"2026-08-29T12:36:35.654Z","phase":"rotation","event":"chat","position":"system","message":" - CraftEngine"}
+{"at":"2026-08-29T12:36:35.654Z","phase":"rotation","event":"chat","position":"system","message":"Bukkit Plugins (1):"}
+{"at":"2026-08-29T12:36:35.654Z","phase":"rotation","event":"chat","position":"system","message":" - RookieArcheology"}
+{"at":"2026-08-29T12:36:36.152Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 0.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:36:36.603Z","phase":"rotation","event":"chat","position":"system","message":"No entity was found"}
+{"at":"2026-08-29T12:36:37.104Z","phase":"rotation","event":"chat","position":"system","message":"No items were found on player RookieE2E"}
+{"at":"2026-08-29T12:36:37.558Z","phase":"rotation","event":"chat","position":"system","message":"Gave 1 elitefantasy:fish_destroyed_sand_1 to RookieE2E"}
+{"at":"2026-08-29T12:36:38.232Z","phase":"rotation","event":"assertion","name":"equipped elitefantasy:fish_destroyed_sand_1","status":"PASS","details":{"held":"elitefantasy:fish_destroyed_sand_1"}}
+{"at":"2026-08-29T12:36:38.236Z","phase":"rotation","event":"chat","position":"system","message":"RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fish_destroyed_sand_1\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fish_destroyed_sand_1\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fish Destroyed Sand (1)\"}'}}"}
+{"at":"2026-08-29T12:36:38.736Z","phase":"rotation","event":"assertion","name":"server acknowledges equipped elitefantasy:fish_destroyed_sand_1","status":"PASS","details":{"selectedItem":["RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fish_destroyed_sand_1\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fish_destroyed_sand_1\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fish Destroyed Sand (1)\"}'}}"]}}
+{"at":"2026-08-29T12:36:38.739Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to -1.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:36:39.360Z","phase":"rotation","event":"assertion","name":"elitefantasy:fish_destroyed_sand_1: test placement really uses a diagonal yaw","status":"PASS","details":{"playerYaw":225,"unsnappedFurnitureYaw":45}}
+{"at":"2026-08-29T12:36:39.391Z","phase":"rotation","event":"outgoing-block-place","packet":{"location":{"x":0,"y":100,"z":3},"direction":1,"hand":0,"cursorX":0.5,"cursorY":1,"cursorZ":0.5,"insideBlock":false,"sequence":0,"worldBorderHit":false},"held":"elitefantasy:fish_destroyed_sand_1","playerPosition":{"x":-1.5,"y":101,"z":1.5},"playerYaw":225}
+{"at":"2026-08-29T12:36:44.420Z","phase":"rotation","event":"phase-failed","error":"Error: Timed out waiting for placed furniture elitefantasy:fish_destroyed_sand_1\n    at waitFor (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:99:9)\n    at async testBlockAlignedPlacementRotations (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:508:5)\n    at async runRotation (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:785:3)\n    at async main (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:796:7)"}
+{"at":"2026-08-29T12:39:48.209Z","phase":"rotation","event":"chat","position":"system","message":"RookieE2E joined the game"}
+{"at":"2026-08-29T12:39:49.237Z","phase":"rotation","event":"spawn","version":"1.21.4","position":{"x":-1.5,"y":101,"z":1.5}}
+{"at":"2026-08-29T12:39:49.241Z","phase":"rotation","event":"chat","position":"system","message":"No chunks were marked for force loading"}
+{"at":"2026-08-29T12:39:50.443Z","phase":"rotation","event":"chat","position":"system","message":"No blocks were filled"}
+{"at":"2026-08-29T12:39:51.251Z","phase":"rotation","event":"assertion","name":"rotation test platform chunks are loaded before player placement","status":"PASS","details":{"forceloadMessages":["No chunks were marked for force loading"],"fillMessages":["No blocks were filled"]}}
+{"at":"2026-08-29T12:39:51.610Z","phase":"rotation","event":"chat","position":"system","message":"ℹ Server Plugins (2):"}
+{"at":"2026-08-29T12:39:51.611Z","phase":"rotation","event":"chat","position":"system","message":"Paper Plugins (1):"}
+{"at":"2026-08-29T12:39:51.611Z","phase":"rotation","event":"chat","position":"system","message":" - CraftEngine"}
+{"at":"2026-08-29T12:39:51.611Z","phase":"rotation","event":"chat","position":"system","message":"Bukkit Plugins (1):"}
+{"at":"2026-08-29T12:39:51.611Z","phase":"rotation","event":"chat","position":"system","message":" - RookieArcheology"}
+{"at":"2026-08-29T12:39:52.131Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 0.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:39:52.595Z","phase":"rotation","event":"chat","position":"system","message":"No entity was found"}
+{"at":"2026-08-29T12:39:53.108Z","phase":"rotation","event":"chat","position":"system","message":"Removed 1 item(s) from player RookieE2E"}
+{"at":"2026-08-29T12:39:53.561Z","phase":"rotation","event":"chat","position":"system","message":"Gave 1 elitefantasy:fish_destroyed_sand_1 to RookieE2E"}
+{"at":"2026-08-29T12:39:54.227Z","phase":"rotation","event":"assertion","name":"equipped elitefantasy:fish_destroyed_sand_1","status":"PASS","details":{"held":"elitefantasy:fish_destroyed_sand_1"}}
+{"at":"2026-08-29T12:39:54.230Z","phase":"rotation","event":"chat","position":"system","message":"RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fish_destroyed_sand_1\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fish_destroyed_sand_1\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fish Destroyed Sand (1)\"}'}}"}
+{"at":"2026-08-29T12:39:54.727Z","phase":"rotation","event":"assertion","name":"server acknowledges equipped elitefantasy:fish_destroyed_sand_1","status":"PASS","details":{"selectedItem":["RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fish_destroyed_sand_1\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fish_destroyed_sand_1\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fish Destroyed Sand (1)\"}'}}"]}}
+{"at":"2026-08-29T12:39:54.729Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to -1.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:39:55.338Z","phase":"rotation","event":"assertion","name":"elitefantasy:fish_destroyed_sand_1: test placement really uses a diagonal yaw","status":"PASS","details":{"playerYaw":225,"unsnappedFurnitureYaw":45}}
+{"at":"2026-08-29T12:39:55.339Z","phase":"rotation","event":"outgoing-block-place","packet":{"location":{"x":0,"y":100,"z":3},"direction":1,"hand":0,"cursorX":0.5,"cursorY":1,"cursorZ":0.5,"insideBlock":false,"sequence":0,"worldBorderHit":false},"held":"elitefantasy:fish_destroyed_sand_1","playerPosition":{"x":-1.5,"y":101,"z":1.5},"playerYaw":225}
+{"at":"2026-08-29T12:40:00.370Z","phase":"rotation","event":"phase-failed","error":"Error: Timed out waiting for placed furniture elitefantasy:fish_destroyed_sand_1\n    at waitFor (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:99:9)\n    at async testBlockAlignedPlacementRotations (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:516:5)\n    at async runRotation (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:793:3)\n    at async main (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:804:7)"}
+{"at":"2026-08-29T12:41:22.124Z","phase":"rotation","event":"chat","position":"system","message":"RookieE2E joined the game"}
+{"at":"2026-08-29T12:41:23.157Z","phase":"rotation","event":"spawn","version":"1.21.4","position":{"x":-1.5,"y":101,"z":1.5}}
+{"at":"2026-08-29T12:41:23.160Z","phase":"rotation","event":"chat","position":"system","message":"No chunks were marked for force loading"}
+{"at":"2026-08-29T12:41:24.380Z","phase":"rotation","event":"chat","position":"system","message":"No blocks were filled"}
+{"at":"2026-08-29T12:41:25.186Z","phase":"rotation","event":"assertion","name":"rotation test platform chunks are loaded before player placement","status":"PASS","details":{"forceloadMessages":["No chunks were marked for force loading"],"fillMessages":["No blocks were filled"]}}
+{"at":"2026-08-29T12:41:25.546Z","phase":"rotation","event":"chat","position":"system","message":"ℹ Server Plugins (2):"}
+{"at":"2026-08-29T12:41:25.547Z","phase":"rotation","event":"chat","position":"system","message":"Paper Plugins (1):"}
+{"at":"2026-08-29T12:41:25.548Z","phase":"rotation","event":"chat","position":"system","message":" - CraftEngine"}
+{"at":"2026-08-29T12:41:25.548Z","phase":"rotation","event":"chat","position":"system","message":"Bukkit Plugins (1):"}
+{"at":"2026-08-29T12:41:25.548Z","phase":"rotation","event":"chat","position":"system","message":" - RookieArcheology"}
+{"at":"2026-08-29T12:41:26.061Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 0.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:41:26.527Z","phase":"rotation","event":"chat","position":"system","message":"No entity was found"}
+{"at":"2026-08-29T12:41:27.037Z","phase":"rotation","event":"chat","position":"system","message":"Removed 1 item(s) from player RookieE2E"}
+{"at":"2026-08-29T12:41:27.526Z","phase":"rotation","event":"chat","position":"system","message":"Gave 1 [Stone] to RookieE2E"}
+{"at":"2026-08-29T12:41:28.022Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to -1.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:41:28.621Z","phase":"rotation","event":"outgoing-block-place","packet":{"location":{"x":0,"y":100,"z":3},"direction":1,"hand":0,"cursorX":0.5,"cursorY":1,"cursorZ":0.5,"insideBlock":false,"sequence":0,"worldBorderHit":false},"held":null,"playerPosition":{"x":-1.5,"y":101,"z":1.5},"playerYaw":225}
+{"at":"2026-08-29T12:41:28.621Z","phase":"rotation","event":"assertion","name":"Mineflayer placement transport is accepted by Paper","status":"PASS","details":{"floor":{"x":0,"y":100,"z":3},"destination":{"x":0,"y":101,"z":3}}}
+{"at":"2026-08-29T12:41:28.630Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 6.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:41:29.080Z","phase":"rotation","event":"chat","position":"system","message":"No entity was found"}
+{"at":"2026-08-29T12:41:29.592Z","phase":"rotation","event":"chat","position":"system","message":"Removed 1 item(s) from player RookieE2E"}
+{"at":"2026-08-29T12:41:30.057Z","phase":"rotation","event":"chat","position":"system","message":"Gave 1 elitefantasy:fish_destroyed_sand_1 to RookieE2E"}
+{"at":"2026-08-29T12:41:30.711Z","phase":"rotation","event":"assertion","name":"equipped elitefantasy:fish_destroyed_sand_1","status":"PASS","details":{"held":"elitefantasy:fish_destroyed_sand_1"}}
+{"at":"2026-08-29T12:41:30.716Z","phase":"rotation","event":"chat","position":"system","message":"RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fish_destroyed_sand_1\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fish_destroyed_sand_1\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fish Destroyed Sand (1)\"}'}}"}
+{"at":"2026-08-29T12:41:31.215Z","phase":"rotation","event":"assertion","name":"server acknowledges equipped elitefantasy:fish_destroyed_sand_1","status":"PASS","details":{"selectedItem":["RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fish_destroyed_sand_1\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fish_destroyed_sand_1\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fish Destroyed Sand (1)\"}'}}"]}}
+{"at":"2026-08-29T12:41:31.218Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 4.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:41:31.829Z","phase":"rotation","event":"assertion","name":"elitefantasy:fish_destroyed_sand_1: test placement really uses a diagonal yaw","status":"PASS","details":{"playerYaw":225,"unsnappedFurnitureYaw":45}}
+{"at":"2026-08-29T12:41:31.830Z","phase":"rotation","event":"outgoing-block-place","packet":{"location":{"x":6,"y":100,"z":3},"direction":1,"hand":0,"cursorX":0.5,"cursorY":1,"cursorZ":0.5,"insideBlock":false,"sequence":0,"worldBorderHit":false},"held":"elitefantasy:fish_destroyed_sand_1","playerPosition":{"x":4.5,"y":101,"z":1.5},"playerYaw":225}
+{"at":"2026-08-29T12:41:36.882Z","phase":"rotation","event":"phase-failed","error":"Error: Timed out waiting for placed furniture elitefantasy:fish_destroyed_sand_1\n    at waitFor (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:99:9)\n    at async testBlockAlignedPlacementRotations (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:546:5)\n    at async runRotation (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:824:3)\n    at async main (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:835:7)"}
+{"at":"2026-08-29T12:42:46.299Z","phase":"rotation","event":"sound","sound":"minecraft:item.totem.use","position":{"x":0,"y":-268435456,"z":0},"volume":0,"pitch":0}
+{"at":"2026-08-29T12:42:46.303Z","phase":"rotation","event":"chat","position":"system","message":"RookieE2E joined the game"}
+{"at":"2026-08-29T12:42:47.341Z","phase":"rotation","event":"spawn","version":"1.21.4","position":{"x":4.5,"y":101,"z":1.5}}
+{"at":"2026-08-29T12:42:47.344Z","phase":"rotation","event":"chat","position":"system","message":"No chunks were marked for force loading"}
+{"at":"2026-08-29T12:42:48.554Z","phase":"rotation","event":"chat","position":"system","message":"No blocks were filled"}
+{"at":"2026-08-29T12:42:49.363Z","phase":"rotation","event":"assertion","name":"rotation test platform chunks are loaded before player placement","status":"PASS","details":{"forceloadMessages":["No chunks were marked for force loading"],"fillMessages":["No blocks were filled"]}}
+{"at":"2026-08-29T12:42:49.727Z","phase":"rotation","event":"sound","sound":"entity.horse.saddle","position":{"x":13.75,"y":111,"z":9.125},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:42:49.730Z","phase":"rotation","event":"chat","position":"system","message":"ℹ Server Plugins (2):"}
+{"at":"2026-08-29T12:42:49.731Z","phase":"rotation","event":"chat","position":"system","message":"Paper Plugins (1):"}
+{"at":"2026-08-29T12:42:49.731Z","phase":"rotation","event":"chat","position":"system","message":" - CraftEngine"}
+{"at":"2026-08-29T12:42:49.731Z","phase":"rotation","event":"chat","position":"system","message":"Bukkit Plugins (1):"}
+{"at":"2026-08-29T12:42:49.732Z","phase":"rotation","event":"chat","position":"system","message":" - RookieArcheology"}
+{"at":"2026-08-29T12:42:50.231Z","phase":"rotation","event":"chat","position":"system","message":"Furniture Debug Mode: ON"}
+{"at":"2026-08-29T12:42:50.582Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 0.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:42:51.040Z","phase":"rotation","event":"chat","position":"system","message":"No entity was found"}
+{"at":"2026-08-29T12:42:51.550Z","phase":"rotation","event":"chat","position":"system","message":"Removed 1 item(s) from player RookieE2E"}
+{"at":"2026-08-29T12:42:52.006Z","phase":"rotation","event":"sound","sound":"entity.item.break","position":{"x":0.5,"y":101,"z":1.5},"volume":0.20000000298023224,"pitch":2.7375779151916504}
+{"at":"2026-08-29T12:42:52.010Z","phase":"rotation","event":"chat","position":"system","message":"Gave 1 [Stone] to RookieE2E"}
+{"at":"2026-08-29T12:42:52.524Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to -1.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:42:53.126Z","phase":"rotation","event":"outgoing-block-place","packet":{"location":{"x":0,"y":100,"z":3},"direction":1,"hand":0,"cursorX":0.5,"cursorY":1,"cursorZ":0.5,"insideBlock":false,"sequence":0,"worldBorderHit":false},"held":null,"playerPosition":{"x":-1.5,"y":101,"z":1.5},"playerYaw":225}
+{"at":"2026-08-29T12:42:53.126Z","phase":"rotation","event":"assertion","name":"Mineflayer placement transport is accepted by Paper","status":"PASS","details":{"floor":{"x":0,"y":100,"z":3},"destination":{"x":0,"y":101,"z":3}}}
+{"at":"2026-08-29T12:42:53.128Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 6.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:42:53.592Z","phase":"rotation","event":"chat","position":"system","message":"No entity was found"}
+{"at":"2026-08-29T12:42:54.106Z","phase":"rotation","event":"chat","position":"system","message":"Removed 1 item(s) from player RookieE2E"}
+{"at":"2026-08-29T12:42:54.559Z","phase":"rotation","event":"sound","sound":"minecraft:entity.item.pickup","position":{"x":6.5,"y":101,"z":1.5},"volume":0.20000000298023224,"pitch":3.053157091140747}
+{"at":"2026-08-29T12:42:54.559Z","phase":"rotation","event":"chat","position":"system","message":"Gave 1 elitefantasy:fish_destroyed_sand_1 to RookieE2E"}
+{"at":"2026-08-29T12:42:54.914Z","phase":"rotation","event":"sound","sound":"entity.horse.saddle","position":{"x":14.875,"y":111,"z":6.125},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:42:55.211Z","phase":"rotation","event":"assertion","name":"equipped elitefantasy:fish_destroyed_sand_1","status":"PASS","details":{"held":"elitefantasy:fish_destroyed_sand_1"}}
+{"at":"2026-08-29T12:42:55.216Z","phase":"rotation","event":"chat","position":"system","message":"RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fish_destroyed_sand_1\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fish_destroyed_sand_1\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fish Destroyed Sand (1)\"}'}}"}
+{"at":"2026-08-29T12:42:55.714Z","phase":"rotation","event":"assertion","name":"server acknowledges equipped elitefantasy:fish_destroyed_sand_1","status":"PASS","details":{"selectedItem":["RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fish_destroyed_sand_1\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fish_destroyed_sand_1\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fish Destroyed Sand (1)\"}'}}"]}}
+{"at":"2026-08-29T12:42:55.716Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 4.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:42:56.315Z","phase":"rotation","event":"assertion","name":"elitefantasy:fish_destroyed_sand_1: test placement really uses a diagonal yaw","status":"PASS","details":{"playerYaw":225,"unsnappedFurnitureYaw":45}}
+{"at":"2026-08-29T12:42:56.316Z","phase":"rotation","event":"outgoing-block-place","packet":{"location":{"x":6,"y":100,"z":3},"direction":1,"hand":0,"cursorX":0.5,"cursorY":1,"cursorZ":0.5,"insideBlock":false,"sequence":0,"worldBorderHit":false},"held":"elitefantasy:fish_destroyed_sand_1","playerPosition":{"x":4.5,"y":101,"z":1.5},"playerYaw":225}
+{"at":"2026-08-29T12:42:57.463Z","phase":"rotation","event":"sound","sound":"entity.horse.saddle","position":{"x":15.25,"y":111,"z":4.625},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:43:01.381Z","phase":"rotation","event":"phase-failed","error":"Error: Timed out waiting for placed furniture elitefantasy:fish_destroyed_sand_1\n    at waitFor (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:99:9)\n    at runNextTicks (node:internal/process/task_queues:65:5)\n    at listOnTimeout (node:internal/timers:549:9)\n    at process.processTimers (node:internal/timers:523:7)\n    at async testBlockAlignedPlacementRotations (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:546:5)\n    at async runRotation (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:831:3)\n    at async main (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:842:7)"}
+{"at":"2026-08-29T12:45:53.330Z","phase":"rotation","event":"sound","sound":"minecraft:item.totem.use","position":{"x":0,"y":-268435456,"z":0},"volume":0,"pitch":0}
+{"at":"2026-08-29T12:45:53.345Z","phase":"rotation","event":"chat","position":"system","message":"RookieE2E joined the game"}
+{"at":"2026-08-29T12:45:54.466Z","phase":"rotation","event":"spawn","version":"1.21.4","position":{"x":4.5,"y":101,"z":1.5}}
+{"at":"2026-08-29T12:45:54.491Z","phase":"rotation","event":"chat","position":"system","message":"Marked 12 chunks in minecraft:overworld from [-1, -1] to [2, 1] to be force loaded"}
+{"at":"2026-08-29T12:45:55.689Z","phase":"rotation","event":"chat","position":"system","message":"No blocks were filled"}
+{"at":"2026-08-29T12:45:56.474Z","phase":"rotation","event":"assertion","name":"rotation test platform chunks are loaded before player placement","status":"PASS","details":{"forceloadMessages":["Marked 12 chunks in minecraft:overworld from [-1, -1] to [2, 1] to be force loaded"],"fillMessages":["No blocks were filled"]}}
+{"at":"2026-08-29T12:45:56.833Z","phase":"rotation","event":"chat","position":"system","message":"ℹ Server Plugins (2):"}
+{"at":"2026-08-29T12:45:56.834Z","phase":"rotation","event":"chat","position":"system","message":"Paper Plugins (1):"}
+{"at":"2026-08-29T12:45:56.836Z","phase":"rotation","event":"chat","position":"system","message":" - CraftEngine"}
+{"at":"2026-08-29T12:45:56.838Z","phase":"rotation","event":"chat","position":"system","message":"Bukkit Plugins (1):"}
+{"at":"2026-08-29T12:45:56.840Z","phase":"rotation","event":"chat","position":"system","message":" - RookieArcheology"}
+{"at":"2026-08-29T12:45:57.275Z","phase":"rotation","event":"sound","sound":"entity.horse.saddle","position":{"x":14.375,"y":111,"z":3.375},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:45:57.359Z","phase":"rotation","event":"chat","position":"system","message":"Furniture Debug Mode: OFF"}
+{"at":"2026-08-29T12:45:57.692Z","phase":"rotation","event":"chat","position":"system","message":"Furniture Debug Mode: ON"}
+{"at":"2026-08-29T12:45:58.074Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 0.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:45:58.529Z","phase":"rotation","event":"chat","position":"system","message":"No entity was found"}
+{"at":"2026-08-29T12:45:59.032Z","phase":"rotation","event":"chat","position":"system","message":"Removed 1 item(s) from player RookieE2E"}
+{"at":"2026-08-29T12:45:59.493Z","phase":"rotation","event":"sound","sound":"entity.item.break","position":{"x":0.5,"y":101,"z":1.5},"volume":0.20000000298023224,"pitch":1.3292030096054077}
+{"at":"2026-08-29T12:45:59.507Z","phase":"rotation","event":"chat","position":"system","message":"Gave 1 [Stone] to RookieE2E"}
+{"at":"2026-08-29T12:45:59.581Z","phase":"rotation","event":"chat","position":"system","message":"RookieE2E suffocated in a wall"}
+{"at":"2026-08-29T12:45:59.853Z","phase":"rotation","event":"sound","sound":"entity.horse.saddle","position":{"x":13.125,"y":111,"z":2.125},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:46:01.611Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to -1.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:46:02.226Z","phase":"rotation","event":"outgoing-block-place","packet":{"location":{"x":0,"y":100,"z":3},"direction":1,"hand":0,"cursorX":0.5,"cursorY":1,"cursorZ":0.5,"insideBlock":false,"sequence":0,"worldBorderHit":false},"held":null,"playerPosition":{"x":-1.5,"y":101,"z":1.5},"playerYaw":225}
+{"at":"2026-08-29T12:46:02.227Z","phase":"rotation","event":"assertion","name":"Mineflayer placement transport is accepted by Paper","status":"PASS","details":{"floor":{"x":0,"y":100,"z":3},"destination":{"x":0,"y":101,"z":3}}}
+{"at":"2026-08-29T12:46:02.315Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 6.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:46:02.681Z","phase":"rotation","event":"chat","position":"system","message":"No entity was found"}
+{"at":"2026-08-29T12:46:02.910Z","phase":"rotation","event":"sound","sound":"entity.dolphin.swim","position":{"x":12.125,"y":111,"z":1.125},"volume":0.800000011920929,"pitch":1.1220457553863525}
+{"at":"2026-08-29T12:46:03.191Z","phase":"rotation","event":"chat","position":"system","message":"Removed 1 item(s) from player RookieE2E"}
+{"at":"2026-08-29T12:46:03.673Z","phase":"rotation","event":"sound","sound":"minecraft:entity.item.pickup","position":{"x":6.5,"y":101,"z":1.5},"volume":0.20000000298023224,"pitch":2.0240871906280518}
+{"at":"2026-08-29T12:46:03.675Z","phase":"rotation","event":"chat","position":"system","message":"Gave 1 elitefantasy:fish_destroyed_sand_1 to RookieE2E"}
+{"at":"2026-08-29T12:46:04.297Z","phase":"rotation","event":"assertion","name":"equipped elitefantasy:fish_destroyed_sand_1","status":"PASS","details":{"held":"elitefantasy:fish_destroyed_sand_1"}}
+{"at":"2026-08-29T12:46:04.312Z","phase":"rotation","event":"chat","position":"system","message":"RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fish_destroyed_sand_1\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fish_destroyed_sand_1\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fish Destroyed Sand (1)\"}'}}"}
+{"at":"2026-08-29T12:46:04.808Z","phase":"rotation","event":"assertion","name":"server acknowledges equipped elitefantasy:fish_destroyed_sand_1","status":"PASS","details":{"selectedItem":["RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fish_destroyed_sand_1\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fish_destroyed_sand_1\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fish Destroyed Sand (1)\"}'}}"]}}
+{"at":"2026-08-29T12:46:04.811Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 4.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:46:05.418Z","phase":"rotation","event":"assertion","name":"elitefantasy:fish_destroyed_sand_1: test placement really uses a diagonal yaw","status":"PASS","details":{"playerYaw":225,"unsnappedFurnitureYaw":45}}
+{"at":"2026-08-29T12:46:05.419Z","phase":"rotation","event":"outgoing-block-place","packet":{"location":{"x":6,"y":100,"z":3},"direction":1,"hand":0,"cursorX":0.5,"cursorY":1,"cursorZ":0.5,"insideBlock":false,"sequence":0,"worldBorderHit":false},"held":"elitefantasy:fish_destroyed_sand_1","playerPosition":{"x":4.5,"y":101,"z":1.5},"playerYaw":225}
+{"at":"2026-08-29T12:46:10.462Z","phase":"rotation","event":"phase-failed","error":"Error: Timed out waiting for placed furniture elitefantasy:fish_destroyed_sand_1\n    at waitFor (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:99:9)\n    at runNextTicks (node:internal/process/task_queues:65:5)\n    at listOnTimeout (node:internal/timers:549:9)\n    at process.processTimers (node:internal/timers:523:7)\n    at async testBlockAlignedPlacementRotations (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:546:5)\n    at async runRotation (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:831:3)\n    at async main (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:842:7)"}
+{"at":"2026-08-29T12:48:55.733Z","phase":"rotation","event":"sound","sound":"minecraft:item.totem.use","position":{"x":0,"y":-268435456,"z":0},"volume":0,"pitch":0}
+{"at":"2026-08-29T12:48:55.750Z","phase":"rotation","event":"chat","position":"system","message":"RookieE2E joined the game"}
+{"at":"2026-08-29T12:48:56.778Z","phase":"rotation","event":"spawn","version":"1.21.4","position":{"x":4.5,"y":101,"z":1.5}}
+{"at":"2026-08-29T12:48:56.810Z","phase":"rotation","event":"chat","position":"system","message":"No chunks were marked for force loading"}
+{"at":"2026-08-29T12:48:58.020Z","phase":"rotation","event":"chat","position":"system","message":"No blocks were filled"}
+{"at":"2026-08-29T12:48:58.789Z","phase":"rotation","event":"assertion","name":"rotation test platform chunks are loaded before player placement","status":"PASS","details":{"forceloadMessages":["No chunks were marked for force loading"],"fillMessages":["No blocks were filled"]}}
+{"at":"2026-08-29T12:48:59.161Z","phase":"rotation","event":"chat","position":"system","message":"ℹ Server Plugins (2):"}
+{"at":"2026-08-29T12:48:59.163Z","phase":"rotation","event":"chat","position":"system","message":"Paper Plugins (1):"}
+{"at":"2026-08-29T12:48:59.165Z","phase":"rotation","event":"chat","position":"system","message":" - CraftEngine"}
+{"at":"2026-08-29T12:48:59.167Z","phase":"rotation","event":"chat","position":"system","message":"Bukkit Plugins (1):"}
+{"at":"2026-08-29T12:48:59.169Z","phase":"rotation","event":"chat","position":"system","message":" - RookieArcheology"}
+{"at":"2026-08-29T12:48:59.696Z","phase":"rotation","event":"chat","position":"system","message":"Furniture Debug Mode: OFF"}
+{"at":"2026-08-29T12:49:00.004Z","phase":"rotation","event":"chat","position":"system","message":"Furniture Debug Mode: ON"}
+{"at":"2026-08-29T12:49:00.362Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 0.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:49:00.814Z","phase":"rotation","event":"chat","position":"system","message":"No entity was found"}
+{"at":"2026-08-29T12:49:01.349Z","phase":"rotation","event":"chat","position":"system","message":"Removed 1 item(s) from player RookieE2E"}
+{"at":"2026-08-29T12:49:01.799Z","phase":"rotation","event":"sound","sound":"entity.item.break","position":{"x":0.5,"y":101,"z":1.5},"volume":0.20000000298023224,"pitch":2.12632155418396}
+{"at":"2026-08-29T12:49:01.805Z","phase":"rotation","event":"chat","position":"system","message":"Gave 1 [Stone] to RookieE2E"}
+{"at":"2026-08-29T12:49:02.190Z","phase":"rotation","event":"sound","sound":"entity.horse.saddle","position":{"x":11.625,"y":111,"z":2.625},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:49:02.291Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to -1.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:49:02.903Z","phase":"rotation","event":"outgoing-block-place","packet":{"location":{"x":0,"y":100,"z":3},"direction":1,"hand":0,"cursorX":0.5,"cursorY":1,"cursorZ":0.5,"insideBlock":false,"sequence":0,"worldBorderHit":false},"held":null,"playerPosition":{"x":-1.5,"y":101,"z":1.5},"playerYaw":225}
+{"at":"2026-08-29T12:49:02.904Z","phase":"rotation","event":"assertion","name":"Mineflayer placement transport is accepted by Paper","status":"PASS","details":{"floor":{"x":0,"y":100,"z":3},"destination":{"x":0,"y":101,"z":3}}}
+{"at":"2026-08-29T12:49:02.994Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 6.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:49:03.370Z","phase":"rotation","event":"chat","position":"system","message":"No entity was found"}
+{"at":"2026-08-29T12:49:03.880Z","phase":"rotation","event":"chat","position":"system","message":"Removed 1 item(s) from player RookieE2E"}
+{"at":"2026-08-29T12:49:04.358Z","phase":"rotation","event":"sound","sound":"minecraft:entity.item.pickup","position":{"x":6.5,"y":101,"z":1.5},"volume":0.20000000298023224,"pitch":1.3745203018188477}
+{"at":"2026-08-29T12:49:04.362Z","phase":"rotation","event":"chat","position":"system","message":"Gave 1 elitefantasy:fish_destroyed_sand_1 to RookieE2E"}
+{"at":"2026-08-29T12:49:04.775Z","phase":"rotation","event":"sound","sound":"entity.horse.saddle","position":{"x":10.75,"y":111,"z":4.125},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:49:05.004Z","phase":"rotation","event":"assertion","name":"equipped elitefantasy:fish_destroyed_sand_1","status":"PASS","details":{"held":"elitefantasy:fish_destroyed_sand_1"}}
+{"at":"2026-08-29T12:49:05.013Z","phase":"rotation","event":"chat","position":"system","message":"RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fish_destroyed_sand_1\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fish_destroyed_sand_1\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fish Destroyed Sand (1)\"}'}}"}
+{"at":"2026-08-29T12:49:05.517Z","phase":"rotation","event":"assertion","name":"server acknowledges equipped elitefantasy:fish_destroyed_sand_1","status":"PASS","details":{"selectedItem":["RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fish_destroyed_sand_1\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fish_destroyed_sand_1\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fish Destroyed Sand (1)\"}'}}"]}}
+{"at":"2026-08-29T12:49:05.521Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 4.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:49:06.125Z","phase":"rotation","event":"assertion","name":"elitefantasy:fish_destroyed_sand_1: test placement really uses a diagonal yaw","status":"PASS","details":{"playerYaw":225,"unsnappedFurnitureYaw":45}}
+{"at":"2026-08-29T12:49:06.125Z","phase":"rotation","event":"outgoing-block-place","packet":{"location":{"x":6,"y":100,"z":3},"direction":1,"hand":0,"cursorX":0.5,"cursorY":1,"cursorZ":0.5,"insideBlock":false,"sequence":0,"worldBorderHit":false},"held":"elitefantasy:fish_destroyed_sand_1","playerPosition":{"x":4.5,"y":101,"z":1.5},"playerYaw":225}
+{"at":"2026-08-29T12:49:07.327Z","phase":"rotation","event":"sound","sound":"entity.horse.saddle","position":{"x":9.625,"y":111,"z":5.25},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:49:11.175Z","phase":"rotation","event":"phase-failed","error":"Error: Timed out waiting for placed furniture elitefantasy:fish_destroyed_sand_1\n    at waitFor (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:99:9)\n    at runNextTicks (node:internal/process/task_queues:65:5)\n    at listOnTimeout (node:internal/timers:549:9)\n    at process.processTimers (node:internal/timers:523:7)\n    at async testBlockAlignedPlacementRotations (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:546:5)\n    at async runRotation (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:831:3)\n    at async main (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:842:7)"}
+{"at":"2026-08-29T12:50:14.564Z","phase":"rotation","event":"sound","sound":"minecraft:item.totem.use","position":{"x":0,"y":-268435456,"z":0},"volume":0,"pitch":0}
+{"at":"2026-08-29T12:50:14.578Z","phase":"rotation","event":"chat","position":"system","message":"RookieE2E joined the game"}
+{"at":"2026-08-29T12:50:15.730Z","phase":"rotation","event":"spawn","version":"1.21.4","position":{"x":4.5,"y":101,"z":1.5}}
+{"at":"2026-08-29T12:50:15.750Z","phase":"rotation","event":"chat","position":"system","message":"No chunks were marked for force loading"}
+{"at":"2026-08-29T12:50:16.849Z","phase":"rotation","event":"sound","sound":"entity.sheep.shear","position":{"x":8.25,"y":111,"z":-1.25},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:50:16.903Z","phase":"rotation","event":"sound","sound":"entity.sheep.shear","position":{"x":8,"y":112,"z":-4.375},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:50:16.956Z","phase":"rotation","event":"chat","position":"system","message":"No blocks were filled"}
+{"at":"2026-08-29T12:50:17.548Z","phase":"rotation","event":"sound","sound":"entity.sheep.shear","position":{"x":7.125,"y":111,"z":-0.125},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:50:17.596Z","phase":"rotation","event":"sound","sound":"entity.sheep.shear","position":{"x":7.375,"y":112,"z":-3.75},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:50:17.763Z","phase":"rotation","event":"assertion","name":"rotation test platform chunks are loaded before player placement","status":"PASS","details":{"forceloadMessages":["No chunks were marked for force loading"],"fillMessages":["No blocks were filled"]}}
+{"at":"2026-08-29T12:50:18.137Z","phase":"rotation","event":"chat","position":"system","message":"ℹ Server Plugins (2):"}
+{"at":"2026-08-29T12:50:18.139Z","phase":"rotation","event":"chat","position":"system","message":"Paper Plugins (1):"}
+{"at":"2026-08-29T12:50:18.139Z","phase":"rotation","event":"chat","position":"system","message":" - CraftEngine"}
+{"at":"2026-08-29T12:50:18.139Z","phase":"rotation","event":"chat","position":"system","message":"Bukkit Plugins (1):"}
+{"at":"2026-08-29T12:50:18.140Z","phase":"rotation","event":"chat","position":"system","message":" - RookieArcheology"}
+{"at":"2026-08-29T12:50:18.294Z","phase":"rotation","event":"sound","sound":"entity.sheep.shear","position":{"x":6.5,"y":111,"z":1.25},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:50:18.295Z","phase":"rotation","event":"sound","sound":"entity.sheep.shear","position":{"x":7.5,"y":111,"z":-2.125},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:50:18.658Z","phase":"rotation","event":"chat","position":"system","message":"Furniture Debug Mode: OFF"}
+{"at":"2026-08-29T12:50:18.911Z","phase":"rotation","event":"sound","sound":"entity.sheep.shear","position":{"x":7.5,"y":111,"z":-0.5},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:50:19.022Z","phase":"rotation","event":"chat","position":"system","message":"Furniture Debug Mode: ON"}
+{"at":"2026-08-29T12:50:19.040Z","phase":"rotation","event":"sound","sound":"entity.sheep.shear","position":{"x":6,"y":111,"z":2.75},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:50:19.371Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 0.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:50:19.495Z","phase":"rotation","event":"sound","sound":"entity.sheep.shear","position":{"x":6.875,"y":111,"z":0.875},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:50:19.840Z","phase":"rotation","event":"chat","position":"system","message":"No entity was found"}
+{"at":"2026-08-29T12:50:19.895Z","phase":"rotation","event":"sound","sound":"entity.horse.saddle","position":{"x":8.625,"y":111,"z":4.625},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:50:20.146Z","phase":"rotation","event":"sound","sound":"block.sculk_vein.step","position":{"x":5.625,"y":111,"z":3.125},"volume":1,"pitch":0.9403979182243347}
+{"at":"2026-08-29T12:50:20.193Z","phase":"rotation","event":"sound","sound":"entity.sheep.shear","position":{"x":5.75,"y":111,"z":2.125},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:50:20.406Z","phase":"rotation","event":"chat","position":"system","message":"Removed 1 item(s) from player RookieE2E"}
+{"at":"2026-08-29T12:50:20.994Z","phase":"rotation","event":"sound","sound":"entity.item.break","position":{"x":0.5,"y":101,"z":1.5},"volume":0.20000000298023224,"pitch":2.535827398300171}
+{"at":"2026-08-29T12:50:21.091Z","phase":"rotation","event":"chat","position":"system","message":"Gave 1 [Stone] to RookieE2E"}
+{"at":"2026-08-29T12:50:21.420Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to -1.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:50:21.870Z","phase":"rotation","event":"sound","sound":"block.sculk_vein.step","position":{"x":5.75,"y":111,"z":2.125},"volume":1,"pitch":1.5050362348556519}
+{"at":"2026-08-29T12:50:22.039Z","phase":"rotation","event":"outgoing-block-place","packet":{"location":{"x":0,"y":100,"z":3},"direction":1,"hand":0,"cursorX":0.5,"cursorY":1,"cursorZ":0.5,"insideBlock":false,"sequence":0,"worldBorderHit":false},"held":null,"playerPosition":{"x":-1.5,"y":101,"z":1.5},"playerYaw":225}
+{"at":"2026-08-29T12:50:22.040Z","phase":"rotation","event":"assertion","name":"Mineflayer placement transport is accepted by Paper","status":"PASS","details":{"floor":{"x":0,"y":100,"z":3},"destination":{"x":0,"y":101,"z":3}}}
+{"at":"2026-08-29T12:50:22.050Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 6.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:50:22.479Z","phase":"rotation","event":"sound","sound":"entity.horse.saddle","position":{"x":7.375,"y":111,"z":3.375},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:50:22.507Z","phase":"rotation","event":"chat","position":"system","message":"No entity was found"}
+{"at":"2026-08-29T12:50:23.024Z","phase":"rotation","event":"chat","position":"system","message":"Removed 1 item(s) from player RookieE2E"}
+{"at":"2026-08-29T12:50:23.495Z","phase":"rotation","event":"sound","sound":"minecraft:entity.item.pickup","position":{"x":6.5,"y":101,"z":1.5},"volume":0.20000000298023224,"pitch":1.368735671043396}
+{"at":"2026-08-29T12:50:23.496Z","phase":"rotation","event":"chat","position":"system","message":"Gave 1 elitefantasy:fish_destroyed_sand_1 to RookieE2E"}
+{"at":"2026-08-29T12:50:23.739Z","phase":"rotation","event":"sound","sound":"entity.dolphin.swim","position":{"x":6.875,"y":111,"z":2.875},"volume":0.800000011920929,"pitch":1.027800440788269}
+{"at":"2026-08-29T12:50:24.136Z","phase":"rotation","event":"assertion","name":"equipped elitefantasy:fish_destroyed_sand_1","status":"PASS","details":{"held":"elitefantasy:fish_destroyed_sand_1"}}
+{"at":"2026-08-29T12:50:24.140Z","phase":"rotation","event":"chat","position":"system","message":"RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fish_destroyed_sand_1\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fish_destroyed_sand_1\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fish Destroyed Sand (1)\"}'}}"}
+{"at":"2026-08-29T12:50:24.639Z","phase":"rotation","event":"assertion","name":"server acknowledges equipped elitefantasy:fish_destroyed_sand_1","status":"PASS","details":{"selectedItem":["RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fish_destroyed_sand_1\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fish_destroyed_sand_1\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fish Destroyed Sand (1)\"}'}}"]}}
+{"at":"2026-08-29T12:50:24.642Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 4.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:50:25.092Z","phase":"rotation","event":"sound","sound":"entity.horse.saddle","position":{"x":6.5,"y":111,"z":2.25},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:50:25.256Z","phase":"rotation","event":"assertion","name":"elitefantasy:fish_destroyed_sand_1: test placement really uses a diagonal yaw","status":"PASS","details":{"playerYaw":225,"unsnappedFurnitureYaw":45}}
+{"at":"2026-08-29T12:50:25.256Z","phase":"rotation","event":"outgoing-block-place","packet":{"location":{"x":6,"y":100,"z":3},"direction":1,"hand":0,"cursorX":0.5,"cursorY":1,"cursorZ":0.5,"insideBlock":false,"sequence":0,"worldBorderHit":false},"held":"elitefantasy:fish_destroyed_sand_1","playerPosition":{"x":4.5,"y":101,"z":1.5},"playerYaw":225}
+{"at":"2026-08-29T12:50:25.263Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":3}}
+{"at":"2026-08-29T12:50:25.264Z","phase":"rotation","event":"particle","position":{"x":6.125,"y":101,"z":3}}
+{"at":"2026-08-29T12:50:25.264Z","phase":"rotation","event":"particle","position":{"x":6.25,"y":101,"z":3}}
+{"at":"2026-08-29T12:50:25.264Z","phase":"rotation","event":"particle","position":{"x":6.375,"y":101,"z":3}}
+{"at":"2026-08-29T12:50:25.265Z","phase":"rotation","event":"particle","position":{"x":6.5,"y":101,"z":3}}
+{"at":"2026-08-29T12:50:25.265Z","phase":"rotation","event":"particle","position":{"x":6.625,"y":101,"z":3}}
+{"at":"2026-08-29T12:50:25.265Z","phase":"rotation","event":"particle","position":{"x":6.75,"y":101,"z":3}}
+{"at":"2026-08-29T12:50:25.277Z","phase":"rotation","event":"particle","position":{"x":6.875,"y":101,"z":3}}
+{"at":"2026-08-29T12:50:25.281Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":3}}
+{"at":"2026-08-29T12:50:25.282Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":3}}
+{"at":"2026-08-29T12:50:25.290Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.125,"z":3}}
+{"at":"2026-08-29T12:50:25.290Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.25,"z":3}}
+{"at":"2026-08-29T12:50:25.290Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.375,"z":3}}
+{"at":"2026-08-29T12:50:25.290Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.5,"z":3}}
+{"at":"2026-08-29T12:50:25.290Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.625,"z":3}}
+{"at":"2026-08-29T12:50:25.290Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.75,"z":3}}
+{"at":"2026-08-29T12:50:25.291Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.875,"z":3}}
+{"at":"2026-08-29T12:50:25.291Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":3}}
+{"at":"2026-08-29T12:50:25.291Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":3}}
+{"at":"2026-08-29T12:50:25.291Z","phase":"rotation","event":"particle","position":{"x":6.875,"y":102,"z":3}}
+{"at":"2026-08-29T12:50:25.291Z","phase":"rotation","event":"particle","position":{"x":6.75,"y":102,"z":3}}
+{"at":"2026-08-29T12:50:25.291Z","phase":"rotation","event":"particle","position":{"x":6.625,"y":102,"z":3}}
+{"at":"2026-08-29T12:50:25.291Z","phase":"rotation","event":"particle","position":{"x":6.5,"y":102,"z":3}}
+{"at":"2026-08-29T12:50:25.291Z","phase":"rotation","event":"particle","position":{"x":6.375,"y":102,"z":3}}
+{"at":"2026-08-29T12:50:25.292Z","phase":"rotation","event":"particle","position":{"x":6.25,"y":102,"z":3}}
+{"at":"2026-08-29T12:50:25.292Z","phase":"rotation","event":"particle","position":{"x":6.125,"y":102,"z":3}}
+{"at":"2026-08-29T12:50:25.292Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":3}}
+{"at":"2026-08-29T12:50:25.292Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":3}}
+{"at":"2026-08-29T12:50:25.292Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.875,"z":3}}
+{"at":"2026-08-29T12:50:25.292Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.75,"z":3}}
+{"at":"2026-08-29T12:50:25.292Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.625,"z":3}}
+{"at":"2026-08-29T12:50:25.296Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.5,"z":3}}
+{"at":"2026-08-29T12:50:25.296Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.375,"z":3}}
+{"at":"2026-08-29T12:50:25.297Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.25,"z":3}}
+{"at":"2026-08-29T12:50:25.297Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.125,"z":3}}
+{"at":"2026-08-29T12:50:25.297Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":3}}
+{"at":"2026-08-29T12:50:25.297Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":4}}
+{"at":"2026-08-29T12:50:25.297Z","phase":"rotation","event":"particle","position":{"x":6.125,"y":101,"z":4}}
+{"at":"2026-08-29T12:50:25.297Z","phase":"rotation","event":"particle","position":{"x":6.25,"y":101,"z":4}}
+{"at":"2026-08-29T12:50:25.298Z","phase":"rotation","event":"particle","position":{"x":6.375,"y":101,"z":4}}
+{"at":"2026-08-29T12:50:25.298Z","phase":"rotation","event":"particle","position":{"x":6.5,"y":101,"z":4}}
+{"at":"2026-08-29T12:50:25.298Z","phase":"rotation","event":"particle","position":{"x":6.625,"y":101,"z":4}}
+{"at":"2026-08-29T12:50:25.298Z","phase":"rotation","event":"particle","position":{"x":6.75,"y":101,"z":4}}
+{"at":"2026-08-29T12:50:25.298Z","phase":"rotation","event":"particle","position":{"x":6.875,"y":101,"z":4}}
+{"at":"2026-08-29T12:50:25.298Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":4}}
+{"at":"2026-08-29T12:50:25.298Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":4}}
+{"at":"2026-08-29T12:50:25.298Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.125,"z":4}}
+{"at":"2026-08-29T12:50:25.299Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.25,"z":4}}
+{"at":"2026-08-29T12:50:25.299Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.375,"z":4}}
+{"at":"2026-08-29T12:50:25.299Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.5,"z":4}}
+{"at":"2026-08-29T12:50:25.299Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.625,"z":4}}
+{"at":"2026-08-29T12:50:25.299Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.75,"z":4}}
+{"at":"2026-08-29T12:50:25.299Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.875,"z":4}}
+{"at":"2026-08-29T12:50:25.299Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":4}}
+{"at":"2026-08-29T12:50:25.299Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":4}}
+{"at":"2026-08-29T12:50:25.299Z","phase":"rotation","event":"particle","position":{"x":6.875,"y":102,"z":4}}
+{"at":"2026-08-29T12:50:25.299Z","phase":"rotation","event":"particle","position":{"x":6.75,"y":102,"z":4}}
+{"at":"2026-08-29T12:50:25.299Z","phase":"rotation","event":"particle","position":{"x":6.625,"y":102,"z":4}}
+{"at":"2026-08-29T12:50:25.299Z","phase":"rotation","event":"particle","position":{"x":6.5,"y":102,"z":4}}
+{"at":"2026-08-29T12:50:25.300Z","phase":"rotation","event":"particle","position":{"x":6.375,"y":102,"z":4}}
+{"at":"2026-08-29T12:50:25.300Z","phase":"rotation","event":"particle","position":{"x":6.25,"y":102,"z":4}}
+{"at":"2026-08-29T12:50:25.316Z","phase":"rotation","event":"particle","position":{"x":6.125,"y":102,"z":4}}
+{"at":"2026-08-29T12:50:25.316Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":4}}
+{"at":"2026-08-29T12:50:25.317Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":4}}
+{"at":"2026-08-29T12:50:25.317Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.875,"z":4}}
+{"at":"2026-08-29T12:50:25.317Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.75,"z":4}}
+{"at":"2026-08-29T12:50:25.317Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.625,"z":4}}
+{"at":"2026-08-29T12:50:25.318Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.5,"z":4}}
+{"at":"2026-08-29T12:50:25.318Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.375,"z":4}}
+{"at":"2026-08-29T12:50:25.322Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.25,"z":4}}
+{"at":"2026-08-29T12:50:25.322Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.125,"z":4}}
+{"at":"2026-08-29T12:50:25.322Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":4}}
+{"at":"2026-08-29T12:50:25.322Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":3}}
+{"at":"2026-08-29T12:50:25.322Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":3.125}}
+{"at":"2026-08-29T12:50:25.322Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":3.25}}
+{"at":"2026-08-29T12:50:25.322Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":3.375}}
+{"at":"2026-08-29T12:50:25.322Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":3.5}}
+{"at":"2026-08-29T12:50:25.323Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":3.625}}
+{"at":"2026-08-29T12:50:25.323Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":3.75}}
+{"at":"2026-08-29T12:50:25.323Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":3.875}}
+{"at":"2026-08-29T12:50:25.323Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":4}}
+{"at":"2026-08-29T12:50:25.323Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":3}}
+{"at":"2026-08-29T12:50:25.323Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":3.125}}
+{"at":"2026-08-29T12:50:25.323Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":3.25}}
+{"at":"2026-08-29T12:50:25.323Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":3.375}}
+{"at":"2026-08-29T12:50:25.323Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":3.5}}
+{"at":"2026-08-29T12:50:25.323Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":3.625}}
+{"at":"2026-08-29T12:50:25.323Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":3.75}}
+{"at":"2026-08-29T12:50:25.324Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":3.875}}
+{"at":"2026-08-29T12:50:25.324Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":4}}
+{"at":"2026-08-29T12:50:25.324Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":3}}
+{"at":"2026-08-29T12:50:25.344Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":3.125}}
+{"at":"2026-08-29T12:50:25.345Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":3.25}}
+{"at":"2026-08-29T12:50:25.345Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":3.375}}
+{"at":"2026-08-29T12:50:25.345Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":3.5}}
+{"at":"2026-08-29T12:50:25.345Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":3.625}}
+{"at":"2026-08-29T12:50:25.345Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":3.75}}
+{"at":"2026-08-29T12:50:25.345Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":3.875}}
+{"at":"2026-08-29T12:50:25.345Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":4}}
+{"at":"2026-08-29T12:50:25.345Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":3}}
+{"at":"2026-08-29T12:50:25.345Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":3.125}}
+{"at":"2026-08-29T12:50:25.345Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":3.25}}
+{"at":"2026-08-29T12:50:25.345Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":3.375}}
+{"at":"2026-08-29T12:50:25.346Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":3.5}}
+{"at":"2026-08-29T12:50:25.346Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":3.625}}
+{"at":"2026-08-29T12:50:25.346Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":3.75}}
+{"at":"2026-08-29T12:50:25.346Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":3.875}}
+{"at":"2026-08-29T12:50:25.346Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":4}}
+{"at":"2026-08-29T12:50:27.186Z","phase":"rotation","event":"sound","sound":"block.sculk_vein.step","position":{"x":5.25,"y":111,"z":3.375},"volume":1,"pitch":0.80524080991745}
+{"at":"2026-08-29T12:50:28.135Z","phase":"rotation","event":"sound","sound":"entity.horse.saddle","position":{"x":5.75,"y":111,"z":1.25},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:50:30.277Z","phase":"rotation","event":"phase-failed","error":"Error: Timed out waiting for placed furniture elitefantasy:fish_destroyed_sand_1\n    at waitFor (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:99:9)\n    at async testBlockAlignedPlacementRotations (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:546:5)\n    at async runRotation (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:838:3)\n    at async main (C:\\Users\\Administrator\\Downloads\\Uneart&Discover (Vol.1)\\Uneart&Discover (Vol.1)\\RookieArcheology\\e2e\\mineflayer\\e2e.js:849:7)"}
+{"at":"2026-08-29T12:51:20.098Z","phase":"rotation","event":"sound","sound":"minecraft:item.totem.use","position":{"x":0,"y":-268435456,"z":0},"volume":0,"pitch":0}
+{"at":"2026-08-29T12:51:20.111Z","phase":"rotation","event":"chat","position":"system","message":"RookieE2E joined the game"}
+{"at":"2026-08-29T12:51:20.755Z","phase":"rotation","event":"sound","sound":"block.sculk_vein.step","position":{"x":4.125,"y":111,"z":3.75},"volume":1,"pitch":1.4381937980651855}
+{"at":"2026-08-29T12:51:21.252Z","phase":"rotation","event":"spawn","version":"1.21.4","position":{"x":4.5,"y":101,"z":1.5}}
+{"at":"2026-08-29T12:51:21.260Z","phase":"rotation","event":"chat","position":"system","message":"No chunks were marked for force loading"}
+{"at":"2026-08-29T12:51:21.655Z","phase":"rotation","event":"sound","sound":"entity.sheep.shear","position":{"x":5.75,"y":111,"z":3},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:51:22.324Z","phase":"rotation","event":"sound","sound":"entity.sheep.shear","position":{"x":4.25,"y":111,"z":3.625},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:51:22.400Z","phase":"rotation","event":"sound","sound":"entity.sheep.shear","position":{"x":7,"y":111,"z":1.875},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:51:22.514Z","phase":"rotation","event":"chat","position":"system","message":"No blocks were filled"}
+{"at":"2026-08-29T12:51:22.593Z","phase":"rotation","event":"sound","sound":"entity.dolphin.swim","position":{"x":2.125,"y":112,"z":-0.75},"volume":0.800000011920929,"pitch":1.0147844552993774}
+{"at":"2026-08-29T12:51:22.962Z","phase":"rotation","event":"sound","sound":"block.sculk_vein.step","position":{"x":7.375,"y":111,"z":0.75},"volume":1,"pitch":1.0255448818206787}
+{"at":"2026-08-29T12:51:23.045Z","phase":"rotation","event":"sound","sound":"entity.sheep.shear","position":{"x":5.5,"y":111,"z":2.375},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:51:23.108Z","phase":"rotation","event":"sound","sound":"entity.sheep.shear","position":{"x":7.625,"y":111,"z":0.375},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:51:23.196Z","phase":"rotation","event":"sound","sound":"entity.horse.saddle","position":{"x":2.125,"y":112,"z":-0.75},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:51:23.654Z","phase":"rotation","event":"chat","position":"system","message":"Successfully filled  block(s)"}
+{"at":"2026-08-29T12:51:24.143Z","phase":"rotation","event":"sound","sound":"entity.sheep.shear","position":{"x":6.625,"y":111,"z":1.25},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:51:24.344Z","phase":"rotation","event":"sound","sound":"entity.sheep.shear","position":{"x":8.375,"y":111,"z":-0.875},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:51:24.865Z","phase":"rotation","event":"sound","sound":"entity.sheep.shear","position":{"x":8.375,"y":111,"z":-2.625},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:51:24.865Z","phase":"rotation","event":"sound","sound":"entity.sheep.shear","position":{"x":7.75,"y":111,"z":0.125},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:51:25.087Z","phase":"rotation","event":"assertion","name":"rotation test platform chunks are loaded before player placement","status":"PASS","details":{"forceloadMessages":["No chunks were marked for force loading"],"fillMessages":["No blocks were filled"],"clearMessages":["Successfully filled  block(s)"]}}
+{"at":"2026-08-29T12:51:25.348Z","phase":"rotation","event":"sound","sound":"entity.sheep.shear","position":{"x":9.125,"y":111,"z":-4},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:51:25.454Z","phase":"rotation","event":"chat","position":"system","message":"ℹ Server Plugins (2):"}
+{"at":"2026-08-29T12:51:25.456Z","phase":"rotation","event":"chat","position":"system","message":"Paper Plugins (1):"}
+{"at":"2026-08-29T12:51:25.457Z","phase":"rotation","event":"chat","position":"system","message":" - CraftEngine"}
+{"at":"2026-08-29T12:51:25.458Z","phase":"rotation","event":"chat","position":"system","message":"Bukkit Plugins (1):"}
+{"at":"2026-08-29T12:51:25.461Z","phase":"rotation","event":"chat","position":"system","message":" - RookieArcheology"}
+{"at":"2026-08-29T12:51:25.497Z","phase":"rotation","event":"sound","sound":"entity.sheep.shear","position":{"x":8.375,"y":111,"z":-1.25},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:51:25.784Z","phase":"rotation","event":"sound","sound":"entity.horse.saddle","position":{"x":2.75,"y":112,"z":0.625},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:51:25.959Z","phase":"rotation","event":"chat","position":"system","message":"Furniture Debug Mode: OFF"}
+{"at":"2026-08-29T12:51:26.155Z","phase":"rotation","event":"sound","sound":"entity.sheep.shear","position":{"x":9,"y":111,"z":-2.875},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:51:26.309Z","phase":"rotation","event":"chat","position":"system","message":"Furniture Debug Mode: ON"}
+{"at":"2026-08-29T12:51:26.672Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 0.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:51:27.130Z","phase":"rotation","event":"chat","position":"system","message":"No entity was found"}
+{"at":"2026-08-29T12:51:27.642Z","phase":"rotation","event":"chat","position":"system","message":"Removed 1 item(s) from player RookieE2E"}
+{"at":"2026-08-29T12:51:28.093Z","phase":"rotation","event":"sound","sound":"entity.item.break","position":{"x":0.5,"y":101,"z":1.5},"volume":0.20000000298023224,"pitch":1.3341784477233887}
+{"at":"2026-08-29T12:51:28.103Z","phase":"rotation","event":"chat","position":"system","message":"Gave 1 [Stone] to RookieE2E"}
+{"at":"2026-08-29T12:51:28.425Z","phase":"rotation","event":"sound","sound":"entity.horse.saddle","position":{"x":2.625,"y":111,"z":2.25},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:51:28.608Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to -1.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:51:29.211Z","phase":"rotation","event":"outgoing-block-place","packet":{"location":{"x":0,"y":100,"z":3},"direction":1,"hand":0,"cursorX":0.5,"cursorY":1,"cursorZ":0.5,"insideBlock":false,"sequence":0,"worldBorderHit":false},"held":null,"playerPosition":{"x":-1.5,"y":101,"z":1.5},"playerYaw":225}
+{"at":"2026-08-29T12:51:29.270Z","phase":"rotation","event":"assertion","name":"Mineflayer placement transport is accepted by Paper","status":"PASS","details":{"floor":{"x":0,"y":100,"z":3},"destination":{"x":0,"y":101,"z":3}}}
+{"at":"2026-08-29T12:51:29.279Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 6.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:51:29.455Z","phase":"rotation","event":"sound","sound":"block.sculk_vein.step","position":{"x":9.125,"y":111,"z":-3.125},"volume":1,"pitch":1.4721760749816895}
+{"at":"2026-08-29T12:51:29.730Z","phase":"rotation","event":"chat","position":"system","message":"No entity was found"}
+{"at":"2026-08-29T12:51:30.237Z","phase":"rotation","event":"chat","position":"system","message":"No items were found on player RookieE2E"}
+{"at":"2026-08-29T12:51:30.673Z","phase":"rotation","event":"sound","sound":"block.sculk_vein.step","position":{"x":9.125,"y":111,"z":-4.125},"volume":1,"pitch":0.9999679923057556}
+{"at":"2026-08-29T12:51:30.704Z","phase":"rotation","event":"sound","sound":"minecraft:entity.item.pickup","position":{"x":6.5,"y":101,"z":1.5},"volume":0.20000000298023224,"pitch":0.743030309677124}
+{"at":"2026-08-29T12:51:30.704Z","phase":"rotation","event":"chat","position":"system","message":"Gave 1 elitefantasy:fish_destroyed_sand_1 to RookieE2E"}
+{"at":"2026-08-29T12:51:31.368Z","phase":"rotation","event":"assertion","name":"equipped elitefantasy:fish_destroyed_sand_1","status":"PASS","details":{"held":"elitefantasy:fish_destroyed_sand_1"}}
+{"at":"2026-08-29T12:51:31.388Z","phase":"rotation","event":"chat","position":"system","message":"RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fish_destroyed_sand_1\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fish_destroyed_sand_1\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fish Destroyed Sand (1)\"}'}}"}
+{"at":"2026-08-29T12:51:31.874Z","phase":"rotation","event":"assertion","name":"server acknowledges equipped elitefantasy:fish_destroyed_sand_1","status":"PASS","details":{"selectedItem":["RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fish_destroyed_sand_1\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fish_destroyed_sand_1\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fish Destroyed Sand (1)\"}'}}"]}}
+{"at":"2026-08-29T12:51:31.878Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 4.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:51:32.486Z","phase":"rotation","event":"assertion","name":"elitefantasy:fish_destroyed_sand_1: test placement really uses a diagonal yaw","status":"PASS","details":{"playerYaw":225,"unsnappedFurnitureYaw":45}}
+{"at":"2026-08-29T12:51:32.486Z","phase":"rotation","event":"outgoing-block-place","packet":{"location":{"x":6,"y":100,"z":3},"direction":1,"hand":0,"cursorX":0.5,"cursorY":1,"cursorZ":0.5,"insideBlock":false,"sequence":0,"worldBorderHit":false},"held":"elitefantasy:fish_destroyed_sand_1","playerPosition":{"x":4.5,"y":101,"z":1.5},"playerYaw":225}
+{"at":"2026-08-29T12:51:32.608Z","phase":"rotation","event":"sound","sound":"minecraft:block.sand.place","position":{"x":6.5,"y":101,"z":3.5},"volume":1,"pitch":0.800000011920929}
+{"at":"2026-08-29T12:51:32.616Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:32.617Z","phase":"rotation","event":"particle","position":{"x":6.125,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:32.617Z","phase":"rotation","event":"particle","position":{"x":6.25,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:32.618Z","phase":"rotation","event":"particle","position":{"x":6.375,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:32.618Z","phase":"rotation","event":"particle","position":{"x":6.5,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:32.618Z","phase":"rotation","event":"particle","position":{"x":6.625,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:32.618Z","phase":"rotation","event":"particle","position":{"x":6.75,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:32.618Z","phase":"rotation","event":"particle","position":{"x":6.875,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:32.619Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:32.619Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:32.619Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.125,"z":3}}
+{"at":"2026-08-29T12:51:32.620Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.25,"z":3}}
+{"at":"2026-08-29T12:51:32.620Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.375,"z":3}}
+{"at":"2026-08-29T12:51:32.620Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.5,"z":3}}
+{"at":"2026-08-29T12:51:32.620Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.625,"z":3}}
+{"at":"2026-08-29T12:51:32.620Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.75,"z":3}}
+{"at":"2026-08-29T12:51:32.620Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.875,"z":3}}
+{"at":"2026-08-29T12:51:32.620Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:32.620Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:32.620Z","phase":"rotation","event":"particle","position":{"x":6.875,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:32.620Z","phase":"rotation","event":"particle","position":{"x":6.75,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:32.620Z","phase":"rotation","event":"particle","position":{"x":6.625,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:32.620Z","phase":"rotation","event":"particle","position":{"x":6.5,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:32.620Z","phase":"rotation","event":"particle","position":{"x":6.375,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:32.620Z","phase":"rotation","event":"particle","position":{"x":6.25,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:32.620Z","phase":"rotation","event":"particle","position":{"x":6.125,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:32.621Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:32.621Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:32.621Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.875,"z":3}}
+{"at":"2026-08-29T12:51:32.621Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.75,"z":3}}
+{"at":"2026-08-29T12:51:32.621Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.625,"z":3}}
+{"at":"2026-08-29T12:51:32.621Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.5,"z":3}}
+{"at":"2026-08-29T12:51:32.621Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.375,"z":3}}
+{"at":"2026-08-29T12:51:32.621Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.25,"z":3}}
+{"at":"2026-08-29T12:51:32.621Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.125,"z":3}}
+{"at":"2026-08-29T12:51:32.621Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:32.621Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:32.621Z","phase":"rotation","event":"particle","position":{"x":6.125,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:32.622Z","phase":"rotation","event":"particle","position":{"x":6.25,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:32.622Z","phase":"rotation","event":"particle","position":{"x":6.375,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:32.622Z","phase":"rotation","event":"particle","position":{"x":6.5,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:32.622Z","phase":"rotation","event":"particle","position":{"x":6.625,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:32.622Z","phase":"rotation","event":"particle","position":{"x":6.75,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:32.622Z","phase":"rotation","event":"particle","position":{"x":6.875,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:32.622Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:32.622Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:32.622Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.125,"z":4}}
+{"at":"2026-08-29T12:51:32.622Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.25,"z":4}}
+{"at":"2026-08-29T12:51:32.622Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.375,"z":4}}
+{"at":"2026-08-29T12:51:32.622Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.5,"z":4}}
+{"at":"2026-08-29T12:51:32.622Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.625,"z":4}}
+{"at":"2026-08-29T12:51:32.622Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.75,"z":4}}
+{"at":"2026-08-29T12:51:32.622Z","phase":"rotation","event":"particle","position":{"x":7,"y":101.875,"z":4}}
+{"at":"2026-08-29T12:51:32.622Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:32.622Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:32.622Z","phase":"rotation","event":"particle","position":{"x":6.875,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:32.622Z","phase":"rotation","event":"particle","position":{"x":6.75,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:32.622Z","phase":"rotation","event":"particle","position":{"x":6.625,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:32.622Z","phase":"rotation","event":"particle","position":{"x":6.5,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:32.623Z","phase":"rotation","event":"particle","position":{"x":6.375,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:32.623Z","phase":"rotation","event":"particle","position":{"x":6.25,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:32.623Z","phase":"rotation","event":"particle","position":{"x":6.125,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:32.623Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:32.623Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:32.623Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.875,"z":4}}
+{"at":"2026-08-29T12:51:32.623Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.75,"z":4}}
+{"at":"2026-08-29T12:51:32.623Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.625,"z":4}}
+{"at":"2026-08-29T12:51:32.623Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.5,"z":4}}
+{"at":"2026-08-29T12:51:32.623Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.375,"z":4}}
+{"at":"2026-08-29T12:51:32.623Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.25,"z":4}}
+{"at":"2026-08-29T12:51:32.623Z","phase":"rotation","event":"particle","position":{"x":6,"y":101.125,"z":4}}
+{"at":"2026-08-29T12:51:32.623Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:32.623Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:32.624Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":3.125}}
+{"at":"2026-08-29T12:51:32.624Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":3.25}}
+{"at":"2026-08-29T12:51:32.624Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":3.375}}
+{"at":"2026-08-29T12:51:32.624Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":3.5}}
+{"at":"2026-08-29T12:51:32.624Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":3.625}}
+{"at":"2026-08-29T12:51:32.624Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":3.75}}
+{"at":"2026-08-29T12:51:32.624Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":3.875}}
+{"at":"2026-08-29T12:51:32.624Z","phase":"rotation","event":"particle","position":{"x":6,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:32.624Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:32.624Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":3.125}}
+{"at":"2026-08-29T12:51:32.624Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":3.25}}
+{"at":"2026-08-29T12:51:32.625Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":3.375}}
+{"at":"2026-08-29T12:51:32.625Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":3.5}}
+{"at":"2026-08-29T12:51:32.625Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":3.625}}
+{"at":"2026-08-29T12:51:32.625Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":3.75}}
+{"at":"2026-08-29T12:51:32.625Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":3.875}}
+{"at":"2026-08-29T12:51:32.625Z","phase":"rotation","event":"particle","position":{"x":7,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:32.625Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:32.625Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":3.125}}
+{"at":"2026-08-29T12:51:32.626Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":3.25}}
+{"at":"2026-08-29T12:51:32.626Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":3.375}}
+{"at":"2026-08-29T12:51:32.626Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":3.5}}
+{"at":"2026-08-29T12:51:32.626Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":3.625}}
+{"at":"2026-08-29T12:51:32.626Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":3.75}}
+{"at":"2026-08-29T12:51:32.626Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":3.875}}
+{"at":"2026-08-29T12:51:32.626Z","phase":"rotation","event":"particle","position":{"x":6,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:32.626Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:32.627Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":3.125}}
+{"at":"2026-08-29T12:51:32.627Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":3.25}}
+{"at":"2026-08-29T12:51:32.627Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":3.375}}
+{"at":"2026-08-29T12:51:32.627Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":3.5}}
+{"at":"2026-08-29T12:51:32.627Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":3.625}}
+{"at":"2026-08-29T12:51:32.627Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":3.75}}
+{"at":"2026-08-29T12:51:32.627Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":3.875}}
+{"at":"2026-08-29T12:51:32.627Z","phase":"rotation","event":"particle","position":{"x":7,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:33.019Z","phase":"rotation","event":"assertion","name":"elitefantasy:fish_destroyed_sand_1 diagonal placement: exactly one visual/base/collider set","status":"PASS","details":{"displayCount":2,"shulkerCount":1,"interactionCount":1,"displays":[{"id":189,"position":{"x":6.5,"y":101.5,"z":3.5},"yaw":0,"item":{"itemId":957,"name":"paper","count":1,"customId":"elitefantasy:fish_destroyed_sand_1","components":[{"type":"item_model","data":"elitefantasy:fish_destroyed_sand_1"},{"type":"item_name","data":{"type":"compound","value":{"italic":{"type":"byte","value":0},"color":{"type":"string","value":"white"},"text":{"type":"string","value":"Fish Destroyed Sand (1)"}}}},{"type":"custom_data","data":{"type":"compound","value":{"craftengine:id":{"type":"string","value":"elitefantasy:fish_destroyed_sand_1"}}}}]},"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}},{"id":190,"position":{"x":6.5,"y":101,"z":3.5},"yaw":0,"item":null,"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}}],"shulkers":[{"id":191,"position":{"x":6.5,"y":101,"z":3.5}}],"interactions":[{"id":192,"position":{"x":6.5,"y":100.995,"z":3.5},"width":1.0049999952316284,"height":1.0099999904632568}]}}
+{"at":"2026-08-29T12:51:33.019Z","phase":"rotation","event":"assertion","name":"elitefantasy:fish_destroyed_sand_1: diagonal placement snaps to a 90-degree block axis","status":"PASS","details":{"playerYaw":225,"unsnappedFurnitureYaw":45,"visual":{"id":189,"position":{"x":6.5,"y":101.5,"z":3.5},"yaw":0,"item":{"itemId":957,"name":"paper","count":1,"customId":"elitefantasy:fish_destroyed_sand_1","components":[{"type":"item_model","data":"elitefantasy:fish_destroyed_sand_1"},{"type":"item_name","data":{"type":"compound","value":{"italic":{"type":"byte","value":0},"color":{"type":"string","value":"white"},"text":{"type":"string","value":"Fish Destroyed Sand (1)"}}}},{"type":"custom_data","data":{"type":"compound","value":{"craftengine:id":{"type":"string","value":"elitefantasy:fish_destroyed_sand_1"}}}}]},"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}},"snapshot":{"displayCount":2,"shulkerCount":1,"interactionCount":1,"displays":[{"id":189,"position":{"x":6.5,"y":101.5,"z":3.5},"yaw":0,"item":{"itemId":957,"name":"paper","count":1,"customId":"elitefantasy:fish_destroyed_sand_1","components":[{"type":"item_model","data":"elitefantasy:fish_destroyed_sand_1"},{"type":"item_name","data":{"type":"compound","value":{"italic":{"type":"byte","value":0},"color":{"type":"string","value":"white"},"text":{"type":"string","value":"Fish Destroyed Sand (1)"}}}},{"type":"custom_data","data":{"type":"compound","value":{"craftengine:id":{"type":"string","value":"elitefantasy:fish_destroyed_sand_1"}}}}]},"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}},{"id":190,"position":{"x":6.5,"y":101,"z":3.5},"yaw":0,"item":null,"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}}],"shulkers":[{"id":191,"position":{"x":6.5,"y":101,"z":3.5}}],"interactions":[{"id":192,"position":{"x":6.5,"y":100.995,"z":3.5},"width":1.0049999952316284,"height":1.0099999904632568}]}}}
+{"at":"2026-08-29T12:51:33.029Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 12.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:51:33.472Z","phase":"rotation","event":"sound","sound":"entity.horse.saddle","position":{"x":2.125,"y":111,"z":3.75},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:51:33.474Z","phase":"rotation","event":"chat","position":"system","message":"No entity was found"}
+{"at":"2026-08-29T12:51:33.982Z","phase":"rotation","event":"chat","position":"system","message":"No items were found on player RookieE2E"}
+{"at":"2026-08-29T12:51:34.446Z","phase":"rotation","event":"sound","sound":"minecraft:entity.item.pickup","position":{"x":12.5,"y":101,"z":1.5},"volume":0.20000000298023224,"pitch":2.284982919692993}
+{"at":"2026-08-29T12:51:34.446Z","phase":"rotation","event":"chat","position":"system","message":"Gave 1 elitefantasy:fish_destroyed_sand_6 to RookieE2E"}
+{"at":"2026-08-29T12:51:35.109Z","phase":"rotation","event":"assertion","name":"equipped elitefantasy:fish_destroyed_sand_6","status":"PASS","details":{"held":"elitefantasy:fish_destroyed_sand_6"}}
+{"at":"2026-08-29T12:51:35.114Z","phase":"rotation","event":"chat","position":"system","message":"RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fish_destroyed_sand_6\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fish_destroyed_sand_6\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fish Destroyed Sand (6)\"}'}}"}
+{"at":"2026-08-29T12:51:35.620Z","phase":"rotation","event":"assertion","name":"server acknowledges equipped elitefantasy:fish_destroyed_sand_6","status":"PASS","details":{"selectedItem":["RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fish_destroyed_sand_6\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fish_destroyed_sand_6\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fish Destroyed Sand (6)\"}'}}"]}}
+{"at":"2026-08-29T12:51:35.623Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 10.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:51:36.072Z","phase":"rotation","event":"sound","sound":"entity.horse.saddle","position":{"x":2,"y":111,"z":5.5},"volume":0.15000000596046448,"pitch":1}
+{"at":"2026-08-29T12:51:36.223Z","phase":"rotation","event":"assertion","name":"elitefantasy:fish_destroyed_sand_6: test placement really uses a diagonal yaw","status":"PASS","details":{"playerYaw":225,"unsnappedFurnitureYaw":45}}
+{"at":"2026-08-29T12:51:36.224Z","phase":"rotation","event":"outgoing-block-place","packet":{"location":{"x":12,"y":100,"z":3},"direction":1,"hand":0,"cursorX":0.5,"cursorY":1,"cursorZ":0.5,"insideBlock":false,"sequence":0,"worldBorderHit":false},"held":"elitefantasy:fish_destroyed_sand_6","playerPosition":{"x":10.5,"y":101,"z":1.5},"playerYaw":225}
+{"at":"2026-08-29T12:51:36.232Z","phase":"rotation","event":"sound","sound":"minecraft:block.sand.place","position":{"x":12.5,"y":101,"z":3.5},"volume":1,"pitch":0.800000011920929}
+{"at":"2026-08-29T12:51:36.272Z","phase":"rotation","event":"particle","position":{"x":12,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:36.272Z","phase":"rotation","event":"particle","position":{"x":12.125,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:36.272Z","phase":"rotation","event":"particle","position":{"x":12.25,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:36.272Z","phase":"rotation","event":"particle","position":{"x":12.375,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:36.272Z","phase":"rotation","event":"particle","position":{"x":12.5,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:36.272Z","phase":"rotation","event":"particle","position":{"x":12.625,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:36.273Z","phase":"rotation","event":"particle","position":{"x":12.75,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:36.273Z","phase":"rotation","event":"particle","position":{"x":12.875,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:36.273Z","phase":"rotation","event":"particle","position":{"x":13,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:36.273Z","phase":"rotation","event":"particle","position":{"x":13,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:36.273Z","phase":"rotation","event":"particle","position":{"x":13,"y":101.125,"z":3}}
+{"at":"2026-08-29T12:51:36.273Z","phase":"rotation","event":"particle","position":{"x":13,"y":101.25,"z":3}}
+{"at":"2026-08-29T12:51:36.273Z","phase":"rotation","event":"particle","position":{"x":13,"y":101.375,"z":3}}
+{"at":"2026-08-29T12:51:36.273Z","phase":"rotation","event":"particle","position":{"x":13,"y":101.5,"z":3}}
+{"at":"2026-08-29T12:51:36.273Z","phase":"rotation","event":"particle","position":{"x":13,"y":101.625,"z":3}}
+{"at":"2026-08-29T12:51:36.273Z","phase":"rotation","event":"particle","position":{"x":13,"y":101.75,"z":3}}
+{"at":"2026-08-29T12:51:36.273Z","phase":"rotation","event":"particle","position":{"x":13,"y":101.875,"z":3}}
+{"at":"2026-08-29T12:51:36.273Z","phase":"rotation","event":"particle","position":{"x":13,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:36.273Z","phase":"rotation","event":"particle","position":{"x":13,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:36.273Z","phase":"rotation","event":"particle","position":{"x":12.875,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:36.273Z","phase":"rotation","event":"particle","position":{"x":12.75,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:36.273Z","phase":"rotation","event":"particle","position":{"x":12.625,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:36.274Z","phase":"rotation","event":"particle","position":{"x":12.5,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:36.274Z","phase":"rotation","event":"particle","position":{"x":12.375,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:36.274Z","phase":"rotation","event":"particle","position":{"x":12.25,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:36.274Z","phase":"rotation","event":"particle","position":{"x":12.125,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:36.274Z","phase":"rotation","event":"particle","position":{"x":12,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:36.274Z","phase":"rotation","event":"particle","position":{"x":12,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:36.274Z","phase":"rotation","event":"particle","position":{"x":12,"y":101.875,"z":3}}
+{"at":"2026-08-29T12:51:36.274Z","phase":"rotation","event":"particle","position":{"x":12,"y":101.75,"z":3}}
+{"at":"2026-08-29T12:51:36.274Z","phase":"rotation","event":"particle","position":{"x":12,"y":101.625,"z":3}}
+{"at":"2026-08-29T12:51:36.274Z","phase":"rotation","event":"particle","position":{"x":12,"y":101.5,"z":3}}
+{"at":"2026-08-29T12:51:36.275Z","phase":"rotation","event":"particle","position":{"x":12,"y":101.375,"z":3}}
+{"at":"2026-08-29T12:51:36.275Z","phase":"rotation","event":"particle","position":{"x":12,"y":101.25,"z":3}}
+{"at":"2026-08-29T12:51:36.275Z","phase":"rotation","event":"particle","position":{"x":12,"y":101.125,"z":3}}
+{"at":"2026-08-29T12:51:36.275Z","phase":"rotation","event":"particle","position":{"x":12,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:36.275Z","phase":"rotation","event":"particle","position":{"x":12,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:36.275Z","phase":"rotation","event":"particle","position":{"x":12.125,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:36.275Z","phase":"rotation","event":"particle","position":{"x":12.25,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:36.275Z","phase":"rotation","event":"particle","position":{"x":12.375,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:36.275Z","phase":"rotation","event":"particle","position":{"x":12.5,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:36.275Z","phase":"rotation","event":"particle","position":{"x":12.625,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:36.275Z","phase":"rotation","event":"particle","position":{"x":12.75,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:36.275Z","phase":"rotation","event":"particle","position":{"x":12.875,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:36.275Z","phase":"rotation","event":"particle","position":{"x":13,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:36.275Z","phase":"rotation","event":"particle","position":{"x":13,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:36.275Z","phase":"rotation","event":"particle","position":{"x":13,"y":101.125,"z":4}}
+{"at":"2026-08-29T12:51:36.275Z","phase":"rotation","event":"particle","position":{"x":13,"y":101.25,"z":4}}
+{"at":"2026-08-29T12:51:36.275Z","phase":"rotation","event":"particle","position":{"x":13,"y":101.375,"z":4}}
+{"at":"2026-08-29T12:51:36.275Z","phase":"rotation","event":"particle","position":{"x":13,"y":101.5,"z":4}}
+{"at":"2026-08-29T12:51:36.275Z","phase":"rotation","event":"particle","position":{"x":13,"y":101.625,"z":4}}
+{"at":"2026-08-29T12:51:36.276Z","phase":"rotation","event":"particle","position":{"x":13,"y":101.75,"z":4}}
+{"at":"2026-08-29T12:51:36.276Z","phase":"rotation","event":"particle","position":{"x":13,"y":101.875,"z":4}}
+{"at":"2026-08-29T12:51:36.276Z","phase":"rotation","event":"particle","position":{"x":13,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:36.276Z","phase":"rotation","event":"particle","position":{"x":13,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:36.276Z","phase":"rotation","event":"particle","position":{"x":12.875,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:36.276Z","phase":"rotation","event":"particle","position":{"x":12.75,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:36.276Z","phase":"rotation","event":"particle","position":{"x":12.625,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:36.276Z","phase":"rotation","event":"particle","position":{"x":12.5,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:36.276Z","phase":"rotation","event":"particle","position":{"x":12.375,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:36.276Z","phase":"rotation","event":"particle","position":{"x":12.25,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:36.276Z","phase":"rotation","event":"particle","position":{"x":12.125,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:36.276Z","phase":"rotation","event":"particle","position":{"x":12,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:36.276Z","phase":"rotation","event":"particle","position":{"x":12,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:36.277Z","phase":"rotation","event":"particle","position":{"x":12,"y":101.875,"z":4}}
+{"at":"2026-08-29T12:51:36.277Z","phase":"rotation","event":"particle","position":{"x":12,"y":101.75,"z":4}}
+{"at":"2026-08-29T12:51:36.277Z","phase":"rotation","event":"particle","position":{"x":12,"y":101.625,"z":4}}
+{"at":"2026-08-29T12:51:36.277Z","phase":"rotation","event":"particle","position":{"x":12,"y":101.5,"z":4}}
+{"at":"2026-08-29T12:51:36.277Z","phase":"rotation","event":"particle","position":{"x":12,"y":101.375,"z":4}}
+{"at":"2026-08-29T12:51:36.277Z","phase":"rotation","event":"particle","position":{"x":12,"y":101.25,"z":4}}
+{"at":"2026-08-29T12:51:36.277Z","phase":"rotation","event":"particle","position":{"x":12,"y":101.125,"z":4}}
+{"at":"2026-08-29T12:51:36.277Z","phase":"rotation","event":"particle","position":{"x":12,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:36.277Z","phase":"rotation","event":"particle","position":{"x":12,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:36.277Z","phase":"rotation","event":"particle","position":{"x":12,"y":101,"z":3.125}}
+{"at":"2026-08-29T12:51:36.277Z","phase":"rotation","event":"particle","position":{"x":12,"y":101,"z":3.25}}
+{"at":"2026-08-29T12:51:36.277Z","phase":"rotation","event":"particle","position":{"x":12,"y":101,"z":3.375}}
+{"at":"2026-08-29T12:51:36.277Z","phase":"rotation","event":"particle","position":{"x":12,"y":101,"z":3.5}}
+{"at":"2026-08-29T12:51:36.277Z","phase":"rotation","event":"particle","position":{"x":12,"y":101,"z":3.625}}
+{"at":"2026-08-29T12:51:36.277Z","phase":"rotation","event":"particle","position":{"x":12,"y":101,"z":3.75}}
+{"at":"2026-08-29T12:51:36.277Z","phase":"rotation","event":"particle","position":{"x":12,"y":101,"z":3.875}}
+{"at":"2026-08-29T12:51:36.277Z","phase":"rotation","event":"particle","position":{"x":12,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:36.277Z","phase":"rotation","event":"particle","position":{"x":13,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:36.277Z","phase":"rotation","event":"particle","position":{"x":13,"y":101,"z":3.125}}
+{"at":"2026-08-29T12:51:36.277Z","phase":"rotation","event":"particle","position":{"x":13,"y":101,"z":3.25}}
+{"at":"2026-08-29T12:51:36.278Z","phase":"rotation","event":"particle","position":{"x":13,"y":101,"z":3.375}}
+{"at":"2026-08-29T12:51:36.278Z","phase":"rotation","event":"particle","position":{"x":13,"y":101,"z":3.5}}
+{"at":"2026-08-29T12:51:36.278Z","phase":"rotation","event":"particle","position":{"x":13,"y":101,"z":3.625}}
+{"at":"2026-08-29T12:51:36.278Z","phase":"rotation","event":"particle","position":{"x":13,"y":101,"z":3.75}}
+{"at":"2026-08-29T12:51:36.278Z","phase":"rotation","event":"particle","position":{"x":13,"y":101,"z":3.875}}
+{"at":"2026-08-29T12:51:36.278Z","phase":"rotation","event":"particle","position":{"x":13,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:36.278Z","phase":"rotation","event":"particle","position":{"x":12,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:36.278Z","phase":"rotation","event":"particle","position":{"x":12,"y":102,"z":3.125}}
+{"at":"2026-08-29T12:51:36.278Z","phase":"rotation","event":"particle","position":{"x":12,"y":102,"z":3.25}}
+{"at":"2026-08-29T12:51:36.278Z","phase":"rotation","event":"particle","position":{"x":12,"y":102,"z":3.375}}
+{"at":"2026-08-29T12:51:36.278Z","phase":"rotation","event":"particle","position":{"x":12,"y":102,"z":3.5}}
+{"at":"2026-08-29T12:51:36.278Z","phase":"rotation","event":"particle","position":{"x":12,"y":102,"z":3.625}}
+{"at":"2026-08-29T12:51:36.278Z","phase":"rotation","event":"particle","position":{"x":12,"y":102,"z":3.75}}
+{"at":"2026-08-29T12:51:36.278Z","phase":"rotation","event":"particle","position":{"x":12,"y":102,"z":3.875}}
+{"at":"2026-08-29T12:51:36.278Z","phase":"rotation","event":"particle","position":{"x":12,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:36.279Z","phase":"rotation","event":"particle","position":{"x":13,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:36.279Z","phase":"rotation","event":"particle","position":{"x":13,"y":102,"z":3.125}}
+{"at":"2026-08-29T12:51:36.279Z","phase":"rotation","event":"particle","position":{"x":13,"y":102,"z":3.25}}
+{"at":"2026-08-29T12:51:36.279Z","phase":"rotation","event":"particle","position":{"x":13,"y":102,"z":3.375}}
+{"at":"2026-08-29T12:51:36.279Z","phase":"rotation","event":"particle","position":{"x":13,"y":102,"z":3.5}}
+{"at":"2026-08-29T12:51:36.279Z","phase":"rotation","event":"particle","position":{"x":13,"y":102,"z":3.625}}
+{"at":"2026-08-29T12:51:36.279Z","phase":"rotation","event":"particle","position":{"x":13,"y":102,"z":3.75}}
+{"at":"2026-08-29T12:51:36.279Z","phase":"rotation","event":"particle","position":{"x":13,"y":102,"z":3.875}}
+{"at":"2026-08-29T12:51:36.279Z","phase":"rotation","event":"particle","position":{"x":13,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:36.647Z","phase":"rotation","event":"assertion","name":"elitefantasy:fish_destroyed_sand_6 diagonal placement: exactly one visual/base/collider set","status":"PASS","details":{"displayCount":2,"shulkerCount":1,"interactionCount":1,"displays":[{"id":200,"position":{"x":12.5,"y":101.5,"z":3.5},"yaw":0,"item":{"itemId":957,"name":"paper","count":1,"customId":"elitefantasy:fish_destroyed_sand_6","components":[{"type":"item_model","data":"elitefantasy:fish_destroyed_sand_6"},{"type":"item_name","data":{"type":"compound","value":{"italic":{"type":"byte","value":0},"color":{"type":"string","value":"white"},"text":{"type":"string","value":"Fish Destroyed Sand (6)"}}}},{"type":"custom_data","data":{"type":"compound","value":{"craftengine:id":{"type":"string","value":"elitefantasy:fish_destroyed_sand_6"}}}}]},"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}},{"id":201,"position":{"x":12.5,"y":101,"z":3.5},"yaw":0,"item":null,"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}}],"shulkers":[{"id":202,"position":{"x":12.5,"y":101,"z":3.5}}],"interactions":[{"id":203,"position":{"x":12.5,"y":100.995,"z":3.5},"width":1.0049999952316284,"height":1.0099999904632568}]}}
+{"at":"2026-08-29T12:51:36.647Z","phase":"rotation","event":"assertion","name":"elitefantasy:fish_destroyed_sand_6: diagonal placement snaps to a 90-degree block axis","status":"PASS","details":{"playerYaw":225,"unsnappedFurnitureYaw":45,"visual":{"id":200,"position":{"x":12.5,"y":101.5,"z":3.5},"yaw":0,"item":{"itemId":957,"name":"paper","count":1,"customId":"elitefantasy:fish_destroyed_sand_6","components":[{"type":"item_model","data":"elitefantasy:fish_destroyed_sand_6"},{"type":"item_name","data":{"type":"compound","value":{"italic":{"type":"byte","value":0},"color":{"type":"string","value":"white"},"text":{"type":"string","value":"Fish Destroyed Sand (6)"}}}},{"type":"custom_data","data":{"type":"compound","value":{"craftengine:id":{"type":"string","value":"elitefantasy:fish_destroyed_sand_6"}}}}]},"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}},"snapshot":{"displayCount":2,"shulkerCount":1,"interactionCount":1,"displays":[{"id":200,"position":{"x":12.5,"y":101.5,"z":3.5},"yaw":0,"item":{"itemId":957,"name":"paper","count":1,"customId":"elitefantasy:fish_destroyed_sand_6","components":[{"type":"item_model","data":"elitefantasy:fish_destroyed_sand_6"},{"type":"item_name","data":{"type":"compound","value":{"italic":{"type":"byte","value":0},"color":{"type":"string","value":"white"},"text":{"type":"string","value":"Fish Destroyed Sand (6)"}}}},{"type":"custom_data","data":{"type":"compound","value":{"craftengine:id":{"type":"string","value":"elitefantasy:fish_destroyed_sand_6"}}}}]},"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}},{"id":201,"position":{"x":12.5,"y":101,"z":3.5},"yaw":0,"item":null,"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}}],"shulkers":[{"id":202,"position":{"x":12.5,"y":101,"z":3.5}}],"interactions":[{"id":203,"position":{"x":12.5,"y":100.995,"z":3.5},"width":1.0049999952316284,"height":1.0099999904632568}]}}}
+{"at":"2026-08-29T12:51:36.654Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 18.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:51:37.566Z","phase":"rotation","event":"chat","position":"system","message":"No entity was found"}
+{"at":"2026-08-29T12:51:38.068Z","phase":"rotation","event":"chat","position":"system","message":"No items were found on player RookieE2E"}
+{"at":"2026-08-29T12:51:38.540Z","phase":"rotation","event":"sound","sound":"minecraft:entity.item.pickup","position":{"x":18.5,"y":101,"z":1.5},"volume":0.20000000298023224,"pitch":1.8576403856277466}
+{"at":"2026-08-29T12:51:38.540Z","phase":"rotation","event":"chat","position":"system","message":"Gave 1 elitefantasy:dinosaur_fosil_sand_0 to RookieE2E"}
+{"at":"2026-08-29T12:51:39.559Z","phase":"rotation","event":"assertion","name":"equipped elitefantasy:dinosaur_fosil_sand_0","status":"PASS","details":{"held":"elitefantasy:dinosaur_fosil_sand_0"}}
+{"at":"2026-08-29T12:51:39.568Z","phase":"rotation","event":"sound","sound":"block.sculk_vein.step","position":{"x":9.125,"y":111,"z":-3.125},"volume":1,"pitch":1.4123857021331787}
+{"at":"2026-08-29T12:51:39.618Z","phase":"rotation","event":"chat","position":"system","message":"RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:dinosaur_fosil_sand_0\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:dinosaur_fosil_sand_0\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Dinosaur Fosil Sand (0)\"}'}}"}
+{"at":"2026-08-29T12:51:40.130Z","phase":"rotation","event":"assertion","name":"server acknowledges equipped elitefantasy:dinosaur_fosil_sand_0","status":"PASS","details":{"selectedItem":["RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:dinosaur_fosil_sand_0\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:dinosaur_fosil_sand_0\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Dinosaur Fosil Sand (0)\"}'}}"]}}
+{"at":"2026-08-29T12:51:40.139Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 16.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:51:40.751Z","phase":"rotation","event":"assertion","name":"elitefantasy:dinosaur_fosil_sand_0: test placement really uses a diagonal yaw","status":"PASS","details":{"playerYaw":225,"unsnappedFurnitureYaw":45}}
+{"at":"2026-08-29T12:51:40.752Z","phase":"rotation","event":"outgoing-block-place","packet":{"location":{"x":18,"y":100,"z":3},"direction":1,"hand":0,"cursorX":0.5,"cursorY":1,"cursorZ":0.5,"insideBlock":false,"sequence":0,"worldBorderHit":false},"held":"elitefantasy:dinosaur_fosil_sand_0","playerPosition":{"x":16.5,"y":101,"z":1.5},"playerYaw":225}
+{"at":"2026-08-29T12:51:40.763Z","phase":"rotation","event":"sound","sound":"minecraft:block.sand.place","position":{"x":18.5,"y":101,"z":3.5},"volume":1,"pitch":0.800000011920929}
+{"at":"2026-08-29T12:51:40.784Z","phase":"rotation","event":"particle","position":{"x":18,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:40.784Z","phase":"rotation","event":"particle","position":{"x":18.125,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:40.784Z","phase":"rotation","event":"particle","position":{"x":18.25,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:40.784Z","phase":"rotation","event":"particle","position":{"x":18.375,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:40.784Z","phase":"rotation","event":"particle","position":{"x":18.5,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:40.784Z","phase":"rotation","event":"particle","position":{"x":18.625,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:40.784Z","phase":"rotation","event":"particle","position":{"x":18.75,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:40.784Z","phase":"rotation","event":"particle","position":{"x":18.875,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:40.784Z","phase":"rotation","event":"particle","position":{"x":19,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:40.784Z","phase":"rotation","event":"particle","position":{"x":19,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:40.784Z","phase":"rotation","event":"particle","position":{"x":19,"y":101.125,"z":3}}
+{"at":"2026-08-29T12:51:40.784Z","phase":"rotation","event":"particle","position":{"x":19,"y":101.25,"z":3}}
+{"at":"2026-08-29T12:51:40.785Z","phase":"rotation","event":"particle","position":{"x":19,"y":101.375,"z":3}}
+{"at":"2026-08-29T12:51:40.785Z","phase":"rotation","event":"particle","position":{"x":19,"y":101.5,"z":3}}
+{"at":"2026-08-29T12:51:40.785Z","phase":"rotation","event":"particle","position":{"x":19,"y":101.625,"z":3}}
+{"at":"2026-08-29T12:51:40.785Z","phase":"rotation","event":"particle","position":{"x":19,"y":101.75,"z":3}}
+{"at":"2026-08-29T12:51:40.785Z","phase":"rotation","event":"particle","position":{"x":19,"y":101.875,"z":3}}
+{"at":"2026-08-29T12:51:40.785Z","phase":"rotation","event":"particle","position":{"x":19,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:40.785Z","phase":"rotation","event":"particle","position":{"x":19,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:40.785Z","phase":"rotation","event":"particle","position":{"x":18.875,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:40.785Z","phase":"rotation","event":"particle","position":{"x":18.75,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:40.785Z","phase":"rotation","event":"particle","position":{"x":18.625,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:40.785Z","phase":"rotation","event":"particle","position":{"x":18.5,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:40.785Z","phase":"rotation","event":"particle","position":{"x":18.375,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:40.785Z","phase":"rotation","event":"particle","position":{"x":18.25,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:40.785Z","phase":"rotation","event":"particle","position":{"x":18.125,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:40.785Z","phase":"rotation","event":"particle","position":{"x":18,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:40.785Z","phase":"rotation","event":"particle","position":{"x":18,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:40.785Z","phase":"rotation","event":"particle","position":{"x":18,"y":101.875,"z":3}}
+{"at":"2026-08-29T12:51:40.785Z","phase":"rotation","event":"particle","position":{"x":18,"y":101.75,"z":3}}
+{"at":"2026-08-29T12:51:40.785Z","phase":"rotation","event":"particle","position":{"x":18,"y":101.625,"z":3}}
+{"at":"2026-08-29T12:51:40.785Z","phase":"rotation","event":"particle","position":{"x":18,"y":101.5,"z":3}}
+{"at":"2026-08-29T12:51:40.785Z","phase":"rotation","event":"particle","position":{"x":18,"y":101.375,"z":3}}
+{"at":"2026-08-29T12:51:40.786Z","phase":"rotation","event":"particle","position":{"x":18,"y":101.25,"z":3}}
+{"at":"2026-08-29T12:51:40.786Z","phase":"rotation","event":"particle","position":{"x":18,"y":101.125,"z":3}}
+{"at":"2026-08-29T12:51:40.786Z","phase":"rotation","event":"particle","position":{"x":18,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:40.786Z","phase":"rotation","event":"particle","position":{"x":18,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:40.786Z","phase":"rotation","event":"particle","position":{"x":18.125,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:40.786Z","phase":"rotation","event":"particle","position":{"x":18.25,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:40.786Z","phase":"rotation","event":"particle","position":{"x":18.375,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:40.786Z","phase":"rotation","event":"particle","position":{"x":18.5,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:40.786Z","phase":"rotation","event":"particle","position":{"x":18.625,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:40.786Z","phase":"rotation","event":"particle","position":{"x":18.75,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:40.786Z","phase":"rotation","event":"particle","position":{"x":18.875,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:40.786Z","phase":"rotation","event":"particle","position":{"x":19,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:40.786Z","phase":"rotation","event":"particle","position":{"x":19,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:40.786Z","phase":"rotation","event":"particle","position":{"x":19,"y":101.125,"z":4}}
+{"at":"2026-08-29T12:51:40.786Z","phase":"rotation","event":"particle","position":{"x":19,"y":101.25,"z":4}}
+{"at":"2026-08-29T12:51:40.786Z","phase":"rotation","event":"particle","position":{"x":19,"y":101.375,"z":4}}
+{"at":"2026-08-29T12:51:40.786Z","phase":"rotation","event":"particle","position":{"x":19,"y":101.5,"z":4}}
+{"at":"2026-08-29T12:51:40.786Z","phase":"rotation","event":"particle","position":{"x":19,"y":101.625,"z":4}}
+{"at":"2026-08-29T12:51:40.786Z","phase":"rotation","event":"particle","position":{"x":19,"y":101.75,"z":4}}
+{"at":"2026-08-29T12:51:40.786Z","phase":"rotation","event":"particle","position":{"x":19,"y":101.875,"z":4}}
+{"at":"2026-08-29T12:51:40.787Z","phase":"rotation","event":"particle","position":{"x":19,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:40.787Z","phase":"rotation","event":"particle","position":{"x":19,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:40.787Z","phase":"rotation","event":"particle","position":{"x":18.875,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:40.787Z","phase":"rotation","event":"particle","position":{"x":18.75,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:40.787Z","phase":"rotation","event":"particle","position":{"x":18.625,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:40.787Z","phase":"rotation","event":"particle","position":{"x":18.5,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:40.787Z","phase":"rotation","event":"particle","position":{"x":18.375,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:40.787Z","phase":"rotation","event":"particle","position":{"x":18.25,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:40.787Z","phase":"rotation","event":"particle","position":{"x":18.125,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:40.787Z","phase":"rotation","event":"particle","position":{"x":18,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:40.787Z","phase":"rotation","event":"particle","position":{"x":18,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:40.787Z","phase":"rotation","event":"particle","position":{"x":18,"y":101.875,"z":4}}
+{"at":"2026-08-29T12:51:40.787Z","phase":"rotation","event":"particle","position":{"x":18,"y":101.75,"z":4}}
+{"at":"2026-08-29T12:51:40.787Z","phase":"rotation","event":"particle","position":{"x":18,"y":101.625,"z":4}}
+{"at":"2026-08-29T12:51:40.787Z","phase":"rotation","event":"particle","position":{"x":18,"y":101.5,"z":4}}
+{"at":"2026-08-29T12:51:40.787Z","phase":"rotation","event":"particle","position":{"x":18,"y":101.375,"z":4}}
+{"at":"2026-08-29T12:51:40.787Z","phase":"rotation","event":"particle","position":{"x":18,"y":101.25,"z":4}}
+{"at":"2026-08-29T12:51:40.787Z","phase":"rotation","event":"particle","position":{"x":18,"y":101.125,"z":4}}
+{"at":"2026-08-29T12:51:40.787Z","phase":"rotation","event":"particle","position":{"x":18,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:40.787Z","phase":"rotation","event":"particle","position":{"x":18,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:40.788Z","phase":"rotation","event":"particle","position":{"x":18,"y":101,"z":3.125}}
+{"at":"2026-08-29T12:51:40.788Z","phase":"rotation","event":"particle","position":{"x":18,"y":101,"z":3.25}}
+{"at":"2026-08-29T12:51:40.788Z","phase":"rotation","event":"particle","position":{"x":18,"y":101,"z":3.375}}
+{"at":"2026-08-29T12:51:40.788Z","phase":"rotation","event":"particle","position":{"x":18,"y":101,"z":3.5}}
+{"at":"2026-08-29T12:51:40.788Z","phase":"rotation","event":"particle","position":{"x":18,"y":101,"z":3.625}}
+{"at":"2026-08-29T12:51:40.788Z","phase":"rotation","event":"particle","position":{"x":18,"y":101,"z":3.75}}
+{"at":"2026-08-29T12:51:40.788Z","phase":"rotation","event":"particle","position":{"x":18,"y":101,"z":3.875}}
+{"at":"2026-08-29T12:51:40.788Z","phase":"rotation","event":"particle","position":{"x":18,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:40.788Z","phase":"rotation","event":"particle","position":{"x":19,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:40.788Z","phase":"rotation","event":"particle","position":{"x":19,"y":101,"z":3.125}}
+{"at":"2026-08-29T12:51:40.788Z","phase":"rotation","event":"particle","position":{"x":19,"y":101,"z":3.25}}
+{"at":"2026-08-29T12:51:40.788Z","phase":"rotation","event":"particle","position":{"x":19,"y":101,"z":3.375}}
+{"at":"2026-08-29T12:51:40.788Z","phase":"rotation","event":"particle","position":{"x":19,"y":101,"z":3.5}}
+{"at":"2026-08-29T12:51:40.788Z","phase":"rotation","event":"particle","position":{"x":19,"y":101,"z":3.625}}
+{"at":"2026-08-29T12:51:40.788Z","phase":"rotation","event":"particle","position":{"x":19,"y":101,"z":3.75}}
+{"at":"2026-08-29T12:51:40.788Z","phase":"rotation","event":"particle","position":{"x":19,"y":101,"z":3.875}}
+{"at":"2026-08-29T12:51:40.788Z","phase":"rotation","event":"particle","position":{"x":19,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:40.788Z","phase":"rotation","event":"particle","position":{"x":18,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:40.788Z","phase":"rotation","event":"particle","position":{"x":18,"y":102,"z":3.125}}
+{"at":"2026-08-29T12:51:40.788Z","phase":"rotation","event":"particle","position":{"x":18,"y":102,"z":3.25}}
+{"at":"2026-08-29T12:51:40.789Z","phase":"rotation","event":"particle","position":{"x":18,"y":102,"z":3.375}}
+{"at":"2026-08-29T12:51:40.789Z","phase":"rotation","event":"particle","position":{"x":18,"y":102,"z":3.5}}
+{"at":"2026-08-29T12:51:40.789Z","phase":"rotation","event":"particle","position":{"x":18,"y":102,"z":3.625}}
+{"at":"2026-08-29T12:51:40.789Z","phase":"rotation","event":"particle","position":{"x":18,"y":102,"z":3.75}}
+{"at":"2026-08-29T12:51:40.789Z","phase":"rotation","event":"particle","position":{"x":18,"y":102,"z":3.875}}
+{"at":"2026-08-29T12:51:40.789Z","phase":"rotation","event":"particle","position":{"x":18,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:40.789Z","phase":"rotation","event":"particle","position":{"x":19,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:40.789Z","phase":"rotation","event":"particle","position":{"x":19,"y":102,"z":3.125}}
+{"at":"2026-08-29T12:51:40.789Z","phase":"rotation","event":"particle","position":{"x":19,"y":102,"z":3.25}}
+{"at":"2026-08-29T12:51:40.789Z","phase":"rotation","event":"particle","position":{"x":19,"y":102,"z":3.375}}
+{"at":"2026-08-29T12:51:40.789Z","phase":"rotation","event":"particle","position":{"x":19,"y":102,"z":3.5}}
+{"at":"2026-08-29T12:51:40.789Z","phase":"rotation","event":"particle","position":{"x":19,"y":102,"z":3.625}}
+{"at":"2026-08-29T12:51:40.789Z","phase":"rotation","event":"particle","position":{"x":19,"y":102,"z":3.75}}
+{"at":"2026-08-29T12:51:40.789Z","phase":"rotation","event":"particle","position":{"x":19,"y":102,"z":3.875}}
+{"at":"2026-08-29T12:51:40.789Z","phase":"rotation","event":"particle","position":{"x":19,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:41.082Z","phase":"rotation","event":"sound","sound":"block.sculk_vein.step","position":{"x":9.125,"y":111,"z":-4.125},"volume":1,"pitch":0.8660297393798828}
+{"at":"2026-08-29T12:51:41.206Z","phase":"rotation","event":"assertion","name":"elitefantasy:dinosaur_fosil_sand_0 diagonal placement: exactly one visual/base/collider set","status":"PASS","details":{"displayCount":2,"shulkerCount":1,"interactionCount":1,"displays":[{"id":208,"position":{"x":18.5,"y":101.5,"z":3.5},"yaw":0,"item":{"itemId":957,"name":"paper","count":1,"customId":"elitefantasy:dinosaur_fosil_sand_0","components":[{"type":"item_model","data":"elitefantasy:dinosaur_fosil_sand_0"},{"type":"item_name","data":{"type":"compound","value":{"italic":{"type":"byte","value":0},"color":{"type":"string","value":"white"},"text":{"type":"string","value":"Dinosaur Fosil Sand (0)"}}}},{"type":"custom_data","data":{"type":"compound","value":{"craftengine:id":{"type":"string","value":"elitefantasy:dinosaur_fosil_sand_0"}}}}]},"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}},{"id":209,"position":{"x":18.5,"y":101,"z":3.5},"yaw":0,"item":null,"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}}],"shulkers":[{"id":210,"position":{"x":18.5,"y":101,"z":3.5}}],"interactions":[{"id":211,"position":{"x":18.5,"y":100.995,"z":3.5},"width":1.0049999952316284,"height":1.0099999904632568}]}}
+{"at":"2026-08-29T12:51:41.207Z","phase":"rotation","event":"assertion","name":"elitefantasy:dinosaur_fosil_sand_0: diagonal placement snaps to a 90-degree block axis","status":"PASS","details":{"playerYaw":225,"unsnappedFurnitureYaw":45,"visual":{"id":208,"position":{"x":18.5,"y":101.5,"z":3.5},"yaw":0,"item":{"itemId":957,"name":"paper","count":1,"customId":"elitefantasy:dinosaur_fosil_sand_0","components":[{"type":"item_model","data":"elitefantasy:dinosaur_fosil_sand_0"},{"type":"item_name","data":{"type":"compound","value":{"italic":{"type":"byte","value":0},"color":{"type":"string","value":"white"},"text":{"type":"string","value":"Dinosaur Fosil Sand (0)"}}}},{"type":"custom_data","data":{"type":"compound","value":{"craftengine:id":{"type":"string","value":"elitefantasy:dinosaur_fosil_sand_0"}}}}]},"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}},"snapshot":{"displayCount":2,"shulkerCount":1,"interactionCount":1,"displays":[{"id":208,"position":{"x":18.5,"y":101.5,"z":3.5},"yaw":0,"item":{"itemId":957,"name":"paper","count":1,"customId":"elitefantasy:dinosaur_fosil_sand_0","components":[{"type":"item_model","data":"elitefantasy:dinosaur_fosil_sand_0"},{"type":"item_name","data":{"type":"compound","value":{"italic":{"type":"byte","value":0},"color":{"type":"string","value":"white"},"text":{"type":"string","value":"Dinosaur Fosil Sand (0)"}}}},{"type":"custom_data","data":{"type":"compound","value":{"craftengine:id":{"type":"string","value":"elitefantasy:dinosaur_fosil_sand_0"}}}}]},"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}},{"id":209,"position":{"x":18.5,"y":101,"z":3.5},"yaw":0,"item":null,"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}}],"shulkers":[{"id":210,"position":{"x":18.5,"y":101,"z":3.5}}],"interactions":[{"id":211,"position":{"x":18.5,"y":100.995,"z":3.5},"width":1.0049999952316284,"height":1.0099999904632568}]}}}
+{"at":"2026-08-29T12:51:41.216Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 24.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:51:41.680Z","phase":"rotation","event":"chat","position":"system","message":"No entity was found"}
+{"at":"2026-08-29T12:51:42.183Z","phase":"rotation","event":"chat","position":"system","message":"No items were found on player RookieE2E"}
+{"at":"2026-08-29T12:51:42.633Z","phase":"rotation","event":"sound","sound":"minecraft:entity.item.pickup","position":{"x":24.5,"y":101,"z":1.5},"volume":0.20000000298023224,"pitch":1.0240521430969238}
+{"at":"2026-08-29T12:51:42.634Z","phase":"rotation","event":"chat","position":"system","message":"Gave 1 elitefantasy:mob_fosil_sand_1 to RookieE2E"}
+{"at":"2026-08-29T12:51:43.284Z","phase":"rotation","event":"assertion","name":"equipped elitefantasy:mob_fosil_sand_1","status":"PASS","details":{"held":"elitefantasy:mob_fosil_sand_1"}}
+{"at":"2026-08-29T12:51:43.296Z","phase":"rotation","event":"chat","position":"system","message":"RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:mob_fosil_sand_1\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:mob_fosil_sand_1\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Mob Fosil Sand (1)\"}'}}"}
+{"at":"2026-08-29T12:51:43.785Z","phase":"rotation","event":"assertion","name":"server acknowledges equipped elitefantasy:mob_fosil_sand_1","status":"PASS","details":{"selectedItem":["RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:mob_fosil_sand_1\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:mob_fosil_sand_1\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Mob Fosil Sand (1)\"}'}}"]}}
+{"at":"2026-08-29T12:51:43.798Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 22.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:51:44.398Z","phase":"rotation","event":"assertion","name":"elitefantasy:mob_fosil_sand_1: test placement really uses a diagonal yaw","status":"PASS","details":{"playerYaw":225,"unsnappedFurnitureYaw":45}}
+{"at":"2026-08-29T12:51:44.398Z","phase":"rotation","event":"outgoing-block-place","packet":{"location":{"x":24,"y":100,"z":3},"direction":1,"hand":0,"cursorX":0.5,"cursorY":1,"cursorZ":0.5,"insideBlock":false,"sequence":0,"worldBorderHit":false},"held":"elitefantasy:mob_fosil_sand_1","playerPosition":{"x":22.5,"y":101,"z":1.5},"playerYaw":225}
+{"at":"2026-08-29T12:51:44.410Z","phase":"rotation","event":"sound","sound":"minecraft:block.sand.place","position":{"x":24.5,"y":101,"z":3.5},"volume":1,"pitch":0.800000011920929}
+{"at":"2026-08-29T12:51:44.430Z","phase":"rotation","event":"particle","position":{"x":24,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:44.430Z","phase":"rotation","event":"particle","position":{"x":24.125,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:44.430Z","phase":"rotation","event":"particle","position":{"x":24.25,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:44.430Z","phase":"rotation","event":"particle","position":{"x":24.375,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:44.430Z","phase":"rotation","event":"particle","position":{"x":24.5,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:44.430Z","phase":"rotation","event":"particle","position":{"x":24.625,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:44.430Z","phase":"rotation","event":"particle","position":{"x":24.75,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:44.430Z","phase":"rotation","event":"particle","position":{"x":24.875,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:44.430Z","phase":"rotation","event":"particle","position":{"x":25,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:44.430Z","phase":"rotation","event":"particle","position":{"x":25,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:44.430Z","phase":"rotation","event":"particle","position":{"x":25,"y":101.125,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":25,"y":101.25,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":25,"y":101.375,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":25,"y":101.5,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":25,"y":101.625,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":25,"y":101.75,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":25,"y":101.875,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":25,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":25,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":24.875,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":24.75,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":24.625,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":24.5,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":24.375,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":24.25,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":24.125,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":24,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":24,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":24,"y":101.875,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":24,"y":101.75,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":24,"y":101.625,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":24,"y":101.5,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":24,"y":101.375,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":24,"y":101.25,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":24,"y":101.125,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":24,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":24,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":24.125,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:44.431Z","phase":"rotation","event":"particle","position":{"x":24.25,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":24.375,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":24.5,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":24.625,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":24.75,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":24.875,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":25,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":25,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":25,"y":101.125,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":25,"y":101.25,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":25,"y":101.375,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":25,"y":101.5,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":25,"y":101.625,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":25,"y":101.75,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":25,"y":101.875,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":25,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":25,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":24.875,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":24.75,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":24.625,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":24.5,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":24.375,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":24.25,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":24.125,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":24,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":24,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:44.432Z","phase":"rotation","event":"particle","position":{"x":24,"y":101.875,"z":4}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":24,"y":101.75,"z":4}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":24,"y":101.625,"z":4}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":24,"y":101.5,"z":4}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":24,"y":101.375,"z":4}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":24,"y":101.25,"z":4}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":24,"y":101.125,"z":4}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":24,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":24,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":24,"y":101,"z":3.125}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":24,"y":101,"z":3.25}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":24,"y":101,"z":3.375}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":24,"y":101,"z":3.5}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":24,"y":101,"z":3.625}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":24,"y":101,"z":3.75}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":24,"y":101,"z":3.875}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":24,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":25,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":25,"y":101,"z":3.125}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":25,"y":101,"z":3.25}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":25,"y":101,"z":3.375}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":25,"y":101,"z":3.5}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":25,"y":101,"z":3.625}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":25,"y":101,"z":3.75}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":25,"y":101,"z":3.875}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":25,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":24,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":24,"y":102,"z":3.125}}
+{"at":"2026-08-29T12:51:44.433Z","phase":"rotation","event":"particle","position":{"x":24,"y":102,"z":3.25}}
+{"at":"2026-08-29T12:51:44.434Z","phase":"rotation","event":"particle","position":{"x":24,"y":102,"z":3.375}}
+{"at":"2026-08-29T12:51:44.434Z","phase":"rotation","event":"particle","position":{"x":24,"y":102,"z":3.5}}
+{"at":"2026-08-29T12:51:44.434Z","phase":"rotation","event":"particle","position":{"x":24,"y":102,"z":3.625}}
+{"at":"2026-08-29T12:51:44.434Z","phase":"rotation","event":"particle","position":{"x":24,"y":102,"z":3.75}}
+{"at":"2026-08-29T12:51:44.434Z","phase":"rotation","event":"particle","position":{"x":24,"y":102,"z":3.875}}
+{"at":"2026-08-29T12:51:44.434Z","phase":"rotation","event":"particle","position":{"x":24,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:44.434Z","phase":"rotation","event":"particle","position":{"x":25,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:44.434Z","phase":"rotation","event":"particle","position":{"x":25,"y":102,"z":3.125}}
+{"at":"2026-08-29T12:51:44.434Z","phase":"rotation","event":"particle","position":{"x":25,"y":102,"z":3.25}}
+{"at":"2026-08-29T12:51:44.434Z","phase":"rotation","event":"particle","position":{"x":25,"y":102,"z":3.375}}
+{"at":"2026-08-29T12:51:44.434Z","phase":"rotation","event":"particle","position":{"x":25,"y":102,"z":3.5}}
+{"at":"2026-08-29T12:51:44.434Z","phase":"rotation","event":"particle","position":{"x":25,"y":102,"z":3.625}}
+{"at":"2026-08-29T12:51:44.434Z","phase":"rotation","event":"particle","position":{"x":25,"y":102,"z":3.75}}
+{"at":"2026-08-29T12:51:44.434Z","phase":"rotation","event":"particle","position":{"x":25,"y":102,"z":3.875}}
+{"at":"2026-08-29T12:51:44.434Z","phase":"rotation","event":"particle","position":{"x":25,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:44.824Z","phase":"rotation","event":"assertion","name":"elitefantasy:mob_fosil_sand_1 diagonal placement: exactly one visual/base/collider set","status":"PASS","details":{"displayCount":2,"shulkerCount":1,"interactionCount":1,"displays":[{"id":218,"position":{"x":24.5,"y":101.5,"z":3.5},"yaw":0,"item":{"itemId":957,"name":"paper","count":1,"customId":"elitefantasy:mob_fosil_sand_1","components":[{"type":"item_model","data":"elitefantasy:mob_fosil_sand_1"},{"type":"item_name","data":{"type":"compound","value":{"italic":{"type":"byte","value":0},"color":{"type":"string","value":"white"},"text":{"type":"string","value":"Mob Fosil Sand (1)"}}}},{"type":"custom_data","data":{"type":"compound","value":{"craftengine:id":{"type":"string","value":"elitefantasy:mob_fosil_sand_1"}}}}]},"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}},{"id":219,"position":{"x":24.5,"y":101,"z":3.5},"yaw":0,"item":null,"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}}],"shulkers":[{"id":220,"position":{"x":24.5,"y":101,"z":3.5}}],"interactions":[{"id":221,"position":{"x":24.5,"y":100.995,"z":3.5},"width":1.0049999952316284,"height":1.0099999904632568}]}}
+{"at":"2026-08-29T12:51:44.826Z","phase":"rotation","event":"assertion","name":"elitefantasy:mob_fosil_sand_1: diagonal placement snaps to a 90-degree block axis","status":"PASS","details":{"playerYaw":225,"unsnappedFurnitureYaw":45,"visual":{"id":218,"position":{"x":24.5,"y":101.5,"z":3.5},"yaw":0,"item":{"itemId":957,"name":"paper","count":1,"customId":"elitefantasy:mob_fosil_sand_1","components":[{"type":"item_model","data":"elitefantasy:mob_fosil_sand_1"},{"type":"item_name","data":{"type":"compound","value":{"italic":{"type":"byte","value":0},"color":{"type":"string","value":"white"},"text":{"type":"string","value":"Mob Fosil Sand (1)"}}}},{"type":"custom_data","data":{"type":"compound","value":{"craftengine:id":{"type":"string","value":"elitefantasy:mob_fosil_sand_1"}}}}]},"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}},"snapshot":{"displayCount":2,"shulkerCount":1,"interactionCount":1,"displays":[{"id":218,"position":{"x":24.5,"y":101.5,"z":3.5},"yaw":0,"item":{"itemId":957,"name":"paper","count":1,"customId":"elitefantasy:mob_fosil_sand_1","components":[{"type":"item_model","data":"elitefantasy:mob_fosil_sand_1"},{"type":"item_name","data":{"type":"compound","value":{"italic":{"type":"byte","value":0},"color":{"type":"string","value":"white"},"text":{"type":"string","value":"Mob Fosil Sand (1)"}}}},{"type":"custom_data","data":{"type":"compound","value":{"craftengine:id":{"type":"string","value":"elitefantasy:mob_fosil_sand_1"}}}}]},"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}},{"id":219,"position":{"x":24.5,"y":101,"z":3.5},"yaw":0,"item":null,"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}}],"shulkers":[{"id":220,"position":{"x":24.5,"y":101,"z":3.5}}],"interactions":[{"id":221,"position":{"x":24.5,"y":100.995,"z":3.5},"width":1.0049999952316284,"height":1.0099999904632568}]}}}
+{"at":"2026-08-29T12:51:44.837Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 30.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:51:45.285Z","phase":"rotation","event":"chat","position":"system","message":"No entity was found"}
+{"at":"2026-08-29T12:51:45.795Z","phase":"rotation","event":"chat","position":"system","message":"No items were found on player RookieE2E"}
+{"at":"2026-08-29T12:51:46.261Z","phase":"rotation","event":"sound","sound":"minecraft:entity.item.pickup","position":{"x":30.5,"y":101,"z":1.5},"volume":0.20000000298023224,"pitch":1.6073815822601318}
+{"at":"2026-08-29T12:51:46.262Z","phase":"rotation","event":"chat","position":"system","message":"Gave 1 elitefantasy:fossil_shell_sand_0 to RookieE2E"}
+{"at":"2026-08-29T12:51:46.922Z","phase":"rotation","event":"assertion","name":"equipped elitefantasy:fossil_shell_sand_0","status":"PASS","details":{"held":"elitefantasy:fossil_shell_sand_0"}}
+{"at":"2026-08-29T12:51:46.934Z","phase":"rotation","event":"chat","position":"system","message":"RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fossil_shell_sand_0\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fossil_shell_sand_0\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fossil Shell Sand (0)\"}'}}"}
+{"at":"2026-08-29T12:51:47.429Z","phase":"rotation","event":"assertion","name":"server acknowledges equipped elitefantasy:fossil_shell_sand_0","status":"PASS","details":{"selectedItem":["RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fossil_shell_sand_0\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fossil_shell_sand_0\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fossil Shell Sand (0)\"}'}}"]}}
+{"at":"2026-08-29T12:51:47.434Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 28.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:51:48.043Z","phase":"rotation","event":"assertion","name":"elitefantasy:fossil_shell_sand_0: test placement really uses a diagonal yaw","status":"PASS","details":{"playerYaw":225,"unsnappedFurnitureYaw":45}}
+{"at":"2026-08-29T12:51:48.044Z","phase":"rotation","event":"outgoing-block-place","packet":{"location":{"x":30,"y":100,"z":3},"direction":1,"hand":0,"cursorX":0.5,"cursorY":1,"cursorZ":0.5,"insideBlock":false,"sequence":0,"worldBorderHit":false},"held":"elitefantasy:fossil_shell_sand_0","playerPosition":{"x":28.5,"y":101,"z":1.5},"playerYaw":225}
+{"at":"2026-08-29T12:51:48.051Z","phase":"rotation","event":"sound","sound":"minecraft:block.sand.place","position":{"x":30.5,"y":101,"z":3.5},"volume":1,"pitch":0.800000011920929}
+{"at":"2026-08-29T12:51:48.072Z","phase":"rotation","event":"particle","position":{"x":30,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:48.072Z","phase":"rotation","event":"particle","position":{"x":30.125,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:48.072Z","phase":"rotation","event":"particle","position":{"x":30.25,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:48.072Z","phase":"rotation","event":"particle","position":{"x":30.375,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:48.074Z","phase":"rotation","event":"particle","position":{"x":30.5,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:48.074Z","phase":"rotation","event":"particle","position":{"x":30.625,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:48.075Z","phase":"rotation","event":"particle","position":{"x":30.75,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:48.075Z","phase":"rotation","event":"particle","position":{"x":30.875,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:48.075Z","phase":"rotation","event":"particle","position":{"x":31,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:48.075Z","phase":"rotation","event":"particle","position":{"x":31,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:48.075Z","phase":"rotation","event":"particle","position":{"x":31,"y":101.125,"z":3}}
+{"at":"2026-08-29T12:51:48.075Z","phase":"rotation","event":"particle","position":{"x":31,"y":101.25,"z":3}}
+{"at":"2026-08-29T12:51:48.075Z","phase":"rotation","event":"particle","position":{"x":31,"y":101.375,"z":3}}
+{"at":"2026-08-29T12:51:48.075Z","phase":"rotation","event":"particle","position":{"x":31,"y":101.5,"z":3}}
+{"at":"2026-08-29T12:51:48.075Z","phase":"rotation","event":"particle","position":{"x":31,"y":101.625,"z":3}}
+{"at":"2026-08-29T12:51:48.075Z","phase":"rotation","event":"particle","position":{"x":31,"y":101.75,"z":3}}
+{"at":"2026-08-29T12:51:48.075Z","phase":"rotation","event":"particle","position":{"x":31,"y":101.875,"z":3}}
+{"at":"2026-08-29T12:51:48.076Z","phase":"rotation","event":"particle","position":{"x":31,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:48.076Z","phase":"rotation","event":"particle","position":{"x":31,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:48.076Z","phase":"rotation","event":"particle","position":{"x":30.875,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:48.076Z","phase":"rotation","event":"particle","position":{"x":30.75,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:48.076Z","phase":"rotation","event":"particle","position":{"x":30.625,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:48.076Z","phase":"rotation","event":"particle","position":{"x":30.5,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:48.076Z","phase":"rotation","event":"particle","position":{"x":30.375,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:48.076Z","phase":"rotation","event":"particle","position":{"x":30.25,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:48.076Z","phase":"rotation","event":"particle","position":{"x":30.125,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:48.076Z","phase":"rotation","event":"particle","position":{"x":30,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:48.076Z","phase":"rotation","event":"particle","position":{"x":30,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:48.076Z","phase":"rotation","event":"particle","position":{"x":30,"y":101.875,"z":3}}
+{"at":"2026-08-29T12:51:48.076Z","phase":"rotation","event":"particle","position":{"x":30,"y":101.75,"z":3}}
+{"at":"2026-08-29T12:51:48.076Z","phase":"rotation","event":"particle","position":{"x":30,"y":101.625,"z":3}}
+{"at":"2026-08-29T12:51:48.076Z","phase":"rotation","event":"particle","position":{"x":30,"y":101.5,"z":3}}
+{"at":"2026-08-29T12:51:48.077Z","phase":"rotation","event":"particle","position":{"x":30,"y":101.375,"z":3}}
+{"at":"2026-08-29T12:51:48.077Z","phase":"rotation","event":"particle","position":{"x":30,"y":101.25,"z":3}}
+{"at":"2026-08-29T12:51:48.077Z","phase":"rotation","event":"particle","position":{"x":30,"y":101.125,"z":3}}
+{"at":"2026-08-29T12:51:48.077Z","phase":"rotation","event":"particle","position":{"x":30,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:48.077Z","phase":"rotation","event":"particle","position":{"x":30,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:48.077Z","phase":"rotation","event":"particle","position":{"x":30.125,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:48.077Z","phase":"rotation","event":"particle","position":{"x":30.25,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:48.077Z","phase":"rotation","event":"particle","position":{"x":30.375,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:48.077Z","phase":"rotation","event":"particle","position":{"x":30.5,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:48.077Z","phase":"rotation","event":"particle","position":{"x":30.625,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:48.077Z","phase":"rotation","event":"particle","position":{"x":30.75,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:48.077Z","phase":"rotation","event":"particle","position":{"x":30.875,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:48.077Z","phase":"rotation","event":"particle","position":{"x":31,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:48.077Z","phase":"rotation","event":"particle","position":{"x":31,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:48.077Z","phase":"rotation","event":"particle","position":{"x":31,"y":101.125,"z":4}}
+{"at":"2026-08-29T12:51:48.077Z","phase":"rotation","event":"particle","position":{"x":31,"y":101.25,"z":4}}
+{"at":"2026-08-29T12:51:48.077Z","phase":"rotation","event":"particle","position":{"x":31,"y":101.375,"z":4}}
+{"at":"2026-08-29T12:51:48.078Z","phase":"rotation","event":"particle","position":{"x":31,"y":101.5,"z":4}}
+{"at":"2026-08-29T12:51:48.078Z","phase":"rotation","event":"particle","position":{"x":31,"y":101.625,"z":4}}
+{"at":"2026-08-29T12:51:48.078Z","phase":"rotation","event":"particle","position":{"x":31,"y":101.75,"z":4}}
+{"at":"2026-08-29T12:51:48.078Z","phase":"rotation","event":"particle","position":{"x":31,"y":101.875,"z":4}}
+{"at":"2026-08-29T12:51:48.078Z","phase":"rotation","event":"particle","position":{"x":31,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:48.078Z","phase":"rotation","event":"particle","position":{"x":31,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:48.078Z","phase":"rotation","event":"particle","position":{"x":30.875,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:48.078Z","phase":"rotation","event":"particle","position":{"x":30.75,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:48.078Z","phase":"rotation","event":"particle","position":{"x":30.625,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:48.078Z","phase":"rotation","event":"particle","position":{"x":30.5,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:48.078Z","phase":"rotation","event":"particle","position":{"x":30.375,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:48.078Z","phase":"rotation","event":"particle","position":{"x":30.25,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:48.078Z","phase":"rotation","event":"particle","position":{"x":30.125,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:48.078Z","phase":"rotation","event":"particle","position":{"x":30,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:48.078Z","phase":"rotation","event":"particle","position":{"x":30,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:48.079Z","phase":"rotation","event":"particle","position":{"x":30,"y":101.875,"z":4}}
+{"at":"2026-08-29T12:51:48.079Z","phase":"rotation","event":"particle","position":{"x":30,"y":101.75,"z":4}}
+{"at":"2026-08-29T12:51:48.079Z","phase":"rotation","event":"particle","position":{"x":30,"y":101.625,"z":4}}
+{"at":"2026-08-29T12:51:48.079Z","phase":"rotation","event":"particle","position":{"x":30,"y":101.5,"z":4}}
+{"at":"2026-08-29T12:51:48.079Z","phase":"rotation","event":"particle","position":{"x":30,"y":101.375,"z":4}}
+{"at":"2026-08-29T12:51:48.079Z","phase":"rotation","event":"particle","position":{"x":30,"y":101.25,"z":4}}
+{"at":"2026-08-29T12:51:48.079Z","phase":"rotation","event":"particle","position":{"x":30,"y":101.125,"z":4}}
+{"at":"2026-08-29T12:51:48.079Z","phase":"rotation","event":"particle","position":{"x":30,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:48.079Z","phase":"rotation","event":"particle","position":{"x":30,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:48.079Z","phase":"rotation","event":"particle","position":{"x":30,"y":101,"z":3.125}}
+{"at":"2026-08-29T12:51:48.079Z","phase":"rotation","event":"particle","position":{"x":30,"y":101,"z":3.25}}
+{"at":"2026-08-29T12:51:48.080Z","phase":"rotation","event":"particle","position":{"x":30,"y":101,"z":3.375}}
+{"at":"2026-08-29T12:51:48.080Z","phase":"rotation","event":"particle","position":{"x":30,"y":101,"z":3.5}}
+{"at":"2026-08-29T12:51:48.081Z","phase":"rotation","event":"particle","position":{"x":30,"y":101,"z":3.625}}
+{"at":"2026-08-29T12:51:48.081Z","phase":"rotation","event":"particle","position":{"x":30,"y":101,"z":3.75}}
+{"at":"2026-08-29T12:51:48.081Z","phase":"rotation","event":"particle","position":{"x":30,"y":101,"z":3.875}}
+{"at":"2026-08-29T12:51:48.081Z","phase":"rotation","event":"particle","position":{"x":30,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:48.081Z","phase":"rotation","event":"particle","position":{"x":31,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:48.081Z","phase":"rotation","event":"particle","position":{"x":31,"y":101,"z":3.125}}
+{"at":"2026-08-29T12:51:48.081Z","phase":"rotation","event":"particle","position":{"x":31,"y":101,"z":3.25}}
+{"at":"2026-08-29T12:51:48.081Z","phase":"rotation","event":"particle","position":{"x":31,"y":101,"z":3.375}}
+{"at":"2026-08-29T12:51:48.082Z","phase":"rotation","event":"particle","position":{"x":31,"y":101,"z":3.5}}
+{"at":"2026-08-29T12:51:48.082Z","phase":"rotation","event":"particle","position":{"x":31,"y":101,"z":3.625}}
+{"at":"2026-08-29T12:51:48.082Z","phase":"rotation","event":"particle","position":{"x":31,"y":101,"z":3.75}}
+{"at":"2026-08-29T12:51:48.082Z","phase":"rotation","event":"particle","position":{"x":31,"y":101,"z":3.875}}
+{"at":"2026-08-29T12:51:48.082Z","phase":"rotation","event":"particle","position":{"x":31,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:48.082Z","phase":"rotation","event":"particle","position":{"x":30,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:48.082Z","phase":"rotation","event":"particle","position":{"x":30,"y":102,"z":3.125}}
+{"at":"2026-08-29T12:51:48.082Z","phase":"rotation","event":"particle","position":{"x":30,"y":102,"z":3.25}}
+{"at":"2026-08-29T12:51:48.082Z","phase":"rotation","event":"particle","position":{"x":30,"y":102,"z":3.375}}
+{"at":"2026-08-29T12:51:48.082Z","phase":"rotation","event":"particle","position":{"x":30,"y":102,"z":3.5}}
+{"at":"2026-08-29T12:51:48.083Z","phase":"rotation","event":"particle","position":{"x":30,"y":102,"z":3.625}}
+{"at":"2026-08-29T12:51:48.083Z","phase":"rotation","event":"particle","position":{"x":30,"y":102,"z":3.75}}
+{"at":"2026-08-29T12:51:48.083Z","phase":"rotation","event":"particle","position":{"x":30,"y":102,"z":3.875}}
+{"at":"2026-08-29T12:51:48.083Z","phase":"rotation","event":"particle","position":{"x":30,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:48.083Z","phase":"rotation","event":"particle","position":{"x":31,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:48.083Z","phase":"rotation","event":"particle","position":{"x":31,"y":102,"z":3.125}}
+{"at":"2026-08-29T12:51:48.083Z","phase":"rotation","event":"particle","position":{"x":31,"y":102,"z":3.25}}
+{"at":"2026-08-29T12:51:48.083Z","phase":"rotation","event":"particle","position":{"x":31,"y":102,"z":3.375}}
+{"at":"2026-08-29T12:51:48.083Z","phase":"rotation","event":"particle","position":{"x":31,"y":102,"z":3.5}}
+{"at":"2026-08-29T12:51:48.083Z","phase":"rotation","event":"particle","position":{"x":31,"y":102,"z":3.625}}
+{"at":"2026-08-29T12:51:48.083Z","phase":"rotation","event":"particle","position":{"x":31,"y":102,"z":3.75}}
+{"at":"2026-08-29T12:51:48.083Z","phase":"rotation","event":"particle","position":{"x":31,"y":102,"z":3.875}}
+{"at":"2026-08-29T12:51:48.083Z","phase":"rotation","event":"particle","position":{"x":31,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:48.466Z","phase":"rotation","event":"assertion","name":"elitefantasy:fossil_shell_sand_0 diagonal placement: exactly one visual/base/collider set","status":"PASS","details":{"displayCount":2,"shulkerCount":1,"interactionCount":1,"displays":[{"id":226,"position":{"x":30.5,"y":101.5,"z":3.5},"yaw":0,"item":{"itemId":957,"name":"paper","count":1,"customId":"elitefantasy:fossil_shell_sand_0","components":[{"type":"item_model","data":"elitefantasy:fossil_shell_sand_0"},{"type":"item_name","data":{"type":"compound","value":{"italic":{"type":"byte","value":0},"color":{"type":"string","value":"white"},"text":{"type":"string","value":"Fossil Shell Sand (0)"}}}},{"type":"custom_data","data":{"type":"compound","value":{"craftengine:id":{"type":"string","value":"elitefantasy:fossil_shell_sand_0"}}}}]},"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}},{"id":227,"position":{"x":30.5,"y":101,"z":3.5},"yaw":0,"item":null,"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}}],"shulkers":[{"id":228,"position":{"x":30.5,"y":101,"z":3.5}}],"interactions":[{"id":229,"position":{"x":30.5,"y":100.995,"z":3.5},"width":1.0049999952316284,"height":1.0099999904632568}]}}
+{"at":"2026-08-29T12:51:48.467Z","phase":"rotation","event":"assertion","name":"elitefantasy:fossil_shell_sand_0: diagonal placement snaps to a 90-degree block axis","status":"PASS","details":{"playerYaw":225,"unsnappedFurnitureYaw":45,"visual":{"id":226,"position":{"x":30.5,"y":101.5,"z":3.5},"yaw":0,"item":{"itemId":957,"name":"paper","count":1,"customId":"elitefantasy:fossil_shell_sand_0","components":[{"type":"item_model","data":"elitefantasy:fossil_shell_sand_0"},{"type":"item_name","data":{"type":"compound","value":{"italic":{"type":"byte","value":0},"color":{"type":"string","value":"white"},"text":{"type":"string","value":"Fossil Shell Sand (0)"}}}},{"type":"custom_data","data":{"type":"compound","value":{"craftengine:id":{"type":"string","value":"elitefantasy:fossil_shell_sand_0"}}}}]},"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}},"snapshot":{"displayCount":2,"shulkerCount":1,"interactionCount":1,"displays":[{"id":226,"position":{"x":30.5,"y":101.5,"z":3.5},"yaw":0,"item":{"itemId":957,"name":"paper","count":1,"customId":"elitefantasy:fossil_shell_sand_0","components":[{"type":"item_model","data":"elitefantasy:fossil_shell_sand_0"},{"type":"item_name","data":{"type":"compound","value":{"italic":{"type":"byte","value":0},"color":{"type":"string","value":"white"},"text":{"type":"string","value":"Fossil Shell Sand (0)"}}}},{"type":"custom_data","data":{"type":"compound","value":{"craftengine:id":{"type":"string","value":"elitefantasy:fossil_shell_sand_0"}}}}]},"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}},{"id":227,"position":{"x":30.5,"y":101,"z":3.5},"yaw":0,"item":null,"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}}],"shulkers":[{"id":228,"position":{"x":30.5,"y":101,"z":3.5}}],"interactions":[{"id":229,"position":{"x":30.5,"y":100.995,"z":3.5},"width":1.0049999952316284,"height":1.0099999904632568}]}}}
+{"at":"2026-08-29T12:51:48.471Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 36.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:51:49.187Z","phase":"rotation","event":"chat","position":"system","message":"No entity was found"}
+{"at":"2026-08-29T12:51:49.703Z","phase":"rotation","event":"chat","position":"system","message":"No items were found on player RookieE2E"}
+{"at":"2026-08-29T12:51:50.182Z","phase":"rotation","event":"sound","sound":"minecraft:entity.item.pickup","position":{"x":36.5,"y":101,"z":1.5},"volume":0.20000000298023224,"pitch":1.0925064086914062}
+{"at":"2026-08-29T12:51:50.193Z","phase":"rotation","event":"chat","position":"system","message":"Gave 1 elitefantasy:fossil_shell_stone_0 to RookieE2E"}
+{"at":"2026-08-29T12:51:50.825Z","phase":"rotation","event":"assertion","name":"equipped elitefantasy:fossil_shell_stone_0","status":"PASS","details":{"held":"elitefantasy:fossil_shell_stone_0"}}
+{"at":"2026-08-29T12:51:50.834Z","phase":"rotation","event":"chat","position":"system","message":"RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fossil_shell_stone_0\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fossil_shell_stone_0\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fossil Shell Stone (0)\"}'}}"}
+{"at":"2026-08-29T12:51:51.327Z","phase":"rotation","event":"assertion","name":"server acknowledges equipped elitefantasy:fossil_shell_stone_0","status":"PASS","details":{"selectedItem":["RookieE2E has the following entity data: {id: \"minecraft:paper\", count: 1, components: {\"minecraft:item_model\": \"elitefantasy:fossil_shell_stone_0\", \"minecraft:custom_data\": {\"craftengine:id\": \"elitefantasy:fossil_shell_stone_0\"}, \"minecraft:item_name\": '{\"color\":\"white\",\"italic\":false,\"text\":\"Fossil Shell Stone (0)\"}'}}"]}}
+{"at":"2026-08-29T12:51:51.336Z","phase":"rotation","event":"chat","position":"system","message":"Teleported RookieE2E to 34.500000, 101.000000, 1.500000"}
+{"at":"2026-08-29T12:51:51.935Z","phase":"rotation","event":"assertion","name":"elitefantasy:fossil_shell_stone_0: test placement really uses a diagonal yaw","status":"PASS","details":{"playerYaw":225,"unsnappedFurnitureYaw":45}}
+{"at":"2026-08-29T12:51:51.937Z","phase":"rotation","event":"outgoing-block-place","packet":{"location":{"x":36,"y":100,"z":3},"direction":1,"hand":0,"cursorX":0.5,"cursorY":1,"cursorZ":0.5,"insideBlock":false,"sequence":0,"worldBorderHit":false},"held":"elitefantasy:fossil_shell_stone_0","playerPosition":{"x":34.5,"y":101,"z":1.5},"playerYaw":225}
+{"at":"2026-08-29T12:51:51.945Z","phase":"rotation","event":"sound","sound":"minecraft:block.stone.place","position":{"x":36.5,"y":101,"z":3.5},"volume":1,"pitch":0.800000011920929}
+{"at":"2026-08-29T12:51:51.984Z","phase":"rotation","event":"particle","position":{"x":36,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:51.985Z","phase":"rotation","event":"particle","position":{"x":36.125,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:51.985Z","phase":"rotation","event":"particle","position":{"x":36.25,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:51.985Z","phase":"rotation","event":"particle","position":{"x":36.375,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:51.985Z","phase":"rotation","event":"particle","position":{"x":36.5,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:51.985Z","phase":"rotation","event":"particle","position":{"x":36.625,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:51.985Z","phase":"rotation","event":"particle","position":{"x":36.75,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:51.985Z","phase":"rotation","event":"particle","position":{"x":36.875,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:51.985Z","phase":"rotation","event":"particle","position":{"x":37,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:51.985Z","phase":"rotation","event":"particle","position":{"x":37,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:51.985Z","phase":"rotation","event":"particle","position":{"x":37,"y":101.125,"z":3}}
+{"at":"2026-08-29T12:51:51.985Z","phase":"rotation","event":"particle","position":{"x":37,"y":101.25,"z":3}}
+{"at":"2026-08-29T12:51:51.985Z","phase":"rotation","event":"particle","position":{"x":37,"y":101.375,"z":3}}
+{"at":"2026-08-29T12:51:51.985Z","phase":"rotation","event":"particle","position":{"x":37,"y":101.5,"z":3}}
+{"at":"2026-08-29T12:51:51.985Z","phase":"rotation","event":"particle","position":{"x":37,"y":101.625,"z":3}}
+{"at":"2026-08-29T12:51:51.985Z","phase":"rotation","event":"particle","position":{"x":37,"y":101.75,"z":3}}
+{"at":"2026-08-29T12:51:51.985Z","phase":"rotation","event":"particle","position":{"x":37,"y":101.875,"z":3}}
+{"at":"2026-08-29T12:51:51.985Z","phase":"rotation","event":"particle","position":{"x":37,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:51.985Z","phase":"rotation","event":"particle","position":{"x":37,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:51.985Z","phase":"rotation","event":"particle","position":{"x":36.875,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:51.985Z","phase":"rotation","event":"particle","position":{"x":36.75,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:51.985Z","phase":"rotation","event":"particle","position":{"x":36.625,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:51.986Z","phase":"rotation","event":"particle","position":{"x":36.5,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:51.986Z","phase":"rotation","event":"particle","position":{"x":36.375,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:51.986Z","phase":"rotation","event":"particle","position":{"x":36.25,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:51.986Z","phase":"rotation","event":"particle","position":{"x":36.125,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:51.986Z","phase":"rotation","event":"particle","position":{"x":36,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:51.986Z","phase":"rotation","event":"particle","position":{"x":36,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:51.986Z","phase":"rotation","event":"particle","position":{"x":36,"y":101.875,"z":3}}
+{"at":"2026-08-29T12:51:51.986Z","phase":"rotation","event":"particle","position":{"x":36,"y":101.75,"z":3}}
+{"at":"2026-08-29T12:51:51.986Z","phase":"rotation","event":"particle","position":{"x":36,"y":101.625,"z":3}}
+{"at":"2026-08-29T12:51:51.986Z","phase":"rotation","event":"particle","position":{"x":36,"y":101.5,"z":3}}
+{"at":"2026-08-29T12:51:51.986Z","phase":"rotation","event":"particle","position":{"x":36,"y":101.375,"z":3}}
+{"at":"2026-08-29T12:51:51.986Z","phase":"rotation","event":"particle","position":{"x":36,"y":101.25,"z":3}}
+{"at":"2026-08-29T12:51:51.986Z","phase":"rotation","event":"particle","position":{"x":36,"y":101.125,"z":3}}
+{"at":"2026-08-29T12:51:51.986Z","phase":"rotation","event":"particle","position":{"x":36,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:51.986Z","phase":"rotation","event":"particle","position":{"x":36,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:51.986Z","phase":"rotation","event":"particle","position":{"x":36.125,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:51.986Z","phase":"rotation","event":"particle","position":{"x":36.25,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:51.986Z","phase":"rotation","event":"particle","position":{"x":36.375,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:51.986Z","phase":"rotation","event":"particle","position":{"x":36.5,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:51.986Z","phase":"rotation","event":"particle","position":{"x":36.625,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:51.986Z","phase":"rotation","event":"particle","position":{"x":36.75,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:51.987Z","phase":"rotation","event":"particle","position":{"x":36.875,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:51.987Z","phase":"rotation","event":"particle","position":{"x":37,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:51.987Z","phase":"rotation","event":"particle","position":{"x":37,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:51.987Z","phase":"rotation","event":"particle","position":{"x":37,"y":101.125,"z":4}}
+{"at":"2026-08-29T12:51:51.987Z","phase":"rotation","event":"particle","position":{"x":37,"y":101.25,"z":4}}
+{"at":"2026-08-29T12:51:51.987Z","phase":"rotation","event":"particle","position":{"x":37,"y":101.375,"z":4}}
+{"at":"2026-08-29T12:51:51.987Z","phase":"rotation","event":"particle","position":{"x":37,"y":101.5,"z":4}}
+{"at":"2026-08-29T12:51:51.987Z","phase":"rotation","event":"particle","position":{"x":37,"y":101.625,"z":4}}
+{"at":"2026-08-29T12:51:51.987Z","phase":"rotation","event":"particle","position":{"x":37,"y":101.75,"z":4}}
+{"at":"2026-08-29T12:51:51.987Z","phase":"rotation","event":"particle","position":{"x":37,"y":101.875,"z":4}}
+{"at":"2026-08-29T12:51:51.987Z","phase":"rotation","event":"particle","position":{"x":37,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:51.988Z","phase":"rotation","event":"particle","position":{"x":37,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:51.988Z","phase":"rotation","event":"particle","position":{"x":36.875,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:51.988Z","phase":"rotation","event":"particle","position":{"x":36.75,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:51.988Z","phase":"rotation","event":"particle","position":{"x":36.625,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:51.988Z","phase":"rotation","event":"particle","position":{"x":36.5,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:51.988Z","phase":"rotation","event":"particle","position":{"x":36.375,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:51.988Z","phase":"rotation","event":"particle","position":{"x":36.25,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:51.988Z","phase":"rotation","event":"particle","position":{"x":36.125,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:51.988Z","phase":"rotation","event":"particle","position":{"x":36,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:51.988Z","phase":"rotation","event":"particle","position":{"x":36,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:51.988Z","phase":"rotation","event":"particle","position":{"x":36,"y":101.875,"z":4}}
+{"at":"2026-08-29T12:51:51.988Z","phase":"rotation","event":"particle","position":{"x":36,"y":101.75,"z":4}}
+{"at":"2026-08-29T12:51:51.988Z","phase":"rotation","event":"particle","position":{"x":36,"y":101.625,"z":4}}
+{"at":"2026-08-29T12:51:51.988Z","phase":"rotation","event":"particle","position":{"x":36,"y":101.5,"z":4}}
+{"at":"2026-08-29T12:51:51.988Z","phase":"rotation","event":"particle","position":{"x":36,"y":101.375,"z":4}}
+{"at":"2026-08-29T12:51:51.988Z","phase":"rotation","event":"particle","position":{"x":36,"y":101.25,"z":4}}
+{"at":"2026-08-29T12:51:51.988Z","phase":"rotation","event":"particle","position":{"x":36,"y":101.125,"z":4}}
+{"at":"2026-08-29T12:51:51.989Z","phase":"rotation","event":"particle","position":{"x":36,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:51.989Z","phase":"rotation","event":"particle","position":{"x":36,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:51.989Z","phase":"rotation","event":"particle","position":{"x":36,"y":101,"z":3.125}}
+{"at":"2026-08-29T12:51:51.989Z","phase":"rotation","event":"particle","position":{"x":36,"y":101,"z":3.25}}
+{"at":"2026-08-29T12:51:51.989Z","phase":"rotation","event":"particle","position":{"x":36,"y":101,"z":3.375}}
+{"at":"2026-08-29T12:51:51.989Z","phase":"rotation","event":"particle","position":{"x":36,"y":101,"z":3.5}}
+{"at":"2026-08-29T12:51:51.989Z","phase":"rotation","event":"particle","position":{"x":36,"y":101,"z":3.625}}
+{"at":"2026-08-29T12:51:51.989Z","phase":"rotation","event":"particle","position":{"x":36,"y":101,"z":3.75}}
+{"at":"2026-08-29T12:51:51.989Z","phase":"rotation","event":"particle","position":{"x":36,"y":101,"z":3.875}}
+{"at":"2026-08-29T12:51:51.989Z","phase":"rotation","event":"particle","position":{"x":36,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:51.989Z","phase":"rotation","event":"particle","position":{"x":37,"y":101,"z":3}}
+{"at":"2026-08-29T12:51:51.989Z","phase":"rotation","event":"particle","position":{"x":37,"y":101,"z":3.125}}
+{"at":"2026-08-29T12:51:51.989Z","phase":"rotation","event":"particle","position":{"x":37,"y":101,"z":3.25}}
+{"at":"2026-08-29T12:51:51.989Z","phase":"rotation","event":"particle","position":{"x":37,"y":101,"z":3.375}}
+{"at":"2026-08-29T12:51:51.989Z","phase":"rotation","event":"particle","position":{"x":37,"y":101,"z":3.5}}
+{"at":"2026-08-29T12:51:51.989Z","phase":"rotation","event":"particle","position":{"x":37,"y":101,"z":3.625}}
+{"at":"2026-08-29T12:51:51.989Z","phase":"rotation","event":"particle","position":{"x":37,"y":101,"z":3.75}}
+{"at":"2026-08-29T12:51:51.989Z","phase":"rotation","event":"particle","position":{"x":37,"y":101,"z":3.875}}
+{"at":"2026-08-29T12:51:51.989Z","phase":"rotation","event":"particle","position":{"x":37,"y":101,"z":4}}
+{"at":"2026-08-29T12:51:51.989Z","phase":"rotation","event":"particle","position":{"x":36,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:51.990Z","phase":"rotation","event":"particle","position":{"x":36,"y":102,"z":3.125}}
+{"at":"2026-08-29T12:51:51.990Z","phase":"rotation","event":"particle","position":{"x":36,"y":102,"z":3.25}}
+{"at":"2026-08-29T12:51:51.990Z","phase":"rotation","event":"particle","position":{"x":36,"y":102,"z":3.375}}
+{"at":"2026-08-29T12:51:51.990Z","phase":"rotation","event":"particle","position":{"x":36,"y":102,"z":3.5}}
+{"at":"2026-08-29T12:51:51.990Z","phase":"rotation","event":"particle","position":{"x":36,"y":102,"z":3.625}}
+{"at":"2026-08-29T12:51:51.990Z","phase":"rotation","event":"particle","position":{"x":36,"y":102,"z":3.75}}
+{"at":"2026-08-29T12:51:51.990Z","phase":"rotation","event":"particle","position":{"x":36,"y":102,"z":3.875}}
+{"at":"2026-08-29T12:51:51.990Z","phase":"rotation","event":"particle","position":{"x":36,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:51.990Z","phase":"rotation","event":"particle","position":{"x":37,"y":102,"z":3}}
+{"at":"2026-08-29T12:51:51.990Z","phase":"rotation","event":"particle","position":{"x":37,"y":102,"z":3.125}}
+{"at":"2026-08-29T12:51:51.990Z","phase":"rotation","event":"particle","position":{"x":37,"y":102,"z":3.25}}
+{"at":"2026-08-29T12:51:51.990Z","phase":"rotation","event":"particle","position":{"x":37,"y":102,"z":3.375}}
+{"at":"2026-08-29T12:51:51.990Z","phase":"rotation","event":"particle","position":{"x":37,"y":102,"z":3.5}}
+{"at":"2026-08-29T12:51:51.990Z","phase":"rotation","event":"particle","position":{"x":37,"y":102,"z":3.625}}
+{"at":"2026-08-29T12:51:51.990Z","phase":"rotation","event":"particle","position":{"x":37,"y":102,"z":3.75}}
+{"at":"2026-08-29T12:51:51.990Z","phase":"rotation","event":"particle","position":{"x":37,"y":102,"z":3.875}}
+{"at":"2026-08-29T12:51:51.990Z","phase":"rotation","event":"particle","position":{"x":37,"y":102,"z":4}}
+{"at":"2026-08-29T12:51:52.344Z","phase":"rotation","event":"assertion","name":"elitefantasy:fossil_shell_stone_0 diagonal placement: exactly one visual/base/collider set","status":"PASS","details":{"displayCount":2,"shulkerCount":1,"interactionCount":1,"displays":[{"id":235,"position":{"x":36.5,"y":101.5,"z":3.5},"yaw":0,"item":{"itemId":957,"name":"paper","count":1,"customId":"elitefantasy:fossil_shell_stone_0","components":[{"type":"item_model","data":"elitefantasy:fossil_shell_stone_0"},{"type":"item_name","data":{"type":"compound","value":{"italic":{"type":"byte","value":0},"color":{"type":"string","value":"white"},"text":{"type":"string","value":"Fossil Shell Stone (0)"}}}},{"type":"custom_data","data":{"type":"compound","value":{"craftengine:id":{"type":"string","value":"elitefantasy:fossil_shell_stone_0"}}}}]},"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}},{"id":236,"position":{"x":36.5,"y":101,"z":3.5},"yaw":0,"item":null,"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}}],"shulkers":[{"id":237,"position":{"x":36.5,"y":101,"z":3.5}}],"interactions":[{"id":238,"position":{"x":36.5,"y":100.995,"z":3.5},"width":1.0049999952316284,"height":1.0099999904632568}]}}
+{"at":"2026-08-29T12:51:52.344Z","phase":"rotation","event":"assertion","name":"elitefantasy:fossil_shell_stone_0: diagonal placement snaps to a 90-degree block axis","status":"PASS","details":{"playerYaw":225,"unsnappedFurnitureYaw":45,"visual":{"id":235,"position":{"x":36.5,"y":101.5,"z":3.5},"yaw":0,"item":{"itemId":957,"name":"paper","count":1,"customId":"elitefantasy:fossil_shell_stone_0","components":[{"type":"item_model","data":"elitefantasy:fossil_shell_stone_0"},{"type":"item_name","data":{"type":"compound","value":{"italic":{"type":"byte","value":0},"color":{"type":"string","value":"white"},"text":{"type":"string","value":"Fossil Shell Stone (0)"}}}},{"type":"custom_data","data":{"type":"compound","value":{"craftengine:id":{"type":"string","value":"elitefantasy:fossil_shell_stone_0"}}}}]},"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}},"snapshot":{"displayCount":2,"shulkerCount":1,"interactionCount":1,"displays":[{"id":235,"position":{"x":36.5,"y":101.5,"z":3.5},"yaw":0,"item":{"itemId":957,"name":"paper","count":1,"customId":"elitefantasy:fossil_shell_stone_0","components":[{"type":"item_model","data":"elitefantasy:fossil_shell_stone_0"},{"type":"item_name","data":{"type":"compound","value":{"italic":{"type":"byte","value":0},"color":{"type":"string","value":"white"},"text":{"type":"string","value":"Fossil Shell Stone (0)"}}}},{"type":"custom_data","data":{"type":"compound","value":{"craftengine:id":{"type":"string","value":"elitefantasy:fossil_shell_stone_0"}}}}]},"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}},{"id":236,"position":{"x":36.5,"y":101,"z":3.5},"yaw":0,"item":null,"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}}],"shulkers":[{"id":237,"position":{"x":36.5,"y":101,"z":3.5}}],"interactions":[{"id":238,"position":{"x":36.5,"y":100.995,"z":3.5},"width":1.0049999952316284,"height":1.0099999904632568}]}}}
+{"at":"2026-08-29T12:51:52.344Z","phase":"rotation","event":"test","name":"all archaeology sand and stone items snap diagonal placement to 90-degree axes","status":"PASS","details":{"observations":[{"furniture":"elitefantasy:fish_destroyed_sand_1","playerYaw":225,"unsnappedFurnitureYaw":45,"placedYaw":0,"entities":{"displayCount":2,"shulkerCount":1,"interactionCount":1,"displays":[{"id":189,"position":{"x":6.5,"y":101.5,"z":3.5},"yaw":0,"item":{"itemId":957,"name":"paper","count":1,"customId":"elitefantasy:fish_destroyed_sand_1","components":[{"type":"item_model","data":"elitefantasy:fish_destroyed_sand_1"},{"type":"item_name","data":{"type":"compound","value":{"italic":{"type":"byte","value":0},"color":{"type":"string","value":"white"},"text":{"type":"string","value":"Fish Destroyed Sand (1)"}}}},{"type":"custom_data","data":{"type":"compound","value":{"craftengine:id":{"type":"string","value":"elitefantasy:fish_destroyed_sand_1"}}}}]},"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}},{"id":190,"position":{"x":6.5,"y":101,"z":3.5},"yaw":0,"item":null,"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}}],"shulkers":[{"id":191,"position":{"x":6.5,"y":101,"z":3.5}}],"interactions":[{"id":192,"position":{"x":6.5,"y":100.995,"z":3.5},"width":1.0049999952316284,"height":1.0099999904632568}]}},{"furniture":"elitefantasy:fish_destroyed_sand_6","playerYaw":225,"unsnappedFurnitureYaw":45,"placedYaw":0,"entities":{"displayCount":2,"shulkerCount":1,"interactionCount":1,"displays":[{"id":200,"position":{"x":12.5,"y":101.5,"z":3.5},"yaw":0,"item":{"itemId":957,"name":"paper","count":1,"customId":"elitefantasy:fish_destroyed_sand_6","components":[{"type":"item_model","data":"elitefantasy:fish_destroyed_sand_6"},{"type":"item_name","data":{"type":"compound","value":{"italic":{"type":"byte","value":0},"color":{"type":"string","value":"white"},"text":{"type":"string","value":"Fish Destroyed Sand (6)"}}}},{"type":"custom_data","data":{"type":"compound","value":{"craftengine:id":{"type":"string","value":"elitefantasy:fish_destroyed_sand_6"}}}}]},"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}},{"id":201,"position":{"x":12.5,"y":101,"z":3.5},"yaw":0,"item":null,"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}}],"shulkers":[{"id":202,"position":{"x":12.5,"y":101,"z":3.5}}],"interactions":[{"id":203,"position":{"x":12.5,"y":100.995,"z":3.5},"width":1.0049999952316284,"height":1.0099999904632568}]}},{"furniture":"elitefantasy:dinosaur_fosil_sand_0","playerYaw":225,"unsnappedFurnitureYaw":45,"placedYaw":0,"entities":{"displayCount":2,"shulkerCount":1,"interactionCount":1,"displays":[{"id":208,"position":{"x":18.5,"y":101.5,"z":3.5},"yaw":0,"item":{"itemId":957,"name":"paper","count":1,"customId":"elitefantasy:dinosaur_fosil_sand_0","components":[{"type":"item_model","data":"elitefantasy:dinosaur_fosil_sand_0"},{"type":"item_name","data":{"type":"compound","value":{"italic":{"type":"byte","value":0},"color":{"type":"string","value":"white"},"text":{"type":"string","value":"Dinosaur Fosil Sand (0)"}}}},{"type":"custom_data","data":{"type":"compound","value":{"craftengine:id":{"type":"string","value":"elitefantasy:dinosaur_fosil_sand_0"}}}}]},"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}},{"id":209,"position":{"x":18.5,"y":101,"z":3.5},"yaw":0,"item":null,"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}}],"shulkers":[{"id":210,"position":{"x":18.5,"y":101,"z":3.5}}],"interactions":[{"id":211,"position":{"x":18.5,"y":100.995,"z":3.5},"width":1.0049999952316284,"height":1.0099999904632568}]}},{"furniture":"elitefantasy:mob_fosil_sand_1","playerYaw":225,"unsnappedFurnitureYaw":45,"placedYaw":0,"entities":{"displayCount":2,"shulkerCount":1,"interactionCount":1,"displays":[{"id":218,"position":{"x":24.5,"y":101.5,"z":3.5},"yaw":0,"item":{"itemId":957,"name":"paper","count":1,"customId":"elitefantasy:mob_fosil_sand_1","components":[{"type":"item_model","data":"elitefantasy:mob_fosil_sand_1"},{"type":"item_name","data":{"type":"compound","value":{"italic":{"type":"byte","value":0},"color":{"type":"string","value":"white"},"text":{"type":"string","value":"Mob Fosil Sand (1)"}}}},{"type":"custom_data","data":{"type":"compound","value":{"craftengine:id":{"type":"string","value":"elitefantasy:mob_fosil_sand_1"}}}}]},"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}},{"id":219,"position":{"x":24.5,"y":101,"z":3.5},"yaw":0,"item":null,"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}}],"shulkers":[{"id":220,"position":{"x":24.5,"y":101,"z":3.5}}],"interactions":[{"id":221,"position":{"x":24.5,"y":100.995,"z":3.5},"width":1.0049999952316284,"height":1.0099999904632568}]}},{"furniture":"elitefantasy:fossil_shell_sand_0","playerYaw":225,"unsnappedFurnitureYaw":45,"placedYaw":0,"entities":{"displayCount":2,"shulkerCount":1,"interactionCount":1,"displays":[{"id":226,"position":{"x":30.5,"y":101.5,"z":3.5},"yaw":0,"item":{"itemId":957,"name":"paper","count":1,"customId":"elitefantasy:fossil_shell_sand_0","components":[{"type":"item_model","data":"elitefantasy:fossil_shell_sand_0"},{"type":"item_name","data":{"type":"compound","value":{"italic":{"type":"byte","value":0},"color":{"type":"string","value":"white"},"text":{"type":"string","value":"Fossil Shell Sand (0)"}}}},{"type":"custom_data","data":{"type":"compound","value":{"craftengine:id":{"type":"string","value":"elitefantasy:fossil_shell_sand_0"}}}}]},"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}},{"id":227,"position":{"x":30.5,"y":101,"z":3.5},"yaw":0,"item":null,"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}}],"shulkers":[{"id":228,"position":{"x":30.5,"y":101,"z":3.5}}],"interactions":[{"id":229,"position":{"x":30.5,"y":100.995,"z":3.5},"width":1.0049999952316284,"height":1.0099999904632568}]}},{"furniture":"elitefantasy:fossil_shell_stone_0","playerYaw":225,"unsnappedFurnitureYaw":45,"placedYaw":0,"entities":{"displayCount":2,"shulkerCount":1,"interactionCount":1,"displays":[{"id":235,"position":{"x":36.5,"y":101.5,"z":3.5},"yaw":0,"item":{"itemId":957,"name":"paper","count":1,"customId":"elitefantasy:fossil_shell_stone_0","components":[{"type":"item_model","data":"elitefantasy:fossil_shell_stone_0"},{"type":"item_name","data":{"type":"compound","value":{"italic":{"type":"byte","value":0},"color":{"type":"string","value":"white"},"text":{"type":"string","value":"Fossil Shell Stone (0)"}}}},{"type":"custom_data","data":{"type":"compound","value":{"craftengine:id":{"type":"string","value":"elitefantasy:fossil_shell_stone_0"}}}}]},"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}},{"id":236,"position":{"x":36.5,"y":101,"z":3.5},"yaw":0,"item":null,"translation":{"x":0,"y":0,"z":0},"scale":{"x":1,"y":1,"z":1}}],"shulkers":[{"id":237,"position":{"x":36.5,"y":101,"z":3.5}}],"interactions":[{"id":238,"position":{"x":36.5,"y":100.995,"z":3.5},"width":1.0049999952316284,"height":1.0099999904632568}]}}]}}
+{"at":"2026-08-29T12:51:52.346Z","phase":"rotation","event":"phase-complete","status":"PASS","assertions":32}

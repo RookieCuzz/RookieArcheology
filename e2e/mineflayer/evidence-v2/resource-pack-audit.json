@@ -1,0 +1,84 @@
+{
+  "auditedAt": "2026-08-30T19:09:22.0609796+08:00",
+  "jarSha256": "d9a1e71052dbb248a0503a9d1117984106df3c9ac7f38303ffb03cc093b6439a",
+  "generatedPack": ".mineflayer-test/server/plugins/CraftEngine/generated/resource_pack.zip",
+  "generatedPackSha256": "aad734562c29e749803bcba8efb6898dcd3aaf2d168f62a7a2e6128a01bf5bb5",
+  "entries": 175,
+  "models": 65,
+  "textures": 33,
+  "modernItemDefinitions": 70,
+  "packFormat": 46,
+  "missingCustomFileReferences": [],
+  "invalidModelOrItemJson": [],
+  "generatedUnresolvedFaceAliases": [],
+  "textureByteDifferences": [],
+  "byteIdenticalModels": 15,
+  "reserializedOnlyModels": 43,
+  "modelsWithOnlyCeMissingTextureRepair": [
+    {
+      "model": "assets/elitefantasy/models/custom/items/archeology_pickaxe.json",
+      "faces": 3,
+      "original": "#missing",
+      "generated": "#0"
+    },
+    {
+      "model": "assets/elitefantasy/models/custom/items/copper_shovel.json",
+      "faces": 1,
+      "original": "#missing",
+      "generated": "#0"
+    },
+    {
+      "model": "assets/elitefantasy/models/custom/items/magnifying_glass.json",
+      "faces": 15,
+      "original": "#missing",
+      "generated": "#0"
+    },
+    {
+      "model": "assets/elitefantasy/models/custom/items/mob_fosil_1.json",
+      "faces": 48,
+      "original": "#missing",
+      "generated": "#0"
+    },
+    {
+      "model": "assets/elitefantasy/models/custom/items/mob_fosil_sand_1.json",
+      "faces": 48,
+      "original": "#missing",
+      "generated": "#0"
+    },
+    {
+      "model": "assets/elitefantasy/models/custom/items/mob_fosil_sand_2.json",
+      "faces": 48,
+      "original": "#missing",
+      "generated": "#0"
+    },
+    {
+      "model": "assets/elitefantasy/models/custom/items/mob_fosil_sand_3.json",
+      "faces": 49,
+      "original": "#missing",
+      "generated": "#0"
+    }
+  ],
+  "otherModelSemanticDifferences": [],
+  "sourceAssetCheck": {
+    "textures": 33,
+    "oraxenItemsAdderDifferences": 0,
+    "errors": 0,
+    "warnings": 7,
+    "models": 65
+  },
+  "ceGeneration": {
+    "started": "2026-08-30T19:03:57+08:00",
+    "log": "server-after-restart.log",
+    "validatedFormats": [
+      "46-72",
+      "73-88"
+    ],
+    "fixMissingTexture": true,
+    "validationCompleted": "2026-08-30T19:03:59+08:00",
+    "validationEnabled": true,
+    "status": "PASS",
+    "compressionAndSelfHostCompleted": "2026-08-30T19:04:00+08:00"
+  },
+  "sourcePreserved": true,
+  "visualValidation": "PENDING: actual graphical Minecraft client required; automatic first-texture fallback is not artistic validation"
+}

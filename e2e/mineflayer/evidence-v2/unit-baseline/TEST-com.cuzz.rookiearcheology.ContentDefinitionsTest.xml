@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.cuzz.rookiearcheology.ContentDefinitionsTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-08-30T10:38:59.331Z" hostname="XXL" time="0.111">
+  <properties/>
+  <testcase name="overlappingAmountsAndToolSetsCannotCreateAmbiguousRecipes()" classname="com.cuzz.rookiearcheology.ContentDefinitionsTest" time="0.034"/>
+  <testcase name="weightedPoolsOnlyProduceConfiguredItems()" classname="com.cuzz.rookiearcheology.ContentDefinitionsTest" time="0.028"/>
+  <testcase name="invalidWeightsAndEmptyPoolsAreRejected()" classname="com.cuzz.rookiearcheology.ContentDefinitionsTest" time="0.009"/>
+  <testcase name="rewardRequirementsAndRecipeCollectionsAreImmutable()" classname="com.cuzz.rookiearcheology.ContentDefinitionsTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

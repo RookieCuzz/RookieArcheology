@@ -7,7 +7,7 @@ public record DropDefinition(Key itemId, int amount, double chance) {
         if (amount < 1) {
             throw new IllegalArgumentException("Drop amount must be positive");
         }
-        if (chance < 0.0 || chance > 1.0) {
+        if (!Double.isFinite(chance) || chance < 0.0 || chance > 1.0) {
             throw new IllegalArgumentException("Drop chance must be between 0 and 1");
         }
     }
